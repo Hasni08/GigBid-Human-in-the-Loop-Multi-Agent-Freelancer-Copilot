@@ -224,7 +224,8 @@ The Playwright suite starts an API on `127.0.0.1:8000` if one is not already run
   runnable over stdio and are contract-tested, but the default demo path does not spawn them.
 - `worker/` is still a stub: scheduled scouting is not implemented, so the worker/Redis/Celery
   requirements are documented as not done rather than simulated.
-- Checkpoints and demo state live in SQLite/JSON on disk; there is no Postgres, Redis, hosted URL, or
-  LangSmith trace link.
+- Checkpoints and demo state live in SQLite/JSON on the container filesystem; there is no Postgres,
+  Redis, shared durable store, or LangSmith trace link. A free Render instance is ephemeral, so
+  pending approvals reset on redeploy.
 - The Playwright degraded-mode test uses the in-app **Simulate marketplace outage** control; it does
   not kill a process.
