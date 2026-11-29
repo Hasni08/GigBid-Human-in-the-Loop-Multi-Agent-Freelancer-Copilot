@@ -1,0 +1,1502 @@
+[
+  {
+    "client_id": "GIGSIM-CLIENT-001",
+    "company_name": "FinTech Dynamics 1",
+    "industry": "FinTech",
+    "country": "Canada",
+    "total_spent_usd": 25131,
+    "hire_rate_pct": 79,
+    "rating": 4.8,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "TypeScript",
+        "SQL"
+      ],
+      "budget_ceiling_usd": 1926,
+      "price_sensitivity": "high",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 250,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-002",
+    "company_name": "FinTech Dynamics 2",
+    "industry": "FinTech",
+    "country": "Switzerland",
+    "total_spent_usd": 153200,
+    "hire_rate_pct": 60,
+    "rating": 4.9,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "TypeScript",
+        "FastAPI"
+      ],
+      "budget_ceiling_usd": 1286,
+      "price_sensitivity": "high",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 200,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-003",
+    "company_name": "FinTech Dynamics 3",
+    "industry": "FinTech",
+    "country": "Switzerland",
+    "total_spent_usd": 160323,
+    "hire_rate_pct": 74,
+    "rating": 4.9,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "FastAPI",
+        "SQL"
+      ],
+      "budget_ceiling_usd": 4408,
+      "price_sensitivity": "medium",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 200,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-004",
+    "company_name": "FinTech Dynamics 4",
+    "industry": "FinTech",
+    "country": "Germany",
+    "total_spent_usd": 26179,
+    "hire_rate_pct": 71,
+    "rating": 4.9,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "Python",
+        "SQL"
+      ],
+      "budget_ceiling_usd": 1524,
+      "price_sensitivity": "high",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 250,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-005",
+    "company_name": "CleanTech Dynamics 5",
+    "industry": "CleanTech",
+    "country": "Singapore",
+    "total_spent_usd": 68293,
+    "hire_rate_pct": 72,
+    "rating": 4.8,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "SQL",
+        "Python"
+      ],
+      "budget_ceiling_usd": 10740,
+      "price_sensitivity": "low",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 300,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-006",
+    "company_name": "Logistics Dynamics 6",
+    "industry": "Logistics",
+    "country": "Germany",
+    "total_spent_usd": 61804,
+    "hire_rate_pct": 84,
+    "rating": 4.6,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "Docker",
+        "Python"
+      ],
+      "budget_ceiling_usd": 2926,
+      "price_sensitivity": "medium",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 200,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-007",
+    "company_name": "HealthTech Dynamics 7",
+    "industry": "HealthTech",
+    "country": "Australia",
+    "total_spent_usd": 99845,
+    "hire_rate_pct": 71,
+    "rating": 5.0,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "FastAPI",
+        "React"
+      ],
+      "budget_ceiling_usd": 15677,
+      "price_sensitivity": "low",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 250,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-008",
+    "company_name": "Media & Entertainment Dynamics 8",
+    "industry": "Media & Entertainment",
+    "country": "Netherlands",
+    "total_spent_usd": 107101,
+    "hire_rate_pct": 62,
+    "rating": 4.8,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "FastAPI",
+        "SQL"
+      ],
+      "budget_ceiling_usd": 1504,
+      "price_sensitivity": "high",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 250,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-009",
+    "company_name": "CleanTech Dynamics 9",
+    "industry": "CleanTech",
+    "country": "United Kingdom",
+    "total_spent_usd": 136340,
+    "hire_rate_pct": 87,
+    "rating": 4.8,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "PostgreSQL",
+        "FastAPI"
+      ],
+      "budget_ceiling_usd": 1713,
+      "price_sensitivity": "high",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 200,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-010",
+    "company_name": "Media & Entertainment Dynamics 10",
+    "industry": "Media & Entertainment",
+    "country": "Germany",
+    "total_spent_usd": 110309,
+    "hire_rate_pct": 79,
+    "rating": 5.0,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "FastAPI",
+        "React"
+      ],
+      "budget_ceiling_usd": 2936,
+      "price_sensitivity": "medium",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 200,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-011",
+    "company_name": "Logistics Dynamics 11",
+    "industry": "Logistics",
+    "country": "France",
+    "total_spent_usd": 59387,
+    "hire_rate_pct": 84,
+    "rating": 4.6,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "React",
+        "SQL"
+      ],
+      "budget_ceiling_usd": 18909,
+      "price_sensitivity": "low",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 250,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-012",
+    "company_name": "FinTech Dynamics 12",
+    "industry": "FinTech",
+    "country": "Germany",
+    "total_spent_usd": 61994,
+    "hire_rate_pct": 73,
+    "rating": 4.9,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "Python",
+        "Docker"
+      ],
+      "budget_ceiling_usd": 3179,
+      "price_sensitivity": "medium",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 250,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-013",
+    "company_name": "Media & Entertainment Dynamics 13",
+    "industry": "Media & Entertainment",
+    "country": "France",
+    "total_spent_usd": 116217,
+    "hire_rate_pct": 68,
+    "rating": 4.9,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "Python",
+        "Docker"
+      ],
+      "budget_ceiling_usd": 3220,
+      "price_sensitivity": "medium",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 300,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-014",
+    "company_name": "CleanTech Dynamics 14",
+    "industry": "CleanTech",
+    "country": "United Kingdom",
+    "total_spent_usd": 83168,
+    "hire_rate_pct": 66,
+    "rating": 4.9,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "Python",
+        "Docker"
+      ],
+      "budget_ceiling_usd": 1652,
+      "price_sensitivity": "high",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 200,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-015",
+    "company_name": "SaaS Dynamics 15",
+    "industry": "SaaS",
+    "country": "Singapore",
+    "total_spent_usd": 144425,
+    "hire_rate_pct": 81,
+    "rating": 4.7,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "FastAPI",
+        "Docker"
+      ],
+      "budget_ceiling_usd": 1030,
+      "price_sensitivity": "high",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 250,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-016",
+    "company_name": "EdTech Dynamics 16",
+    "industry": "EdTech",
+    "country": "Netherlands",
+    "total_spent_usd": 103856,
+    "hire_rate_pct": 89,
+    "rating": 5.0,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "FastAPI",
+        "React"
+      ],
+      "budget_ceiling_usd": 1595,
+      "price_sensitivity": "high",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 300,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-017",
+    "company_name": "FinTech Dynamics 17",
+    "industry": "FinTech",
+    "country": "Singapore",
+    "total_spent_usd": 149495,
+    "hire_rate_pct": 90,
+    "rating": 4.9,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "PostgreSQL",
+        "Python"
+      ],
+      "budget_ceiling_usd": 14092,
+      "price_sensitivity": "low",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 200,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-018",
+    "company_name": "SaaS Dynamics 18",
+    "industry": "SaaS",
+    "country": "Canada",
+    "total_spent_usd": 110267,
+    "hire_rate_pct": 69,
+    "rating": 4.9,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "Python",
+        "Docker"
+      ],
+      "budget_ceiling_usd": 1796,
+      "price_sensitivity": "high",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 300,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-019",
+    "company_name": "E-Commerce Dynamics 19",
+    "industry": "E-Commerce",
+    "country": "Germany",
+    "total_spent_usd": 131498,
+    "hire_rate_pct": 58,
+    "rating": 4.8,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "React",
+        "PostgreSQL"
+      ],
+      "budget_ceiling_usd": 10722,
+      "price_sensitivity": "low",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 250,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-020",
+    "company_name": "EdTech Dynamics 20",
+    "industry": "EdTech",
+    "country": "Singapore",
+    "total_spent_usd": 43051,
+    "hire_rate_pct": 92,
+    "rating": 4.6,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "React",
+        "FastAPI"
+      ],
+      "budget_ceiling_usd": 902,
+      "price_sensitivity": "high",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 200,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-021",
+    "company_name": "E-Commerce Dynamics 21",
+    "industry": "E-Commerce",
+    "country": "France",
+    "total_spent_usd": 37526,
+    "hire_rate_pct": 88,
+    "rating": 4.7,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "Python",
+        "React"
+      ],
+      "budget_ceiling_usd": 1375,
+      "price_sensitivity": "high",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 200,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-022",
+    "company_name": "Media & Entertainment Dynamics 22",
+    "industry": "Media & Entertainment",
+    "country": "United States",
+    "total_spent_usd": 130949,
+    "hire_rate_pct": 76,
+    "rating": 4.9,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "React",
+        "SQL"
+      ],
+      "budget_ceiling_usd": 5170,
+      "price_sensitivity": "medium",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 300,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-023",
+    "company_name": "EdTech Dynamics 23",
+    "industry": "EdTech",
+    "country": "France",
+    "total_spent_usd": 79674,
+    "hire_rate_pct": 92,
+    "rating": 4.8,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "React",
+        "SQL"
+      ],
+      "budget_ceiling_usd": 5910,
+      "price_sensitivity": "medium",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 200,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-024",
+    "company_name": "E-Commerce Dynamics 24",
+    "industry": "E-Commerce",
+    "country": "France",
+    "total_spent_usd": 37568,
+    "hire_rate_pct": 62,
+    "rating": 4.7,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "SQL",
+        "FastAPI"
+      ],
+      "budget_ceiling_usd": 2936,
+      "price_sensitivity": "medium",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 250,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-025",
+    "company_name": "Logistics Dynamics 25",
+    "industry": "Logistics",
+    "country": "United Kingdom",
+    "total_spent_usd": 149937,
+    "hire_rate_pct": 94,
+    "rating": 4.8,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "Python",
+        "SQL"
+      ],
+      "budget_ceiling_usd": 23933,
+      "price_sensitivity": "low",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 250,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-026",
+    "company_name": "SaaS Dynamics 26",
+    "industry": "SaaS",
+    "country": "Singapore",
+    "total_spent_usd": 68767,
+    "hire_rate_pct": 61,
+    "rating": 5.0,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "PostgreSQL",
+        "Python"
+      ],
+      "budget_ceiling_usd": 1441,
+      "price_sensitivity": "high",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 200,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-027",
+    "company_name": "Logistics Dynamics 27",
+    "industry": "Logistics",
+    "country": "Netherlands",
+    "total_spent_usd": 122606,
+    "hire_rate_pct": 66,
+    "rating": 4.9,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "SQL",
+        "FastAPI"
+      ],
+      "budget_ceiling_usd": 5911,
+      "price_sensitivity": "medium",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 200,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-028",
+    "company_name": "EdTech Dynamics 28",
+    "industry": "EdTech",
+    "country": "Singapore",
+    "total_spent_usd": 62126,
+    "hire_rate_pct": 86,
+    "rating": 5.0,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "React",
+        "Python"
+      ],
+      "budget_ceiling_usd": 4993,
+      "price_sensitivity": "medium",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 200,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-029",
+    "company_name": "SaaS Dynamics 29",
+    "industry": "SaaS",
+    "country": "United States",
+    "total_spent_usd": 107750,
+    "hire_rate_pct": 88,
+    "rating": 5.0,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "PostgreSQL",
+        "TypeScript"
+      ],
+      "budget_ceiling_usd": 4652,
+      "price_sensitivity": "medium",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 200,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-030",
+    "company_name": "SaaS Dynamics 30",
+    "industry": "SaaS",
+    "country": "France",
+    "total_spent_usd": 25148,
+    "hire_rate_pct": 82,
+    "rating": 5.0,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "Docker",
+        "PostgreSQL"
+      ],
+      "budget_ceiling_usd": 826,
+      "price_sensitivity": "high",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 300,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-031",
+    "company_name": "HealthTech Dynamics 31",
+    "industry": "HealthTech",
+    "country": "Canada",
+    "total_spent_usd": 55979,
+    "hire_rate_pct": 81,
+    "rating": 5.0,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "SQL",
+        "PostgreSQL"
+      ],
+      "budget_ceiling_usd": 4093,
+      "price_sensitivity": "medium",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 200,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-032",
+    "company_name": "Logistics Dynamics 32",
+    "industry": "Logistics",
+    "country": "United States",
+    "total_spent_usd": 16903,
+    "hire_rate_pct": 74,
+    "rating": 4.9,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "SQL",
+        "Python"
+      ],
+      "budget_ceiling_usd": 3596,
+      "price_sensitivity": "medium",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 200,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-033",
+    "company_name": "E-Commerce Dynamics 33",
+    "industry": "E-Commerce",
+    "country": "Netherlands",
+    "total_spent_usd": 82556,
+    "hire_rate_pct": 78,
+    "rating": 4.8,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "Docker",
+        "React"
+      ],
+      "budget_ceiling_usd": 4963,
+      "price_sensitivity": "medium",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 200,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-034",
+    "company_name": "Media & Entertainment Dynamics 34",
+    "industry": "Media & Entertainment",
+    "country": "Canada",
+    "total_spent_usd": 161683,
+    "hire_rate_pct": 92,
+    "rating": 4.8,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "SQL",
+        "Python"
+      ],
+      "budget_ceiling_usd": 5860,
+      "price_sensitivity": "medium",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 200,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-035",
+    "company_name": "EdTech Dynamics 35",
+    "industry": "EdTech",
+    "country": "Canada",
+    "total_spent_usd": 163271,
+    "hire_rate_pct": 95,
+    "rating": 4.7,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "Docker",
+        "SQL"
+      ],
+      "budget_ceiling_usd": 5500,
+      "price_sensitivity": "medium",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 200,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-036",
+    "company_name": "EdTech Dynamics 36",
+    "industry": "EdTech",
+    "country": "Germany",
+    "total_spent_usd": 89586,
+    "hire_rate_pct": 90,
+    "rating": 5.0,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "Python",
+        "TypeScript"
+      ],
+      "budget_ceiling_usd": 2785,
+      "price_sensitivity": "medium",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 300,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-037",
+    "company_name": "EdTech Dynamics 37",
+    "industry": "EdTech",
+    "country": "Singapore",
+    "total_spent_usd": 52055,
+    "hire_rate_pct": 61,
+    "rating": 4.9,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "PostgreSQL",
+        "TypeScript"
+      ],
+      "budget_ceiling_usd": 23172,
+      "price_sensitivity": "low",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 200,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-038",
+    "company_name": "FinTech Dynamics 38",
+    "industry": "FinTech",
+    "country": "Switzerland",
+    "total_spent_usd": 108590,
+    "hire_rate_pct": 69,
+    "rating": 4.8,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "Docker",
+        "SQL"
+      ],
+      "budget_ceiling_usd": 2997,
+      "price_sensitivity": "medium",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 250,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-039",
+    "company_name": "SaaS Dynamics 39",
+    "industry": "SaaS",
+    "country": "Australia",
+    "total_spent_usd": 88450,
+    "hire_rate_pct": 69,
+    "rating": 4.6,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "FastAPI",
+        "PostgreSQL"
+      ],
+      "budget_ceiling_usd": 1936,
+      "price_sensitivity": "high",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 200,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-040",
+    "company_name": "FinTech Dynamics 40",
+    "industry": "FinTech",
+    "country": "France",
+    "total_spent_usd": 161713,
+    "hire_rate_pct": 80,
+    "rating": 4.8,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "TypeScript",
+        "Docker"
+      ],
+      "budget_ceiling_usd": 5661,
+      "price_sensitivity": "medium",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 300,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-041",
+    "company_name": "Media & Entertainment Dynamics 41",
+    "industry": "Media & Entertainment",
+    "country": "Netherlands",
+    "total_spent_usd": 156858,
+    "hire_rate_pct": 89,
+    "rating": 4.8,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "TypeScript",
+        "Docker"
+      ],
+      "budget_ceiling_usd": 1426,
+      "price_sensitivity": "high",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 300,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-042",
+    "company_name": "E-Commerce Dynamics 42",
+    "industry": "E-Commerce",
+    "country": "France",
+    "total_spent_usd": 131734,
+    "hire_rate_pct": 95,
+    "rating": 4.9,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "PostgreSQL",
+        "Docker"
+      ],
+      "budget_ceiling_usd": 1020,
+      "price_sensitivity": "high",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 300,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-043",
+    "company_name": "HealthTech Dynamics 43",
+    "industry": "HealthTech",
+    "country": "Singapore",
+    "total_spent_usd": 138227,
+    "hire_rate_pct": 59,
+    "rating": 4.6,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "PostgreSQL",
+        "SQL"
+      ],
+      "budget_ceiling_usd": 20714,
+      "price_sensitivity": "low",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 300,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-044",
+    "company_name": "Media & Entertainment Dynamics 44",
+    "industry": "Media & Entertainment",
+    "country": "United States",
+    "total_spent_usd": 130362,
+    "hire_rate_pct": 63,
+    "rating": 4.6,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "TypeScript",
+        "PostgreSQL"
+      ],
+      "budget_ceiling_usd": 4354,
+      "price_sensitivity": "medium",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 300,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-045",
+    "company_name": "FinTech Dynamics 45",
+    "industry": "FinTech",
+    "country": "Australia",
+    "total_spent_usd": 39761,
+    "hire_rate_pct": 65,
+    "rating": 4.9,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "TypeScript",
+        "Docker"
+      ],
+      "budget_ceiling_usd": 1169,
+      "price_sensitivity": "high",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 200,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-046",
+    "company_name": "SaaS Dynamics 46",
+    "industry": "SaaS",
+    "country": "United States",
+    "total_spent_usd": 112949,
+    "hire_rate_pct": 70,
+    "rating": 4.7,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "PostgreSQL",
+        "FastAPI"
+      ],
+      "budget_ceiling_usd": 5820,
+      "price_sensitivity": "medium",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 250,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-047",
+    "company_name": "FinTech Dynamics 47",
+    "industry": "FinTech",
+    "country": "Switzerland",
+    "total_spent_usd": 31182,
+    "hire_rate_pct": 74,
+    "rating": 4.7,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "PostgreSQL",
+        "Docker"
+      ],
+      "budget_ceiling_usd": 2885,
+      "price_sensitivity": "medium",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 300,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-048",
+    "company_name": "EdTech Dynamics 48",
+    "industry": "EdTech",
+    "country": "United States",
+    "total_spent_usd": 46246,
+    "hire_rate_pct": 72,
+    "rating": 4.7,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "SQL",
+        "Docker"
+      ],
+      "budget_ceiling_usd": 12088,
+      "price_sensitivity": "low",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 200,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-049",
+    "company_name": "EdTech Dynamics 49",
+    "industry": "EdTech",
+    "country": "Singapore",
+    "total_spent_usd": 97022,
+    "hire_rate_pct": 60,
+    "rating": 4.6,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "TypeScript",
+        "React"
+      ],
+      "budget_ceiling_usd": 4299,
+      "price_sensitivity": "medium",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 250,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "client_id": "GIGSIM-CLIENT-050",
+    "company_name": "Logistics Dynamics 50",
+    "industry": "Logistics",
+    "country": "Australia",
+    "total_spent_usd": 7114,
+    "hire_rate_pct": 94,
+    "rating": 4.9,
+    "hidden_preferences": {
+      "must_have_skills": [
+        "Docker",
+        "Python"
+      ],
+      "budget_ceiling_usd": 4206,
+      "price_sensitivity": "medium",
+      "dislike_generic_openings": true,
+      "prefers_evidence_citations": true,
+      "max_acceptable_proposal_words": 250,
+      "penalty_for_fluff_words": [
+        "passionate",
+        "guru",
+        "rockstar",
+        "guarantee 100%"
+      ]
+    },
+    "eval_prompt_template": "You are an experienced hiring manager at {company_name} in the {industry} sector. Review the freelancer's proposal and evidence citations. Reject immediately if it contains generic boilerplate, lacks verifiable evidence IDs, or exceeds ${budget_ceiling_usd}. If it cites relevant evidence and directly addresses the problem, schedule an interview.",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  }
+]

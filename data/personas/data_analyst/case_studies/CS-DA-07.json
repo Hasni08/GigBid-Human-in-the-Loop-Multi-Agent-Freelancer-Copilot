@@ -1,0 +1,18 @@
+{
+  "evidence_id": "CS-DA-07",
+  "persona_id": "persona-data-analyst",
+  "type": "case_study",
+  "title": "Automated Data Quality & Anomaly Testing with Great Expectations",
+  "summary": "Integrated 85 data quality assertions into daily ELT pipeline using Great Expectations, preventing corrupt revenue metrics from reaching dashboards.",
+  "skills": [
+    "Great Expectations",
+    "Python",
+    "dbt Core"
+  ],
+  "outcome": "Zero bad data incidents in 12 months",
+  "date": "2025-02-01",
+  "client_industry": "HealthTech",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

@@ -1,0 +1,20 @@
+{
+  "evidence_id": "CS-AIML-05",
+  "persona_id": "persona-ai-ml",
+  "type": "case_study",
+  "title": "Real-Time Anomaly Detection for Financial Transactions",
+  "summary": "Implemented unsupervised isolation forest and autoencoder pipeline processing 10k transactions/sec with under 15ms p95 latency.",
+  "skills": [
+    "PyTorch",
+    "FastAPI",
+    "Docker",
+    "Redis",
+    "Python"
+  ],
+  "outcome": "Deployed - $1.2M fraud prevented",
+  "date": "2026-07-04",
+  "client_industry": "Logistics",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

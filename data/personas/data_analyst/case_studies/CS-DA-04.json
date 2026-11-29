@@ -1,0 +1,19 @@
+{
+  "evidence_id": "CS-DA-04",
+  "persona_id": "persona-data-analyst",
+  "type": "case_study",
+  "title": "Customer Retention & Cohort Churn Survival Analysis",
+  "summary": "Modeled customer lifetime curves using Kaplan-Meier and Cox Proportional Hazards in Python. Identified key drop-off point at day 45.",
+  "skills": [
+    "Python",
+    "Pandas",
+    "Statistical Modeling",
+    "Cohort Analysis"
+  ],
+  "outcome": "Insights guided $400k retention campaign",
+  "date": "2026-06-28",
+  "client_industry": "SaaS",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

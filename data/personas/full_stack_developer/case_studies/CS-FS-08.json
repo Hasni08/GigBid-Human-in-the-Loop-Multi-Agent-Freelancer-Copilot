@@ -1,0 +1,19 @@
+{
+  "evidence_id": "CS-FS-08",
+  "persona_id": "persona-fullstack",
+  "type": "case_study",
+  "title": "GraphQL Federation Gateway for Distributed Services",
+  "summary": "Consolidated 6 legacy backend services into a unified Apollo Federation GraphQL schema with automated query complexity analysis.",
+  "skills": [
+    "GraphQL",
+    "Node.js",
+    "Docker",
+    "TypeScript"
+  ],
+  "outcome": "Reduced mobile payload size by 45%",
+  "date": "2026-09-15",
+  "client_industry": "HealthTech",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

@@ -1,0 +1,2252 @@
+[
+  {
+    "proposal_id": "PROP-AI_M-001",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2221,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Transformers, PyTorch, Docker. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-14: Model Quantization & ONNX Runtime Optimization), I delivered: Quantized RoBERTa and Mistral-7B models to INT8 and FP8 with TensorRT-LLM and ONNX Runtime, reducing VRAM usage by 60% with <0.5% degradation.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-14"
+    ],
+    "submitted_at": "2026-09-29",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-002",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1958,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Kubernetes. I have substantial experience building similar architectures.\n\nIn a recent project (CS-AIML-20: End-to-End MLOps Pipeline on Kubernetes with MLflow), I delivered: Designed GitOps continuous training, validation, and auto-rollback pipeline for 8 production models with Prometheus and Grafana alerting.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-20"
+    ],
+    "submitted_at": "2026-02-03",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-003",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2762,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Qdrant, and I recently shipped an identical solution (Vector Database Benchmarking Suite across 10M Vectors).\n\nIn a recent project (CS-AIML-18: Vector Database Benchmarking Suite across 10M Vectors), I delivered: Evaluated Qdrant, Milvus, and PGVector on latency, index build time, and filtering throughput across 10M 1536-dim embeddings.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-18"
+    ],
+    "submitted_at": "2025-07-06",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-004",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2396,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Scikit-Learn, and I recently shipped an identical solution (Tabular Customer Churn Prediction Engine).\n\nIn a recent project (CS-AIML-04: Tabular Customer Churn Prediction Engine), I delivered: Engineered gradient boosted tree models (XGBoost, LightGBM) on 2M telecom subscriber records with SHAP explainability. Lifted early churn retention by 23%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-04"
+    ],
+    "submitted_at": "2025-08-04",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-005",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2574,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Python. I have substantial experience building similar architectures.\n\nIn a recent project (CS-AIML-09: Time Series Sales Forecasting with DeepAR and Prophet), I delivered: Developed hierarchical SKU-level demand forecasting model for 15k inventory items, decreasing stockout frequency by 31%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-09"
+    ],
+    "submitted_at": "2025-12-07",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-006",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1890,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Python. I have substantial experience building similar architectures.\n\nIn a recent project (CS-AIML-10: Whisper Audio Transcription & Diarization Microservice), I delivered: Packaged Faster-Whisper with PyAnnote speaker diarization as an async Celery worker service, transcribing 500 hours of audio daily.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-10"
+    ],
+    "submitted_at": "2026-08-12",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-007",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2990,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Python. I have substantial experience building similar architectures.\n\nIn a recent project (CS-AIML-09: Time Series Sales Forecasting with DeepAR and Prophet), I delivered: Developed hierarchical SKU-level demand forecasting model for 15k inventory items, decreasing stockout frequency by 31%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-09"
+    ],
+    "submitted_at": "2026-02-17",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-008",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2869,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Python, Docker, FastAPI. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-17: Automated Code Review Bot with Static Analysis & LLM Critique), I delivered: Built GitHub Action bot checking PRs for security vulnerabilities, style compliance, and unit test coverage using Claude 3.5 Sonnet and AST parsing.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-17"
+    ],
+    "submitted_at": "2026-09-07",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-009",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2723,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Python, FastAPI, Docker. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-10: Whisper Audio Transcription & Diarization Microservice), I delivered: Packaged Faster-Whisper with PyAnnote speaker diarization as an async Celery worker service, transcribing 500 hours of audio daily.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-10"
+    ],
+    "submitted_at": "2025-12-08",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-010",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1313,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Pinecone. I have substantial experience building similar architectures.\n\nIn a recent project (CS-AIML-07: Multimodal Semantic Image & Catalog Search Engine), I delivered: Built CLIP-based embedding search over 1.2M retail inventory items with Pinecone and FastAPI. Improved conversion rate from search by 18%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-07"
+    ],
+    "submitted_at": "2026-04-23",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-011",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2952,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Qdrant, PostgreSQL, Python. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-18: Vector Database Benchmarking Suite across 10M Vectors), I delivered: Evaluated Qdrant, Milvus, and PGVector on latency, index build time, and filtering throughput across 10M 1536-dim embeddings.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-18"
+    ],
+    "submitted_at": "2025-09-28",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-012",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2226,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in RAG Systems, Qdrant, Python. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-01: Production Enterprise RAG with Hybrid Search & Reranking), I delivered: Designed and deployed a HIPAA-compliant hybrid RAG pipeline indexing 500k clinical records using Qdrant and BGE-M3. Achieved 94% Recall@5 with cross-encoder reranking.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-01"
+    ],
+    "submitted_at": "2026-05-19",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-013",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2902,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Scikit-Learn. I have substantial experience building similar architectures.\n\nIn a recent project (CS-AIML-04: Tabular Customer Churn Prediction Engine), I delivered: Engineered gradient boosted tree models (XGBoost, LightGBM) on 2M telecom subscriber records with SHAP explainability. Lifted early churn retention by 23%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-04"
+    ],
+    "submitted_at": "2026-04-29",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-014",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1490,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Python, FastAPI, Docker. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-10: Whisper Audio Transcription & Diarization Microservice), I delivered: Packaged Faster-Whisper with PyAnnote speaker diarization as an async Celery worker service, transcribing 500 hours of audio daily.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-10"
+    ],
+    "submitted_at": "2026-10-02",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-015",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2939,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Python, and I recently shipped an identical solution (Voice Agent with Streaming Audio & Low-Latency LLM).\n\nIn a recent project (CS-AIML-19: Voice Agent with Streaming Audio & Low-Latency LLM), I delivered: Built WebRTC bidirectional voice conversational agent with Cartesia TTS and Groq LLM, sustaining sub-400ms end-to-end response latency.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-19"
+    ],
+    "submitted_at": "2026-09-21",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-016",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2671,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Hugging Face, and I recently shipped an identical solution (Clinical NLP Entity Masking & De-identification).\n\nIn a recent project (CS-AIML-16: Clinical NLP Entity Masking & De-identification), I delivered: Trained custom Named Entity Recognition (NER) pipeline detecting PHI/PII with 99.8% recall across patient medical records.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-16"
+    ],
+    "submitted_at": "2026-09-26",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-017",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2568,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Qdrant, PostgreSQL, Python. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-18: Vector Database Benchmarking Suite across 10M Vectors), I delivered: Evaluated Qdrant, Milvus, and PGVector on latency, index build time, and filtering throughput across 10M 1536-dim embeddings.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-18"
+    ],
+    "submitted_at": "2026-08-28",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-018",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2939,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Hugging Face, and I recently shipped an identical solution (Clinical NLP Entity Masking & De-identification).\n\nIn a recent project (CS-AIML-16: Clinical NLP Entity Masking & De-identification), I delivered: Trained custom Named Entity Recognition (NER) pipeline detecting PHI/PII with 99.8% recall across patient medical records.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-16"
+    ],
+    "submitted_at": "2026-01-23",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-019",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2786,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Python, and I recently shipped an identical solution (Automated Code Review Bot with Static Analysis & LLM Critique).\n\nIn a recent project (CS-AIML-17: Automated Code Review Bot with Static Analysis & LLM Critique), I delivered: Built GitHub Action bot checking PRs for security vulnerabilities, style compliance, and unit test coverage using Claude 3.5 Sonnet and AST parsing.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-17"
+    ],
+    "submitted_at": "2025-12-25",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-020",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2902,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Pinecone. I have substantial experience building similar architectures.\n\nIn a recent project (CS-AIML-07: Multimodal Semantic Image & Catalog Search Engine), I delivered: Built CLIP-based embedding search over 1.2M retail inventory items with Pinecone and FastAPI. Improved conversion rate from search by 18%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-07"
+    ],
+    "submitted_at": "2026-01-28",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-021",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2460,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Pinecone, PyTorch, FastAPI. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-07: Multimodal Semantic Image & Catalog Search Engine), I delivered: Built CLIP-based embedding search over 1.2M retail inventory items with Pinecone and FastAPI. Improved conversion rate from search by 18%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-07"
+    ],
+    "submitted_at": "2026-05-25",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-022",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1897,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Python. I have substantial experience building similar architectures.\n\nIn a recent project (CS-AIML-12: Synthetic Data Generation with Differential Privacy), I delivered: Constructed CTGAN and LLM synthetic data generators to produce HIPAA-compliant synthetic electronic health records for testing third-party models.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-12"
+    ],
+    "submitted_at": "2025-07-28",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-023",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1507,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Scikit-Learn. I have substantial experience building similar architectures.\n\nIn a recent project (CS-AIML-04: Tabular Customer Churn Prediction Engine), I delivered: Engineered gradient boosted tree models (XGBoost, LightGBM) on 2M telecom subscriber records with SHAP explainability. Lifted early churn retention by 23%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-04"
+    ],
+    "submitted_at": "2026-07-08",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-024",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2204,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding RAG Systems, and I recently shipped an identical solution (Production Enterprise RAG with Hybrid Search & Reranking).\n\nIn a recent project (CS-AIML-01: Production Enterprise RAG with Hybrid Search & Reranking), I delivered: Designed and deployed a HIPAA-compliant hybrid RAG pipeline indexing 500k clinical records using Qdrant and BGE-M3. Achieved 94% Recall@5 with cross-encoder reranking.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-01"
+    ],
+    "submitted_at": "2026-01-21",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-025",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1014,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Python, and I recently shipped an identical solution (Automated Knowledge Graph Extraction from Unstructured PDFs).\n\nIn a recent project (CS-AIML-08: Automated Knowledge Graph Extraction from Unstructured PDFs), I delivered: Created an agentic entity-relation extraction pipeline using spaCy and Neo4j, converting 40k research papers into a queryable GraphRAG structure.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-08"
+    ],
+    "submitted_at": "2026-09-25",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-026",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1468,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Fine-Tuning (LoRA/QLoRA), Hugging Face, PyTorch. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-02: Fine-Tuning QLoRA Llama-3 8B for Legal Contract Analysis), I delivered: Fine-tuned open-weights Llama-3 8B using QLoRA and Unsloth for contract clause extraction. Reduced token costs by 82% compared to GPT-4 while matching extraction F1 of 0.91.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-02"
+    ],
+    "submitted_at": "2026-09-27",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-027",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1145,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in LangGraph, Python, Qdrant. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-11: Self-RAG and Corrective RAG with Document Quality Grading), I delivered: Implemented an agentic self-reflection loop that grades retrieved document relevance and triggers query expansion if confidence falls below threshold.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-11"
+    ],
+    "submitted_at": "2026-02-10",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-028",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1438,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Hugging Face, and I recently shipped an identical solution (Clinical NLP Entity Masking & De-identification).\n\nIn a recent project (CS-AIML-16: Clinical NLP Entity Masking & De-identification), I delivered: Trained custom Named Entity Recognition (NER) pipeline detecting PHI/PII with 99.8% recall across patient medical records.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-16"
+    ],
+    "submitted_at": "2026-01-28",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-029",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2180,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Python, and I recently shipped an identical solution (Voice Agent with Streaming Audio & Low-Latency LLM).\n\nIn a recent project (CS-AIML-19: Voice Agent with Streaming Audio & Low-Latency LLM), I delivered: Built WebRTC bidirectional voice conversational agent with Cartesia TTS and Groq LLM, sustaining sub-400ms end-to-end response latency.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-19"
+    ],
+    "submitted_at": "2026-03-03",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-030",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2653,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Hugging Face, and I recently shipped an identical solution (Clinical NLP Entity Masking & De-identification).\n\nIn a recent project (CS-AIML-16: Clinical NLP Entity Masking & De-identification), I delivered: Trained custom Named Entity Recognition (NER) pipeline detecting PHI/PII with 99.8% recall across patient medical records.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-16"
+    ],
+    "submitted_at": "2026-04-06",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-031",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2349,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Scikit-Learn, and I recently shipped an identical solution (Tabular Customer Churn Prediction Engine).\n\nIn a recent project (CS-AIML-04: Tabular Customer Churn Prediction Engine), I delivered: Engineered gradient boosted tree models (XGBoost, LightGBM) on 2M telecom subscriber records with SHAP explainability. Lifted early churn retention by 23%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-04"
+    ],
+    "submitted_at": "2026-03-25",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-032",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1956,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Transformers. I have substantial experience building similar architectures.\n\nIn a recent project (CS-AIML-14: Model Quantization & ONNX Runtime Optimization), I delivered: Quantized RoBERTa and Mistral-7B models to INT8 and FP8 with TensorRT-LLM and ONNX Runtime, reducing VRAM usage by 60% with <0.5% degradation.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-14"
+    ],
+    "submitted_at": "2025-08-15",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-033",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1124,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Scikit-Learn, Python, MLflow. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-04: Tabular Customer Churn Prediction Engine), I delivered: Engineered gradient boosted tree models (XGBoost, LightGBM) on 2M telecom subscriber records with SHAP explainability. Lifted early churn retention by 23%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-04"
+    ],
+    "submitted_at": "2026-04-08",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-034",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1509,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Scikit-Learn, Python, MLflow. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-04: Tabular Customer Churn Prediction Engine), I delivered: Engineered gradient boosted tree models (XGBoost, LightGBM) on 2M telecom subscriber records with SHAP explainability. Lifted early churn retention by 23%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-04"
+    ],
+    "submitted_at": "2026-07-25",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-035",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1287,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding LangChain, and I recently shipped an identical solution (Agentic Web Research Assistant with Tool Grounding).\n\nIn a recent project (CS-AIML-15: Agentic Web Research Assistant with Tool Grounding), I delivered: Engineered web scraper agent that synthesizes market intelligence briefs with verifiable source citations and JSON schema enforcement.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-15"
+    ],
+    "submitted_at": "2026-03-29",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-036",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1511,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding LangChain, and I recently shipped an identical solution (Agentic Web Research Assistant with Tool Grounding).\n\nIn a recent project (CS-AIML-15: Agentic Web Research Assistant with Tool Grounding), I delivered: Engineered web scraper agent that synthesizes market intelligence briefs with verifiable source citations and JSON schema enforcement.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-15"
+    ],
+    "submitted_at": "2025-08-10",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-037",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2654,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in LangChain, FastAPI, Python. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-15: Agentic Web Research Assistant with Tool Grounding), I delivered: Engineered web scraper agent that synthesizes market intelligence briefs with verifiable source citations and JSON schema enforcement.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-15"
+    ],
+    "submitted_at": "2025-08-16",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-038",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1103,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Scikit-Learn, Python, MLflow. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-04: Tabular Customer Churn Prediction Engine), I delivered: Engineered gradient boosted tree models (XGBoost, LightGBM) on 2M telecom subscriber records with SHAP explainability. Lifted early churn retention by 23%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-04"
+    ],
+    "submitted_at": "2025-12-02",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-039",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2984,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in RAG Systems, Qdrant, Python. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-01: Production Enterprise RAG with Hybrid Search & Reranking), I delivered: Designed and deployed a HIPAA-compliant hybrid RAG pipeline indexing 500k clinical records using Qdrant and BGE-M3. Achieved 94% Recall@5 with cross-encoder reranking.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-01"
+    ],
+    "submitted_at": "2026-09-14",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-040",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1340,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Python, LangChain, Transformers. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-08: Automated Knowledge Graph Extraction from Unstructured PDFs), I delivered: Created an agentic entity-relation extraction pipeline using spaCy and Neo4j, converting 40k research papers into a queryable GraphRAG structure.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-08"
+    ],
+    "submitted_at": "2026-04-06",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-041",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2770,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Pinecone. I have substantial experience building similar architectures.\n\nIn a recent project (CS-AIML-07: Multimodal Semantic Image & Catalog Search Engine), I delivered: Built CLIP-based embedding search over 1.2M retail inventory items with Pinecone and FastAPI. Improved conversion rate from search by 18%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-07"
+    ],
+    "submitted_at": "2026-04-09",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-042",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1776,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in vLLM, Docker, Kubernetes. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-06: High-Throughput vLLM Model Serving Cluster), I delivered: Architected distributed vLLM serving on AWS with Ray, handling 450 requests/sec with p99 latency < 80ms using continuous batching and FP8 quantization.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-06"
+    ],
+    "submitted_at": "2026-10-30",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-043",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2897,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Python, Scikit-Learn, PyTorch. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-09: Time Series Sales Forecasting with DeepAR and Prophet), I delivered: Developed hierarchical SKU-level demand forecasting model for 15k inventory items, decreasing stockout frequency by 31%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-09"
+    ],
+    "submitted_at": "2025-09-25",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-044",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1866,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Python, FastAPI, Docker. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-10: Whisper Audio Transcription & Diarization Microservice), I delivered: Packaged Faster-Whisper with PyAnnote speaker diarization as an async Celery worker service, transcribing 500 hours of audio daily.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-10"
+    ],
+    "submitted_at": "2025-11-09",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-045",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2355,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Qdrant, PostgreSQL, Python. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-18: Vector Database Benchmarking Suite across 10M Vectors), I delivered: Evaluated Qdrant, Milvus, and PGVector on latency, index build time, and filtering throughput across 10M 1536-dim embeddings.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-18"
+    ],
+    "submitted_at": "2025-10-29",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-046",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1607,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Pinecone. I have substantial experience building similar architectures.\n\nIn a recent project (CS-AIML-07: Multimodal Semantic Image & Catalog Search Engine), I delivered: Built CLIP-based embedding search over 1.2M retail inventory items with Pinecone and FastAPI. Improved conversion rate from search by 18%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-07"
+    ],
+    "submitted_at": "2026-07-12",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-047",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2506,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Python, FastAPI, Docker. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-19: Voice Agent with Streaming Audio & Low-Latency LLM), I delivered: Built WebRTC bidirectional voice conversational agent with Cartesia TTS and Groq LLM, sustaining sub-400ms end-to-end response latency.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-19"
+    ],
+    "submitted_at": "2026-01-27",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-048",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1117,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding LangGraph, and I recently shipped an identical solution (Self-RAG and Corrective RAG with Document Quality Grading).\n\nIn a recent project (CS-AIML-11: Self-RAG and Corrective RAG with Document Quality Grading), I delivered: Implemented an agentic self-reflection loop that grades retrieved document relevance and triggers query expansion if confidence falls below threshold.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-11"
+    ],
+    "submitted_at": "2026-10-06",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-049",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2882,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Python, Docker, FastAPI. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-17: Automated Code Review Bot with Static Analysis & LLM Critique), I delivered: Built GitHub Action bot checking PRs for security vulnerabilities, style compliance, and unit test coverage using Claude 3.5 Sonnet and AST parsing.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-17"
+    ],
+    "submitted_at": "2025-08-21",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-050",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2967,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Fine-Tuning (LoRA/QLoRA). I have substantial experience building similar architectures.\n\nIn a recent project (CS-AIML-02: Fine-Tuning QLoRA Llama-3 8B for Legal Contract Analysis), I delivered: Fine-tuned open-weights Llama-3 8B using QLoRA and Unsloth for contract clause extraction. Reduced token costs by 82% compared to GPT-4 while matching extraction F1 of 0.91.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-02"
+    ],
+    "submitted_at": "2026-02-13",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-051",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1140,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding vLLM, and I recently shipped an identical solution (High-Throughput vLLM Model Serving Cluster).\n\nIn a recent project (CS-AIML-06: High-Throughput vLLM Model Serving Cluster), I delivered: Architected distributed vLLM serving on AWS with Ray, handling 450 requests/sec with p99 latency < 80ms using continuous batching and FP8 quantization.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-06"
+    ],
+    "submitted_at": "2025-12-31",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-052",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1826,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Python, and I recently shipped an identical solution (Automated Knowledge Graph Extraction from Unstructured PDFs).\n\nIn a recent project (CS-AIML-08: Automated Knowledge Graph Extraction from Unstructured PDFs), I delivered: Created an agentic entity-relation extraction pipeline using spaCy and Neo4j, converting 40k research papers into a queryable GraphRAG structure.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-08"
+    ],
+    "submitted_at": "2026-08-31",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-053",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1504,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Python, FastAPI, Docker. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-19: Voice Agent with Streaming Audio & Low-Latency LLM), I delivered: Built WebRTC bidirectional voice conversational agent with Cartesia TTS and Groq LLM, sustaining sub-400ms end-to-end response latency.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-19"
+    ],
+    "submitted_at": "2026-01-08",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-054",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1167,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Kubernetes, MLflow, Docker. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-20: End-to-End MLOps Pipeline on Kubernetes with MLflow), I delivered: Designed GitOps continuous training, validation, and auto-rollback pipeline for 8 production models with Prometheus and Grafana alerting.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-20"
+    ],
+    "submitted_at": "2026-03-31",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-055",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2070,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Python, FastAPI, Docker. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-19: Voice Agent with Streaming Audio & Low-Latency LLM), I delivered: Built WebRTC bidirectional voice conversational agent with Cartesia TTS and Groq LLM, sustaining sub-400ms end-to-end response latency.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-19"
+    ],
+    "submitted_at": "2026-05-23",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-056",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2371,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Pinecone, PyTorch, FastAPI. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-07: Multimodal Semantic Image & Catalog Search Engine), I delivered: Built CLIP-based embedding search over 1.2M retail inventory items with Pinecone and FastAPI. Improved conversion rate from search by 18%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-07"
+    ],
+    "submitted_at": "2025-10-30",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-057",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1810,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Python. I have substantial experience building similar architectures.\n\nIn a recent project (CS-AIML-09: Time Series Sales Forecasting with DeepAR and Prophet), I delivered: Developed hierarchical SKU-level demand forecasting model for 15k inventory items, decreasing stockout frequency by 31%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-09"
+    ],
+    "submitted_at": "2026-08-25",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-058",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1936,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Python, FastAPI, Docker. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-10: Whisper Audio Transcription & Diarization Microservice), I delivered: Packaged Faster-Whisper with PyAnnote speaker diarization as an async Celery worker service, transcribing 500 hours of audio daily.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-10"
+    ],
+    "submitted_at": "2026-05-23",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-059",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1019,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in LangGraph, LangChain, Python. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-03: Multi-Agent Support Routing System with LangGraph), I delivered: Built an autonomous multi-agent customer ticket routing graph in LangGraph. Integrated state persistence, tool calling, and human-in-the-loop review for high-value claims.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-03"
+    ],
+    "submitted_at": "2026-03-11",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-060",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1204,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Python, FastAPI, Docker. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-19: Voice Agent with Streaming Audio & Low-Latency LLM), I delivered: Built WebRTC bidirectional voice conversational agent with Cartesia TTS and Groq LLM, sustaining sub-400ms end-to-end response latency.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-19"
+    ],
+    "submitted_at": "2026-09-24",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-061",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1543,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Python. I have substantial experience building similar architectures.\n\nIn a recent project (CS-AIML-17: Automated Code Review Bot with Static Analysis & LLM Critique), I delivered: Built GitHub Action bot checking PRs for security vulnerabilities, style compliance, and unit test coverage using Claude 3.5 Sonnet and AST parsing.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-17"
+    ],
+    "submitted_at": "2026-08-25",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-062",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2800,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in LangGraph, LangChain, Python. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-03: Multi-Agent Support Routing System with LangGraph), I delivered: Built an autonomous multi-agent customer ticket routing graph in LangGraph. Integrated state persistence, tool calling, and human-in-the-loop review for high-value claims.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-03"
+    ],
+    "submitted_at": "2026-06-28",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-063",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1897,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in vLLM. I have substantial experience building similar architectures.\n\nIn a recent project (CS-AIML-06: High-Throughput vLLM Model Serving Cluster), I delivered: Architected distributed vLLM serving on AWS with Ray, handling 450 requests/sec with p99 latency < 80ms using continuous batching and FP8 quantization.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-06"
+    ],
+    "submitted_at": "2025-08-31",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-064",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2252,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Python. I have substantial experience building similar architectures.\n\nIn a recent project (CS-AIML-10: Whisper Audio Transcription & Diarization Microservice), I delivered: Packaged Faster-Whisper with PyAnnote speaker diarization as an async Celery worker service, transcribing 500 hours of audio daily.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-10"
+    ],
+    "submitted_at": "2025-09-13",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-065",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2367,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in RAG Systems, Qdrant, Python. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-01: Production Enterprise RAG with Hybrid Search & Reranking), I delivered: Designed and deployed a HIPAA-compliant hybrid RAG pipeline indexing 500k clinical records using Qdrant and BGE-M3. Achieved 94% Recall@5 with cross-encoder reranking.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-01"
+    ],
+    "submitted_at": "2025-09-08",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-066",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2922,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Scikit-Learn. I have substantial experience building similar architectures.\n\nIn a recent project (CS-AIML-04: Tabular Customer Churn Prediction Engine), I delivered: Engineered gradient boosted tree models (XGBoost, LightGBM) on 2M telecom subscriber records with SHAP explainability. Lifted early churn retention by 23%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-04"
+    ],
+    "submitted_at": "2025-08-08",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-067",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2822,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Scikit-Learn, and I recently shipped an identical solution (Tabular Customer Churn Prediction Engine).\n\nIn a recent project (CS-AIML-04: Tabular Customer Churn Prediction Engine), I delivered: Engineered gradient boosted tree models (XGBoost, LightGBM) on 2M telecom subscriber records with SHAP explainability. Lifted early churn retention by 23%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-04"
+    ],
+    "submitted_at": "2026-09-07",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-068",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1557,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in PyTorch, FastAPI, Docker. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-05: Real-Time Anomaly Detection for Financial Transactions), I delivered: Implemented unsupervised isolation forest and autoencoder pipeline processing 10k transactions/sec with under 15ms p95 latency.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-05"
+    ],
+    "submitted_at": "2026-06-09",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-069",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1416,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in LangGraph, Python, Qdrant. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-11: Self-RAG and Corrective RAG with Document Quality Grading), I delivered: Implemented an agentic self-reflection loop that grades retrieved document relevance and triggers query expansion if confidence falls below threshold.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-11"
+    ],
+    "submitted_at": "2025-11-14",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-070",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2035,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Python, Scikit-Learn, PyTorch. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-09: Time Series Sales Forecasting with DeepAR and Prophet), I delivered: Developed hierarchical SKU-level demand forecasting model for 15k inventory items, decreasing stockout frequency by 31%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-09"
+    ],
+    "submitted_at": "2026-02-23",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-071",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1189,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Fine-Tuning (LoRA/QLoRA), and I recently shipped an identical solution (Fine-Tuning QLoRA Llama-3 8B for Legal Contract Analysis).\n\nIn a recent project (CS-AIML-02: Fine-Tuning QLoRA Llama-3 8B for Legal Contract Analysis), I delivered: Fine-tuned open-weights Llama-3 8B using QLoRA and Unsloth for contract clause extraction. Reduced token costs by 82% compared to GPT-4 while matching extraction F1 of 0.91.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-02"
+    ],
+    "submitted_at": "2025-12-11",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-072",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1090,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Python. I have substantial experience building similar architectures.\n\nIn a recent project (CS-AIML-09: Time Series Sales Forecasting with DeepAR and Prophet), I delivered: Developed hierarchical SKU-level demand forecasting model for 15k inventory items, decreasing stockout frequency by 31%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-09"
+    ],
+    "submitted_at": "2026-10-30",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-073",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2304,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in PyTorch. I have substantial experience building similar architectures.\n\nIn a recent project (CS-AIML-05: Real-Time Anomaly Detection for Financial Transactions), I delivered: Implemented unsupervised isolation forest and autoencoder pipeline processing 10k transactions/sec with under 15ms p95 latency.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-05"
+    ],
+    "submitted_at": "2026-06-19",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-074",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2129,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding LangChain, and I recently shipped an identical solution (Agentic Web Research Assistant with Tool Grounding).\n\nIn a recent project (CS-AIML-15: Agentic Web Research Assistant with Tool Grounding), I delivered: Engineered web scraper agent that synthesizes market intelligence briefs with verifiable source citations and JSON schema enforcement.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-15"
+    ],
+    "submitted_at": "2025-11-04",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-075",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1229,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in RAG Systems. I have substantial experience building similar architectures.\n\nIn a recent project (CS-AIML-01: Production Enterprise RAG with Hybrid Search & Reranking), I delivered: Designed and deployed a HIPAA-compliant hybrid RAG pipeline indexing 500k clinical records using Qdrant and BGE-M3. Achieved 94% Recall@5 with cross-encoder reranking.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-01"
+    ],
+    "submitted_at": "2026-09-23",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-076",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2117,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in PyTorch, FastAPI, Docker. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-05: Real-Time Anomaly Detection for Financial Transactions), I delivered: Implemented unsupervised isolation forest and autoencoder pipeline processing 10k transactions/sec with under 15ms p95 latency.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-05"
+    ],
+    "submitted_at": "2026-10-13",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-077",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2131,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Python, FastAPI, Docker. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-19: Voice Agent with Streaming Audio & Low-Latency LLM), I delivered: Built WebRTC bidirectional voice conversational agent with Cartesia TTS and Groq LLM, sustaining sub-400ms end-to-end response latency.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-19"
+    ],
+    "submitted_at": "2026-08-17",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-078",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1631,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Fine-Tuning (LoRA/QLoRA). I have substantial experience building similar architectures.\n\nIn a recent project (CS-AIML-02: Fine-Tuning QLoRA Llama-3 8B for Legal Contract Analysis), I delivered: Fine-tuned open-weights Llama-3 8B using QLoRA and Unsloth for contract clause extraction. Reduced token costs by 82% compared to GPT-4 while matching extraction F1 of 0.91.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-02"
+    ],
+    "submitted_at": "2026-04-28",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-079",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2840,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Fine-Tuning (LoRA/QLoRA), Hugging Face, PyTorch. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-02: Fine-Tuning QLoRA Llama-3 8B for Legal Contract Analysis), I delivered: Fine-tuned open-weights Llama-3 8B using QLoRA and Unsloth for contract clause extraction. Reduced token costs by 82% compared to GPT-4 while matching extraction F1 of 0.91.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-02"
+    ],
+    "submitted_at": "2026-05-01",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-080",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2365,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Python, and I recently shipped an identical solution (Automated Knowledge Graph Extraction from Unstructured PDFs).\n\nIn a recent project (CS-AIML-08: Automated Knowledge Graph Extraction from Unstructured PDFs), I delivered: Created an agentic entity-relation extraction pipeline using spaCy and Neo4j, converting 40k research papers into a queryable GraphRAG structure.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-08"
+    ],
+    "submitted_at": "2026-09-09",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-081",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2810,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Qdrant. I have substantial experience building similar architectures.\n\nIn a recent project (CS-AIML-18: Vector Database Benchmarking Suite across 10M Vectors), I delivered: Evaluated Qdrant, Milvus, and PGVector on latency, index build time, and filtering throughput across 10M 1536-dim embeddings.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-18"
+    ],
+    "submitted_at": "2025-08-10",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-082",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2534,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Kubernetes. I have substantial experience building similar architectures.\n\nIn a recent project (CS-AIML-20: End-to-End MLOps Pipeline on Kubernetes with MLflow), I delivered: Designed GitOps continuous training, validation, and auto-rollback pipeline for 8 production models with Prometheus and Grafana alerting.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-20"
+    ],
+    "submitted_at": "2026-08-13",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-083",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2770,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Python, LangChain, Transformers. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-08: Automated Knowledge Graph Extraction from Unstructured PDFs), I delivered: Created an agentic entity-relation extraction pipeline using spaCy and Neo4j, converting 40k research papers into a queryable GraphRAG structure.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-08"
+    ],
+    "submitted_at": "2026-08-09",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-084",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2805,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in vLLM, Docker, Kubernetes. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-06: High-Throughput vLLM Model Serving Cluster), I delivered: Architected distributed vLLM serving on AWS with Ray, handling 450 requests/sec with p99 latency < 80ms using continuous batching and FP8 quantization.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-06"
+    ],
+    "submitted_at": "2026-04-03",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-085",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2602,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding LangGraph, and I recently shipped an identical solution (Self-RAG and Corrective RAG with Document Quality Grading).\n\nIn a recent project (CS-AIML-11: Self-RAG and Corrective RAG with Document Quality Grading), I delivered: Implemented an agentic self-reflection loop that grades retrieved document relevance and triggers query expansion if confidence falls below threshold.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-11"
+    ],
+    "submitted_at": "2025-07-12",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-086",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1546,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Python. I have substantial experience building similar architectures.\n\nIn a recent project (CS-AIML-08: Automated Knowledge Graph Extraction from Unstructured PDFs), I delivered: Created an agentic entity-relation extraction pipeline using spaCy and Neo4j, converting 40k research papers into a queryable GraphRAG structure.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-08"
+    ],
+    "submitted_at": "2026-08-11",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-087",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1783,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Scikit-Learn, Python, MLflow. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-04: Tabular Customer Churn Prediction Engine), I delivered: Engineered gradient boosted tree models (XGBoost, LightGBM) on 2M telecom subscriber records with SHAP explainability. Lifted early churn retention by 23%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-04"
+    ],
+    "submitted_at": "2025-08-11",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-088",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1455,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Hugging Face, and I recently shipped an identical solution (Clinical NLP Entity Masking & De-identification).\n\nIn a recent project (CS-AIML-16: Clinical NLP Entity Masking & De-identification), I delivered: Trained custom Named Entity Recognition (NER) pipeline detecting PHI/PII with 99.8% recall across patient medical records.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-16"
+    ],
+    "submitted_at": "2026-07-21",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-089",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1716,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in LangChain, FastAPI, Python. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-15: Agentic Web Research Assistant with Tool Grounding), I delivered: Engineered web scraper agent that synthesizes market intelligence briefs with verifiable source citations and JSON schema enforcement.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-15"
+    ],
+    "submitted_at": "2026-05-28",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-090",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1456,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Python, LangChain, Transformers. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-08: Automated Knowledge Graph Extraction from Unstructured PDFs), I delivered: Created an agentic entity-relation extraction pipeline using spaCy and Neo4j, converting 40k research papers into a queryable GraphRAG structure.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-08"
+    ],
+    "submitted_at": "2026-10-19",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-091",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1672,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in PyTorch, Python, Redis. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-13: Recommendation System Matrix Factorization & Two-Tower DNN), I delivered: Trained two-tower neural collaborative filtering model on 50M implicit interaction signals, improving CTR by 14.5% over collaborative filtering baseline.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-13"
+    ],
+    "submitted_at": "2026-06-11",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-092",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1719,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Python, Scikit-Learn, PyTorch. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-09: Time Series Sales Forecasting with DeepAR and Prophet), I delivered: Developed hierarchical SKU-level demand forecasting model for 15k inventory items, decreasing stockout frequency by 31%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-09"
+    ],
+    "submitted_at": "2025-12-07",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-093",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1678,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Qdrant. I have substantial experience building similar architectures.\n\nIn a recent project (CS-AIML-18: Vector Database Benchmarking Suite across 10M Vectors), I delivered: Evaluated Qdrant, Milvus, and PGVector on latency, index build time, and filtering throughput across 10M 1536-dim embeddings.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-18"
+    ],
+    "submitted_at": "2025-07-08",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-094",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1365,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Python, and I recently shipped an identical solution (Time Series Sales Forecasting with DeepAR and Prophet).\n\nIn a recent project (CS-AIML-09: Time Series Sales Forecasting with DeepAR and Prophet), I delivered: Developed hierarchical SKU-level demand forecasting model for 15k inventory items, decreasing stockout frequency by 31%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-09"
+    ],
+    "submitted_at": "2026-01-07",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-095",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1078,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Python, Scikit-Learn, PyTorch. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-09: Time Series Sales Forecasting with DeepAR and Prophet), I delivered: Developed hierarchical SKU-level demand forecasting model for 15k inventory items, decreasing stockout frequency by 31%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-09"
+    ],
+    "submitted_at": "2026-09-06",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-096",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2492,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Python, PyTorch, Scikit-Learn. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-12: Synthetic Data Generation with Differential Privacy), I delivered: Constructed CTGAN and LLM synthetic data generators to produce HIPAA-compliant synthetic electronic health records for testing third-party models.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-12"
+    ],
+    "submitted_at": "2025-09-24",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-097",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2047,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Kubernetes. I have substantial experience building similar architectures.\n\nIn a recent project (CS-AIML-20: End-to-End MLOps Pipeline on Kubernetes with MLflow), I delivered: Designed GitOps continuous training, validation, and auto-rollback pipeline for 8 production models with Prometheus and Grafana alerting.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-20"
+    ],
+    "submitted_at": "2026-09-02",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-098",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1389,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Python. I have substantial experience building similar architectures.\n\nIn a recent project (CS-AIML-19: Voice Agent with Streaming Audio & Low-Latency LLM), I delivered: Built WebRTC bidirectional voice conversational agent with Cartesia TTS and Groq LLM, sustaining sub-400ms end-to-end response latency.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-19"
+    ],
+    "submitted_at": "2026-06-23",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-099",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1003,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Transformers, and I recently shipped an identical solution (Model Quantization & ONNX Runtime Optimization).\n\nIn a recent project (CS-AIML-14: Model Quantization & ONNX Runtime Optimization), I delivered: Quantized RoBERTa and Mistral-7B models to INT8 and FP8 with TensorRT-LLM and ONNX Runtime, reducing VRAM usage by 60% with <0.5% degradation.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-14"
+    ],
+    "submitted_at": "2026-02-07",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-100",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2406,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Qdrant, PostgreSQL, Python. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-18: Vector Database Benchmarking Suite across 10M Vectors), I delivered: Evaluated Qdrant, Milvus, and PGVector on latency, index build time, and filtering throughput across 10M 1536-dim embeddings.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-18"
+    ],
+    "submitted_at": "2025-10-28",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-101",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1745,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Pinecone, PyTorch, FastAPI. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-07: Multimodal Semantic Image & Catalog Search Engine), I delivered: Built CLIP-based embedding search over 1.2M retail inventory items with Pinecone and FastAPI. Improved conversion rate from search by 18%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-07"
+    ],
+    "submitted_at": "2026-03-25",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-102",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2276,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding LangGraph, and I recently shipped an identical solution (Self-RAG and Corrective RAG with Document Quality Grading).\n\nIn a recent project (CS-AIML-11: Self-RAG and Corrective RAG with Document Quality Grading), I delivered: Implemented an agentic self-reflection loop that grades retrieved document relevance and triggers query expansion if confidence falls below threshold.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-11"
+    ],
+    "submitted_at": "2026-05-24",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-103",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2474,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Scikit-Learn, Python, MLflow. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-04: Tabular Customer Churn Prediction Engine), I delivered: Engineered gradient boosted tree models (XGBoost, LightGBM) on 2M telecom subscriber records with SHAP explainability. Lifted early churn retention by 23%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-04"
+    ],
+    "submitted_at": "2025-07-28",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-104",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2365,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Python. I have substantial experience building similar architectures.\n\nIn a recent project (CS-AIML-10: Whisper Audio Transcription & Diarization Microservice), I delivered: Packaged Faster-Whisper with PyAnnote speaker diarization as an async Celery worker service, transcribing 500 hours of audio daily.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-10"
+    ],
+    "submitted_at": "2026-04-05",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-105",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2135,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Python. I have substantial experience building similar architectures.\n\nIn a recent project (CS-AIML-10: Whisper Audio Transcription & Diarization Microservice), I delivered: Packaged Faster-Whisper with PyAnnote speaker diarization as an async Celery worker service, transcribing 500 hours of audio daily.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-10"
+    ],
+    "submitted_at": "2026-08-27",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-106",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2387,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding PyTorch, and I recently shipped an identical solution (Recommendation System Matrix Factorization & Two-Tower DNN).\n\nIn a recent project (CS-AIML-13: Recommendation System Matrix Factorization & Two-Tower DNN), I delivered: Trained two-tower neural collaborative filtering model on 50M implicit interaction signals, improving CTR by 14.5% over collaborative filtering baseline.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-13"
+    ],
+    "submitted_at": "2025-10-13",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-107",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2165,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Kubernetes, MLflow, Docker. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-20: End-to-End MLOps Pipeline on Kubernetes with MLflow), I delivered: Designed GitOps continuous training, validation, and auto-rollback pipeline for 8 production models with Prometheus and Grafana alerting.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-20"
+    ],
+    "submitted_at": "2026-05-30",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-108",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1622,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in RAG Systems. I have substantial experience building similar architectures.\n\nIn a recent project (CS-AIML-01: Production Enterprise RAG with Hybrid Search & Reranking), I delivered: Designed and deployed a HIPAA-compliant hybrid RAG pipeline indexing 500k clinical records using Qdrant and BGE-M3. Achieved 94% Recall@5 with cross-encoder reranking.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-01"
+    ],
+    "submitted_at": "2026-06-07",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-109",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2242,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Python, and I recently shipped an identical solution (Voice Agent with Streaming Audio & Low-Latency LLM).\n\nIn a recent project (CS-AIML-19: Voice Agent with Streaming Audio & Low-Latency LLM), I delivered: Built WebRTC bidirectional voice conversational agent with Cartesia TTS and Groq LLM, sustaining sub-400ms end-to-end response latency.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-19"
+    ],
+    "submitted_at": "2025-11-30",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-110",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1905,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in LangChain. I have substantial experience building similar architectures.\n\nIn a recent project (CS-AIML-15: Agentic Web Research Assistant with Tool Grounding), I delivered: Engineered web scraper agent that synthesizes market intelligence briefs with verifiable source citations and JSON schema enforcement.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-15"
+    ],
+    "submitted_at": "2025-11-20",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-111",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2625,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Hugging Face, and I recently shipped an identical solution (Clinical NLP Entity Masking & De-identification).\n\nIn a recent project (CS-AIML-16: Clinical NLP Entity Masking & De-identification), I delivered: Trained custom Named Entity Recognition (NER) pipeline detecting PHI/PII with 99.8% recall across patient medical records.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-16"
+    ],
+    "submitted_at": "2025-07-27",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-112",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2349,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in vLLM, Docker, Kubernetes. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-06: High-Throughput vLLM Model Serving Cluster), I delivered: Architected distributed vLLM serving on AWS with Ray, handling 450 requests/sec with p99 latency < 80ms using continuous batching and FP8 quantization.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-06"
+    ],
+    "submitted_at": "2026-09-18",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-113",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1686,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Kubernetes. I have substantial experience building similar architectures.\n\nIn a recent project (CS-AIML-20: End-to-End MLOps Pipeline on Kubernetes with MLflow), I delivered: Designed GitOps continuous training, validation, and auto-rollback pipeline for 8 production models with Prometheus and Grafana alerting.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-20"
+    ],
+    "submitted_at": "2026-09-14",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-114",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2377,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Python, LangChain, Transformers. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-08: Automated Knowledge Graph Extraction from Unstructured PDFs), I delivered: Created an agentic entity-relation extraction pipeline using spaCy and Neo4j, converting 40k research papers into a queryable GraphRAG structure.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-08"
+    ],
+    "submitted_at": "2026-05-26",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-115",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1301,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Pinecone, and I recently shipped an identical solution (Multimodal Semantic Image & Catalog Search Engine).\n\nIn a recent project (CS-AIML-07: Multimodal Semantic Image & Catalog Search Engine), I delivered: Built CLIP-based embedding search over 1.2M retail inventory items with Pinecone and FastAPI. Improved conversion rate from search by 18%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-07"
+    ],
+    "submitted_at": "2026-10-19",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-116",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2251,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Hugging Face, and I recently shipped an identical solution (Clinical NLP Entity Masking & De-identification).\n\nIn a recent project (CS-AIML-16: Clinical NLP Entity Masking & De-identification), I delivered: Trained custom Named Entity Recognition (NER) pipeline detecting PHI/PII with 99.8% recall across patient medical records.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-16"
+    ],
+    "submitted_at": "2025-08-22",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-117",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1848,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in LangChain, FastAPI, Python. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-15: Agentic Web Research Assistant with Tool Grounding), I delivered: Engineered web scraper agent that synthesizes market intelligence briefs with verifiable source citations and JSON schema enforcement.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-15"
+    ],
+    "submitted_at": "2025-08-04",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-118",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2471,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Pinecone, PyTorch, FastAPI. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-07: Multimodal Semantic Image & Catalog Search Engine), I delivered: Built CLIP-based embedding search over 1.2M retail inventory items with Pinecone and FastAPI. Improved conversion rate from search by 18%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-07"
+    ],
+    "submitted_at": "2025-11-09",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-119",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1499,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in PyTorch. I have substantial experience building similar architectures.\n\nIn a recent project (CS-AIML-13: Recommendation System Matrix Factorization & Two-Tower DNN), I delivered: Trained two-tower neural collaborative filtering model on 50M implicit interaction signals, improving CTR by 14.5% over collaborative filtering baseline.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-13"
+    ],
+    "submitted_at": "2026-08-17",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-120",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2828,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in RAG Systems, Qdrant, Python. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-01: Production Enterprise RAG with Hybrid Search & Reranking), I delivered: Designed and deployed a HIPAA-compliant hybrid RAG pipeline indexing 500k clinical records using Qdrant and BGE-M3. Achieved 94% Recall@5 with cross-encoder reranking.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-01"
+    ],
+    "submitted_at": "2025-10-12",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-121",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2594,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Scikit-Learn, Python, MLflow. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-04: Tabular Customer Churn Prediction Engine), I delivered: Engineered gradient boosted tree models (XGBoost, LightGBM) on 2M telecom subscriber records with SHAP explainability. Lifted early churn retention by 23%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-04"
+    ],
+    "submitted_at": "2026-03-28",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-122",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1951,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Python, and I recently shipped an identical solution (Automated Code Review Bot with Static Analysis & LLM Critique).\n\nIn a recent project (CS-AIML-17: Automated Code Review Bot with Static Analysis & LLM Critique), I delivered: Built GitHub Action bot checking PRs for security vulnerabilities, style compliance, and unit test coverage using Claude 3.5 Sonnet and AST parsing.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-17"
+    ],
+    "submitted_at": "2026-10-06",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-123",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1934,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Scikit-Learn. I have substantial experience building similar architectures.\n\nIn a recent project (CS-AIML-04: Tabular Customer Churn Prediction Engine), I delivered: Engineered gradient boosted tree models (XGBoost, LightGBM) on 2M telecom subscriber records with SHAP explainability. Lifted early churn retention by 23%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-04"
+    ],
+    "submitted_at": "2026-08-24",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-124",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2144,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Python, Docker, FastAPI. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-17: Automated Code Review Bot with Static Analysis & LLM Critique), I delivered: Built GitHub Action bot checking PRs for security vulnerabilities, style compliance, and unit test coverage using Claude 3.5 Sonnet and AST parsing.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-17"
+    ],
+    "submitted_at": "2025-12-31",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-125",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2254,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in LangChain. I have substantial experience building similar architectures.\n\nIn a recent project (CS-AIML-15: Agentic Web Research Assistant with Tool Grounding), I delivered: Engineered web scraper agent that synthesizes market intelligence briefs with verifiable source citations and JSON schema enforcement.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-15"
+    ],
+    "submitted_at": "2025-09-09",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-126",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1873,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Python, Docker, FastAPI. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-17: Automated Code Review Bot with Static Analysis & LLM Critique), I delivered: Built GitHub Action bot checking PRs for security vulnerabilities, style compliance, and unit test coverage using Claude 3.5 Sonnet and AST parsing.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-17"
+    ],
+    "submitted_at": "2025-09-01",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-127",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2837,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in LangChain, FastAPI, Python. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-15: Agentic Web Research Assistant with Tool Grounding), I delivered: Engineered web scraper agent that synthesizes market intelligence briefs with verifiable source citations and JSON schema enforcement.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-15"
+    ],
+    "submitted_at": "2026-08-11",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-128",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1921,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Hugging Face, PyTorch, Python. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-16: Clinical NLP Entity Masking & De-identification), I delivered: Trained custom Named Entity Recognition (NER) pipeline detecting PHI/PII with 99.8% recall across patient medical records.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-16"
+    ],
+    "submitted_at": "2026-06-21",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-129",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2568,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Python, Scikit-Learn, PyTorch. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-09: Time Series Sales Forecasting with DeepAR and Prophet), I delivered: Developed hierarchical SKU-level demand forecasting model for 15k inventory items, decreasing stockout frequency by 31%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-09"
+    ],
+    "submitted_at": "2025-09-28",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-130",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1562,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Python. I have substantial experience building similar architectures.\n\nIn a recent project (CS-AIML-08: Automated Knowledge Graph Extraction from Unstructured PDFs), I delivered: Created an agentic entity-relation extraction pipeline using spaCy and Neo4j, converting 40k research papers into a queryable GraphRAG structure.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-08"
+    ],
+    "submitted_at": "2026-03-20",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-131",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1480,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Python, and I recently shipped an identical solution (Whisper Audio Transcription & Diarization Microservice).\n\nIn a recent project (CS-AIML-10: Whisper Audio Transcription & Diarization Microservice), I delivered: Packaged Faster-Whisper with PyAnnote speaker diarization as an async Celery worker service, transcribing 500 hours of audio daily.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-10"
+    ],
+    "submitted_at": "2026-06-14",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-132",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1165,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Qdrant. I have substantial experience building similar architectures.\n\nIn a recent project (CS-AIML-18: Vector Database Benchmarking Suite across 10M Vectors), I delivered: Evaluated Qdrant, Milvus, and PGVector on latency, index build time, and filtering throughput across 10M 1536-dim embeddings.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-18"
+    ],
+    "submitted_at": "2026-08-22",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-133",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2421,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding PyTorch, and I recently shipped an identical solution (Recommendation System Matrix Factorization & Two-Tower DNN).\n\nIn a recent project (CS-AIML-13: Recommendation System Matrix Factorization & Two-Tower DNN), I delivered: Trained two-tower neural collaborative filtering model on 50M implicit interaction signals, improving CTR by 14.5% over collaborative filtering baseline.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-13"
+    ],
+    "submitted_at": "2026-08-14",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-134",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1849,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in LangGraph, LangChain, Python. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-03: Multi-Agent Support Routing System with LangGraph), I delivered: Built an autonomous multi-agent customer ticket routing graph in LangGraph. Integrated state persistence, tool calling, and human-in-the-loop review for high-value claims.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-03"
+    ],
+    "submitted_at": "2026-04-06",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-135",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1851,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in LangChain. I have substantial experience building similar architectures.\n\nIn a recent project (CS-AIML-15: Agentic Web Research Assistant with Tool Grounding), I delivered: Engineered web scraper agent that synthesizes market intelligence briefs with verifiable source citations and JSON schema enforcement.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-15"
+    ],
+    "submitted_at": "2026-09-30",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-136",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1797,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Transformers, and I recently shipped an identical solution (Model Quantization & ONNX Runtime Optimization).\n\nIn a recent project (CS-AIML-14: Model Quantization & ONNX Runtime Optimization), I delivered: Quantized RoBERTa and Mistral-7B models to INT8 and FP8 with TensorRT-LLM and ONNX Runtime, reducing VRAM usage by 60% with <0.5% degradation.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-14"
+    ],
+    "submitted_at": "2025-07-25",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-137",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2754,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in RAG Systems, Qdrant, Python. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-01: Production Enterprise RAG with Hybrid Search & Reranking), I delivered: Designed and deployed a HIPAA-compliant hybrid RAG pipeline indexing 500k clinical records using Qdrant and BGE-M3. Achieved 94% Recall@5 with cross-encoder reranking.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-01"
+    ],
+    "submitted_at": "2025-08-07",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-138",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1976,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in PyTorch, Python, Redis. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-13: Recommendation System Matrix Factorization & Two-Tower DNN), I delivered: Trained two-tower neural collaborative filtering model on 50M implicit interaction signals, improving CTR by 14.5% over collaborative filtering baseline.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-13"
+    ],
+    "submitted_at": "2026-10-28",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-139",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2543,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Python, FastAPI, Docker. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-10: Whisper Audio Transcription & Diarization Microservice), I delivered: Packaged Faster-Whisper with PyAnnote speaker diarization as an async Celery worker service, transcribing 500 hours of audio daily.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-10"
+    ],
+    "submitted_at": "2026-04-15",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-140",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2102,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Transformers, PyTorch, Docker. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-14: Model Quantization & ONNX Runtime Optimization), I delivered: Quantized RoBERTa and Mistral-7B models to INT8 and FP8 with TensorRT-LLM and ONNX Runtime, reducing VRAM usage by 60% with <0.5% degradation.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-14"
+    ],
+    "submitted_at": "2025-10-14",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-141",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2838,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Kubernetes, MLflow, Docker. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-20: End-to-End MLOps Pipeline on Kubernetes with MLflow), I delivered: Designed GitOps continuous training, validation, and auto-rollback pipeline for 8 production models with Prometheus and Grafana alerting.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-20"
+    ],
+    "submitted_at": "2026-07-11",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-142",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1892,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Python. I have substantial experience building similar architectures.\n\nIn a recent project (CS-AIML-09: Time Series Sales Forecasting with DeepAR and Prophet), I delivered: Developed hierarchical SKU-level demand forecasting model for 15k inventory items, decreasing stockout frequency by 31%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-09"
+    ],
+    "submitted_at": "2026-02-25",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-143",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2369,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding LangGraph, and I recently shipped an identical solution (Self-RAG and Corrective RAG with Document Quality Grading).\n\nIn a recent project (CS-AIML-11: Self-RAG and Corrective RAG with Document Quality Grading), I delivered: Implemented an agentic self-reflection loop that grades retrieved document relevance and triggers query expansion if confidence falls below threshold.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-11"
+    ],
+    "submitted_at": "2025-11-18",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-144",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2721,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in vLLM, Docker, Kubernetes. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-06: High-Throughput vLLM Model Serving Cluster), I delivered: Architected distributed vLLM serving on AWS with Ray, handling 450 requests/sec with p99 latency < 80ms using continuous batching and FP8 quantization.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-06"
+    ],
+    "submitted_at": "2026-03-06",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-145",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2093,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Kubernetes, MLflow, Docker. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-20: End-to-End MLOps Pipeline on Kubernetes with MLflow), I delivered: Designed GitOps continuous training, validation, and auto-rollback pipeline for 8 production models with Prometheus and Grafana alerting.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-20"
+    ],
+    "submitted_at": "2026-10-18",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-146",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 2155,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in Python, FastAPI, Docker. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-19: Voice Agent with Streaming Audio & Low-Latency LLM), I delivered: Built WebRTC bidirectional voice conversational agent with Cartesia TTS and Groq LLM, sustaining sub-400ms end-to-end response latency.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-19"
+    ],
+    "submitted_at": "2025-11-26",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-147",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1277,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Transformers, and I recently shipped an identical solution (Model Quantization & ONNX Runtime Optimization).\n\nIn a recent project (CS-AIML-14: Model Quantization & ONNX Runtime Optimization), I delivered: Quantized RoBERTa and Mistral-7B models to INT8 and FP8 with TensorRT-LLM and ONNX Runtime, reducing VRAM usage by 60% with <0.5% degradation.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-14"
+    ],
+    "submitted_at": "2025-08-14",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-148",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1532,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Fine-Tuning (LoRA/QLoRA). I have substantial experience building similar architectures.\n\nIn a recent project (CS-AIML-02: Fine-Tuning QLoRA Llama-3 8B for Legal Contract Analysis), I delivered: Fine-tuned open-weights Llama-3 8B using QLoRA and Unsloth for contract clause extraction. Reduced token costs by 82% compared to GPT-4 while matching extraction F1 of 0.91.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-02"
+    ],
+    "submitted_at": "2026-04-20",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-149",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1669,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in LangChain. I have substantial experience building similar architectures.\n\nIn a recent project (CS-AIML-15: Agentic Web Research Assistant with Tool Grounding), I delivered: Engineered web scraper agent that synthesizes market intelligence briefs with verifiable source citations and JSON schema enforcement.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-15"
+    ],
+    "submitted_at": "2026-05-12",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-AI_M-150",
+    "persona_id": "persona-ai-ml",
+    "job_category": "AI & Machine Learning",
+    "bid_amount_usd": 1569,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Senior AI/ML Engineer & LLM Systems Architect with extensive experience in PyTorch, Python, Redis. I guarantee 100% satisfaction.\n\nIn a recent project (CS-AIML-13: Recommendation System Matrix Factorization & Two-Tower DNN), I delivered: Trained two-tower neural collaborative filtering model on 50M implicit interaction signals, improving CTR by 14.5% over collaborative filtering baseline.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nDr. Alex Chen",
+    "cited_evidence_ids": [
+      "CS-AIML-13"
+    ],
+    "submitted_at": "2025-10-11",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  }
+]

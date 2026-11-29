@@ -1,0 +1,18 @@
+{
+  "evidence_id": "CS-DA-06",
+  "persona_id": "persona-data-analyst",
+  "type": "case_study",
+  "title": "Clickstream Event Log Processing on Google BigQuery",
+  "summary": "Wrote optimized BigQuery SQL parsing 500M daily raw GA4 event logs into sessionized user funnels with partitioned and clustered tables.",
+  "skills": [
+    "SQL (PostgreSQL, Snowflake, BigQuery)",
+    "Google Analytics 4",
+    "BigQuery"
+  ],
+  "outcome": "Reduced BigQuery query costs by 62%",
+  "date": "2026-07-26",
+  "client_industry": "E-Commerce",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

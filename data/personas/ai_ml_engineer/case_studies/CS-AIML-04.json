@@ -1,0 +1,19 @@
+{
+  "evidence_id": "CS-AIML-04",
+  "persona_id": "persona-ai-ml",
+  "type": "case_study",
+  "title": "Tabular Customer Churn Prediction Engine",
+  "summary": "Engineered gradient boosted tree models (XGBoost, LightGBM) on 2M telecom subscriber records with SHAP explainability. Lifted early churn retention by 23%.",
+  "skills": [
+    "Scikit-Learn",
+    "Python",
+    "MLflow",
+    "PostgreSQL"
+  ],
+  "outcome": "Client Reported - 23% churn reduction",
+  "date": "2026-03-02",
+  "client_industry": "HealthTech",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

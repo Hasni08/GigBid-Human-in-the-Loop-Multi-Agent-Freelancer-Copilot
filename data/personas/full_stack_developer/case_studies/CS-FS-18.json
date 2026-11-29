@@ -1,0 +1,19 @@
+{
+  "evidence_id": "CS-FS-18",
+  "persona_id": "persona-fullstack",
+  "type": "case_study",
+  "title": "Event-Driven Webhook Dispatch System",
+  "summary": "Built reliable outbound webhook delivery system with exponential backoff, HMAC signature verification, and delivery failure webhooks.",
+  "skills": [
+    "Python",
+    "FastAPI",
+    "PostgreSQL",
+    "Redis"
+  ],
+  "outcome": "Handled 20M webhook deliveries",
+  "date": "2026-06-21",
+  "client_industry": "HealthTech",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

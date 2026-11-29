@@ -1,0 +1,19 @@
+{
+  "evidence_id": "CS-FS-10",
+  "persona_id": "persona-fullstack",
+  "type": "case_study",
+  "title": "Asynchronous Task Broker with Celery and Redis",
+  "summary": "Designed distributed background queue processing heavy PDF exports and email notifications with dead-letter queue and automatic retries.",
+  "skills": [
+    "Celery",
+    "Redis",
+    "Python",
+    "PostgreSQL"
+  ],
+  "outcome": "Processed 1.5M jobs daily",
+  "date": "2025-01-18",
+  "client_industry": "HealthTech",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

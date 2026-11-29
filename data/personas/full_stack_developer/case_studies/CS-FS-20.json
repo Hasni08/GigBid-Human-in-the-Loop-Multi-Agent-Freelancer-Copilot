@@ -1,0 +1,18 @@
+{
+  "evidence_id": "CS-FS-20",
+  "persona_id": "persona-fullstack",
+  "type": "case_study",
+  "title": "Automated GitHub Actions CI/CD Pipeline",
+  "summary": "Implemented automated CI/CD pipeline running linter, typecheck, unit tests, E2E tests, and zero-downtime deployment to AWS ECS.",
+  "skills": [
+    "Docker",
+    "AWS",
+    "Playwright"
+  ],
+  "outcome": "Deployment time reduced from 45m to 4m",
+  "date": "2025-03-03",
+  "client_industry": "FinTech",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

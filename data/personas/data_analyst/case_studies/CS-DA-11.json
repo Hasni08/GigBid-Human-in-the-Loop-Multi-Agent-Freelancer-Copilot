@@ -1,0 +1,18 @@
+{
+  "evidence_id": "CS-DA-11",
+  "persona_id": "persona-data-analyst",
+  "type": "case_study",
+  "title": "Price Elasticity Analysis & Margin Optimization Study",
+  "summary": "Evaluated historical pricing tests across 45 product categories with log-log econometric regression, identifying underpriced flagship products.",
+  "skills": [
+    "Python",
+    "Statistical Modeling",
+    "NumPy"
+  ],
+  "outcome": "Lifted gross margin by 3.2%",
+  "date": "2025-04-03",
+  "client_industry": "Logistics",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

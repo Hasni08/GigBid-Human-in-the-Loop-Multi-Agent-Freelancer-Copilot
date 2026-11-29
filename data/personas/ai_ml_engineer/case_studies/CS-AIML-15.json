@@ -1,0 +1,19 @@
+{
+  "evidence_id": "CS-AIML-15",
+  "persona_id": "persona-ai-ml",
+  "type": "case_study",
+  "title": "Agentic Web Research Assistant with Tool Grounding",
+  "summary": "Engineered web scraper agent that synthesizes market intelligence briefs with verifiable source citations and JSON schema enforcement.",
+  "skills": [
+    "LangChain",
+    "FastAPI",
+    "Python",
+    "Docker"
+  ],
+  "outcome": "Client Accepted - 5-star review",
+  "date": "2026-03-05",
+  "client_industry": "SaaS",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

@@ -1,0 +1,18 @@
+{
+  "evidence_id": "CS-FS-15",
+  "persona_id": "persona-fullstack",
+  "type": "case_study",
+  "title": "Dockerized Microservices Development & Production Setup",
+  "summary": "Standardized Docker Compose and Kubernetes manifests for local dev and production staging, cutting developer onboarding from 3 days to 30 mins.",
+  "skills": [
+    "Docker",
+    "Kubernetes",
+    "AWS"
+  ],
+  "outcome": "Saved estimated 400 engineering hours/year",
+  "date": "2026-01-27",
+  "client_industry": "E-Commerce",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

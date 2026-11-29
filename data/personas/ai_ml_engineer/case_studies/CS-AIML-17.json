@@ -1,0 +1,18 @@
+{
+  "evidence_id": "CS-AIML-17",
+  "persona_id": "persona-ai-ml",
+  "type": "case_study",
+  "title": "Automated Code Review Bot with Static Analysis & LLM Critique",
+  "summary": "Built GitHub Action bot checking PRs for security vulnerabilities, style compliance, and unit test coverage using Claude 3.5 Sonnet and AST parsing.",
+  "skills": [
+    "Python",
+    "Docker",
+    "FastAPI"
+  ],
+  "outcome": "Adopted by 40+ engineering teams",
+  "date": "2026-10-10",
+  "client_industry": "HealthTech",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

@@ -1,0 +1,19 @@
+{
+  "evidence_id": "CS-AIML-20",
+  "persona_id": "persona-ai-ml",
+  "type": "case_study",
+  "title": "End-to-End MLOps Pipeline on Kubernetes with MLflow",
+  "summary": "Designed GitOps continuous training, validation, and auto-rollback pipeline for 8 production models with Prometheus and Grafana alerting.",
+  "skills": [
+    "Kubernetes",
+    "MLflow",
+    "Docker",
+    "Python"
+  ],
+  "outcome": "Production - Zero unplanned downtime",
+  "date": "2026-03-10",
+  "client_industry": "E-Commerce",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

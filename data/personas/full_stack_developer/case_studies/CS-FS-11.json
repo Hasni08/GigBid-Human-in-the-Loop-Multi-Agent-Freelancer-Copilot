@@ -1,0 +1,18 @@
+{
+  "evidence_id": "CS-FS-11",
+  "persona_id": "persona-fullstack",
+  "type": "case_study",
+  "title": "Design System & Component Library with Tailwind & Radix",
+  "summary": "Created fully accessible (WCAG 2.1 AA) design system documented in Storybook with 60+ headless React components.",
+  "skills": [
+    "Tailwind CSS",
+    "React",
+    "TypeScript"
+  ],
+  "outcome": "Used by 15 internal and external apps",
+  "date": "2026-02-14",
+  "client_industry": "HealthTech",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

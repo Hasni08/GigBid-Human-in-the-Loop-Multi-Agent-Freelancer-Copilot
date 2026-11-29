@@ -1,0 +1,19 @@
+{
+  "evidence_id": "CS-AIML-11",
+  "persona_id": "persona-ai-ml",
+  "type": "case_study",
+  "title": "Self-RAG and Corrective RAG with Document Quality Grading",
+  "summary": "Implemented an agentic self-reflection loop that grades retrieved document relevance and triggers query expansion if confidence falls below threshold.",
+  "skills": [
+    "LangGraph",
+    "Python",
+    "Qdrant",
+    "FastAPI"
+  ],
+  "outcome": "Evaluated - 99.2% hallucination suppression",
+  "date": "2025-02-07",
+  "client_industry": "FinTech",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

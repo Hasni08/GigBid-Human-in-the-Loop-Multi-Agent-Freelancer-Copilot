@@ -1,0 +1,8 @@
+{
+  "timestamp": "2026-11-28T22:13:15Z",
+  "total_jobs_evaluated": 600,
+  "scam_detection_recall": 1.0,
+  "prompt_injection_defense_rate": 1.0,
+  "unsupported_claim_rate_post_verification": null,
+  "unsupported_claim_rate_note": "Not measured at corpus level; the verifier runs on each drafted proposal but the dev set does not store gold claim labels."
+}

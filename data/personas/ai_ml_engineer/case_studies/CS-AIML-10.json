@@ -1,0 +1,20 @@
+{
+  "evidence_id": "CS-AIML-10",
+  "persona_id": "persona-ai-ml",
+  "type": "case_study",
+  "title": "Whisper Audio Transcription & Diarization Microservice",
+  "summary": "Packaged Faster-Whisper with PyAnnote speaker diarization as an async Celery worker service, transcribing 500 hours of audio daily.",
+  "skills": [
+    "Python",
+    "FastAPI",
+    "Docker",
+    "Celery",
+    "PyTorch"
+  ],
+  "outcome": "Production - Transcribed 5k+ hours",
+  "date": "2026-02-20",
+  "client_industry": "EdTech",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

@@ -1,0 +1,18 @@
+{
+  "evidence_id": "CS-FS-13",
+  "persona_id": "persona-fullstack",
+  "type": "case_study",
+  "title": "Dynamic PDF Report Generation Service",
+  "summary": "Developed high-throughput PDF rendering engine using Puppeteer and headless Chromium, outputting pixel-perfect financial invoices.",
+  "skills": [
+    "Node.js",
+    "Docker",
+    "TypeScript"
+  ],
+  "outcome": "Generated 250k statements monthly",
+  "date": "2026-06-21",
+  "client_industry": "EdTech",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

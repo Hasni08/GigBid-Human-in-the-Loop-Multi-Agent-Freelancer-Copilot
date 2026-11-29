@@ -1,0 +1,18 @@
+{
+  "evidence_id": "CS-DA-12",
+  "persona_id": "persona-data-analyst",
+  "type": "case_study",
+  "title": "Product Onboarding Funnel Drop-off Diagnostic",
+  "summary": "Analyzed Mixpanel telemetry data to isolate drop-off factors in B2B self-service signup, proposing UX revisions that increased activation by 19%.",
+  "skills": [
+    "Mixpanel",
+    "SQL (PostgreSQL, Snowflake, BigQuery)",
+    "Cohort Analysis"
+  ],
+  "outcome": "Activation rate increased by 19%",
+  "date": "2025-11-18",
+  "client_industry": "SaaS",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

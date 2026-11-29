@@ -1,0 +1,2252 @@
+[
+  {
+    "proposal_id": "PROP-DATA-001",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1594,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Airflow. I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-14: Airflow Scheduled ELT Orchestration for Financial Data), I delivered: Authored DAGs in Apache Airflow fetching daily currency exchange rates and payment processor settlement reports into Postgres.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-14"
+    ],
+    "submitted_at": "2025-12-25",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-002",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1041,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Python. I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-09: Supply Chain Lead Time & Inventory Safety Stock Optimization), I delivered: Analyzed 3 years of supplier delivery variances to calculate dynamic safety stock levels, reducing warehouse carrying costs by 18%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-09"
+    ],
+    "submitted_at": "2025-10-10",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-003",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1480,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Mixpanel. I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-12: Product Onboarding Funnel Drop-off Diagnostic), I delivered: Analyzed Mixpanel telemetry data to isolate drop-off factors in B2B self-service signup, proposing UX revisions that increased activation by 19%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-12"
+    ],
+    "submitted_at": "2026-09-05",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-004",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1596,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Google Analytics 4. I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-19: Google Analytics 4 (GA4) Tracking Audit & Event Migration), I delivered: Audited broken Universal Analytics tags and rebuilt custom GA4 data layer tracking 35 custom conversion events via Google Tag Manager.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-19"
+    ],
+    "submitted_at": "2026-02-04",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-005",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1051,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Power BI, SQL (PostgreSQL, Snowflake, BigQuery), Financial Modeling. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-02: Executive KPI Dashboard in Power BI with Automated Refresh), I delivered: Built executive dashboard tracking Net Revenue Retention, CAC payback, LTV, and churn for C-suite leadership with daily automated refresh.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-02"
+    ],
+    "submitted_at": "2026-04-12",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-006",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 615,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Power BI, SQL (PostgreSQL, Snowflake, BigQuery), Financial Modeling. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-02: Executive KPI Dashboard in Power BI with Automated Refresh), I delivered: Built executive dashboard tracking Net Revenue Retention, CAC payback, LTV, and churn for C-suite leadership with daily automated refresh.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-02"
+    ],
+    "submitted_at": "2026-07-19",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-007",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 881,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Great Expectations. I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-07: Automated Data Quality & Anomaly Testing with Great Expectations), I delivered: Integrated 85 data quality assertions into daily ELT pipeline using Great Expectations, preventing corrupt revenue metrics from reaching dashboards.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-07"
+    ],
+    "submitted_at": "2025-10-05",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-008",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 845,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Python, and I recently shipped an identical solution (Price Elasticity Analysis & Margin Optimization Study).\n\nIn a recent project (CS-DA-11: Price Elasticity Analysis & Margin Optimization Study), I delivered: Evaluated historical pricing tests across 45 product categories with log-log econometric regression, identifying underpriced flagship products.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-11"
+    ],
+    "submitted_at": "2026-10-28",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-009",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 959,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Airflow. I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-14: Airflow Scheduled ELT Orchestration for Financial Data), I delivered: Authored DAGs in Apache Airflow fetching daily currency exchange rates and payment processor settlement reports into Postgres.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-14"
+    ],
+    "submitted_at": "2026-08-26",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-010",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1624,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in SQL (PostgreSQL, Snowflake, BigQuery). I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-08: RFM (Recency, Frequency, Monetary) Customer Segmentation), I delivered: Segmented 850k active customers into 5 strategic cohorts using K-Means and RFM scores in SQL, boosting email campaign revenue by 28%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-08"
+    ],
+    "submitted_at": "2026-01-18",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-011",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 747,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Mixpanel, SQL (PostgreSQL, Snowflake, BigQuery), Cohort Analysis. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-12: Product Onboarding Funnel Drop-off Diagnostic), I delivered: Analyzed Mixpanel telemetry data to isolate drop-off factors in B2B self-service signup, proposing UX revisions that increased activation by 19%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-12"
+    ],
+    "submitted_at": "2026-04-11",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-012",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1493,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Power BI, SQL (PostgreSQL, Snowflake, BigQuery), Financial Modeling. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-02: Executive KPI Dashboard in Power BI with Automated Refresh), I delivered: Built executive dashboard tracking Net Revenue Retention, CAC payback, LTV, and churn for C-suite leadership with daily automated refresh.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-02"
+    ],
+    "submitted_at": "2026-10-22",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-013",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1241,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in A/B Testing. I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-03: Rigorous A/B Testing Framework & Sample Size Calculator), I delivered: Created statistical experimentation framework in Python and Streamlit implementing sequential testing and CUPED variance reduction.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-03"
+    ],
+    "submitted_at": "2026-01-10",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-014",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1455,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Python. I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-13: Healthcare Clinic Patient No-Show Predictive Analysis), I delivered: Trained logistic regression model identifying patients with high risk of missing appointments, enabling proactive SMS confirmation.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-13"
+    ],
+    "submitted_at": "2026-06-05",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-015",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1265,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding dbt Core, and I recently shipped an identical solution (dbt Core Semantic Data Mart for E-Commerce Marketplace).\n\nIn a recent project (CS-DA-01: dbt Core Semantic Data Mart for E-Commerce Marketplace), I delivered: Designed star-schema dimensional models with dbt Core on Snowflake for an online marketplace with 4M orders. Reduced report query runtimes by 70%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-01"
+    ],
+    "submitted_at": "2026-08-05",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-016",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1542,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Power BI, Tableau, Statistical Modeling. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-20: Executive Compensation & Headcount Benchmark Model), I delivered: Synthesized Radford and Levels.fyi compensation datasets into interactive salary band visualization for HR and executive planning.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-20"
+    ],
+    "submitted_at": "2025-09-01",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-017",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 780,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Mixpanel, SQL (PostgreSQL, Snowflake, BigQuery), Cohort Analysis. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-12: Product Onboarding Funnel Drop-off Diagnostic), I delivered: Analyzed Mixpanel telemetry data to isolate drop-off factors in B2B self-service signup, proposing UX revisions that increased activation by 19%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-12"
+    ],
+    "submitted_at": "2026-03-22",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-018",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1492,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in SQL (PostgreSQL, Snowflake, BigQuery), Python, Pandas. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-08: RFM (Recency, Frequency, Monetary) Customer Segmentation), I delivered: Segmented 850k active customers into 5 strategic cohorts using K-Means and RFM scores in SQL, boosting email campaign revenue by 28%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-08"
+    ],
+    "submitted_at": "2026-01-03",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-019",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1410,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in A/B Testing. I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-03: Rigorous A/B Testing Framework & Sample Size Calculator), I delivered: Created statistical experimentation framework in Python and Streamlit implementing sequential testing and CUPED variance reduction.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-03"
+    ],
+    "submitted_at": "2025-08-12",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-020",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1053,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Python. I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-11: Price Elasticity Analysis & Margin Optimization Study), I delivered: Evaluated historical pricing tests across 45 product categories with log-log econometric regression, identifying underpriced flagship products.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-11"
+    ],
+    "submitted_at": "2026-05-14",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-021",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1645,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in A/B Testing, Statistical Modeling, Python. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-03: Rigorous A/B Testing Framework & Sample Size Calculator), I delivered: Created statistical experimentation framework in Python and Streamlit implementing sequential testing and CUPED variance reduction.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-03"
+    ],
+    "submitted_at": "2025-12-11",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-022",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 997,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding SQL (PostgreSQL, Snowflake, BigQuery), and I recently shipped an identical solution (High-Volume SQL Query Tuning on PostgreSQL).\n\nIn a recent project (CS-DA-17: High-Volume SQL Query Tuning on PostgreSQL), I delivered: Optimized 25 slow analytical queries running on 500M row tables using partial indexes, CTE refactoring, and execution plan analysis.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-17"
+    ],
+    "submitted_at": "2025-07-25",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-023",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 902,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Mixpanel, SQL (PostgreSQL, Snowflake, BigQuery), Cohort Analysis. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-12: Product Onboarding Funnel Drop-off Diagnostic), I delivered: Analyzed Mixpanel telemetry data to isolate drop-off factors in B2B self-service signup, proposing UX revisions that increased activation by 19%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-12"
+    ],
+    "submitted_at": "2026-07-03",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-024",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1004,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Python, and I recently shipped an identical solution (Supply Chain Lead Time & Inventory Safety Stock Optimization).\n\nIn a recent project (CS-DA-09: Supply Chain Lead Time & Inventory Safety Stock Optimization), I delivered: Analyzed 3 years of supplier delivery variances to calculate dynamic safety stock levels, reducing warehouse carrying costs by 18%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-09"
+    ],
+    "submitted_at": "2026-08-04",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-025",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 962,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in A/B Testing, Statistical Modeling, Python. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-03: Rigorous A/B Testing Framework & Sample Size Calculator), I delivered: Created statistical experimentation framework in Python and Streamlit implementing sequential testing and CUPED variance reduction.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-03"
+    ],
+    "submitted_at": "2025-10-01",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-026",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1754,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Python, Statistical Modeling, Pandas. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-15: Customer Lifetime Value (LTV) Prediction with BG/NBD Model), I delivered: Implemented probabilistic Buy 'Til You Die (BG/NBD) model in Python predicting repeat transaction frequency and future 12-month value.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-15"
+    ],
+    "submitted_at": "2025-10-07",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-027",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1261,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Google Analytics 4, Data Governance. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-19: Google Analytics 4 (GA4) Tracking Audit & Event Migration), I delivered: Audited broken Universal Analytics tags and rebuilt custom GA4 data layer tracking 35 custom conversion events via Google Tag Manager.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-19"
+    ],
+    "submitted_at": "2025-08-15",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-028",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 909,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Python, Statistical Modeling, NumPy. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-11: Price Elasticity Analysis & Margin Optimization Study), I delivered: Evaluated historical pricing tests across 45 product categories with log-log econometric regression, identifying underpriced flagship products.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-11"
+    ],
+    "submitted_at": "2026-03-20",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-029",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1220,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Python, and I recently shipped an identical solution (Customer Lifetime Value (LTV) Prediction with BG/NBD Model).\n\nIn a recent project (CS-DA-15: Customer Lifetime Value (LTV) Prediction with BG/NBD Model), I delivered: Implemented probabilistic Buy 'Til You Die (BG/NBD) model in Python predicting repeat transaction frequency and future 12-month value.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-15"
+    ],
+    "submitted_at": "2025-09-19",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-030",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1320,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Power BI. I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-02: Executive KPI Dashboard in Power BI with Automated Refresh), I delivered: Built executive dashboard tracking Net Revenue Retention, CAC payback, LTV, and churn for C-suite leadership with daily automated refresh.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-02"
+    ],
+    "submitted_at": "2026-02-14",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-031",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1525,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Python, and I recently shipped an identical solution (Customer Lifetime Value (LTV) Prediction with BG/NBD Model).\n\nIn a recent project (CS-DA-15: Customer Lifetime Value (LTV) Prediction with BG/NBD Model), I delivered: Implemented probabilistic Buy 'Til You Die (BG/NBD) model in Python predicting repeat transaction frequency and future 12-month value.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-15"
+    ],
+    "submitted_at": "2026-10-12",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-032",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 757,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding SQL (PostgreSQL, Snowflake, BigQuery), and I recently shipped an identical solution (SaaS Net Revenue Retention (NRR) Waterfall Modeling).\n\nIn a recent project (CS-DA-10: SaaS Net Revenue Retention (NRR) Waterfall Modeling), I delivered: Built monthly ARR/NRR cohort waterfall model decomposing new logo ARR, expansion, contraction, and churn across 1,200 enterprise accounts.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-10"
+    ],
+    "submitted_at": "2025-12-05",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-033",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1638,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in A/B Testing, Statistical Modeling, Python. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-03: Rigorous A/B Testing Framework & Sample Size Calculator), I delivered: Created statistical experimentation framework in Python and Streamlit implementing sequential testing and CUPED variance reduction.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-03"
+    ],
+    "submitted_at": "2026-04-18",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-034",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 684,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Python. I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-18: Subscription Churn Driver Identification using Logistic Regression), I delivered: Evaluated customer feature usage metrics to predict cancellation triggers, discovering that users with <3 active teammates churned at 5x rate.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-18"
+    ],
+    "submitted_at": "2026-03-15",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-035",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 985,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Google Analytics 4, Data Governance. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-19: Google Analytics 4 (GA4) Tracking Audit & Event Migration), I delivered: Audited broken Universal Analytics tags and rebuilt custom GA4 data layer tracking 35 custom conversion events via Google Tag Manager.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-19"
+    ],
+    "submitted_at": "2026-05-20",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-036",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 908,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in SQL (PostgreSQL, Snowflake, BigQuery), PostgreSQL. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-17: High-Volume SQL Query Tuning on PostgreSQL), I delivered: Optimized 25 slow analytical queries running on 500M row tables using partial indexes, CTE refactoring, and execution plan analysis.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-17"
+    ],
+    "submitted_at": "2026-09-30",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-037",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 772,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Python. I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-11: Price Elasticity Analysis & Margin Optimization Study), I delivered: Evaluated historical pricing tests across 45 product categories with log-log econometric regression, identifying underpriced flagship products.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-11"
+    ],
+    "submitted_at": "2026-02-15",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-038",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1107,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Power BI, SQL (PostgreSQL, Snowflake, BigQuery), Financial Modeling. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-02: Executive KPI Dashboard in Power BI with Automated Refresh), I delivered: Built executive dashboard tracking Net Revenue Retention, CAC payback, LTV, and churn for C-suite leadership with daily automated refresh.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-02"
+    ],
+    "submitted_at": "2025-11-03",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-039",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1673,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Python. I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-15: Customer Lifetime Value (LTV) Prediction with BG/NBD Model), I delivered: Implemented probabilistic Buy 'Til You Die (BG/NBD) model in Python predicting repeat transaction frequency and future 12-month value.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-15"
+    ],
+    "submitted_at": "2026-02-06",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-040",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1363,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Mixpanel, SQL (PostgreSQL, Snowflake, BigQuery), Cohort Analysis. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-12: Product Onboarding Funnel Drop-off Diagnostic), I delivered: Analyzed Mixpanel telemetry data to isolate drop-off factors in B2B self-service signup, proposing UX revisions that increased activation by 19%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-12"
+    ],
+    "submitted_at": "2025-07-19",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-041",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1292,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Airflow. I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-14: Airflow Scheduled ELT Orchestration for Financial Data), I delivered: Authored DAGs in Apache Airflow fetching daily currency exchange rates and payment processor settlement reports into Postgres.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-14"
+    ],
+    "submitted_at": "2025-11-18",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-042",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 734,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Python, Statistical Modeling, NumPy. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-11: Price Elasticity Analysis & Margin Optimization Study), I delivered: Evaluated historical pricing tests across 45 product categories with log-log econometric regression, identifying underpriced flagship products.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-11"
+    ],
+    "submitted_at": "2026-05-16",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-043",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1181,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Python, and I recently shipped an identical solution (Healthcare Clinic Patient No-Show Predictive Analysis).\n\nIn a recent project (CS-DA-13: Healthcare Clinic Patient No-Show Predictive Analysis), I delivered: Trained logistic regression model identifying patients with high risk of missing appointments, enabling proactive SMS confirmation.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-13"
+    ],
+    "submitted_at": "2026-06-24",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-044",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 907,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Power BI, Tableau, Statistical Modeling. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-20: Executive Compensation & Headcount Benchmark Model), I delivered: Synthesized Radford and Levels.fyi compensation datasets into interactive salary band visualization for HR and executive planning.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-20"
+    ],
+    "submitted_at": "2026-05-14",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-045",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1316,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Tableau, and I recently shipped an identical solution (Tableau Marketing Multi-Touch Attribution Model).\n\nIn a recent project (CS-DA-05: Tableau Marketing Multi-Touch Attribution Model), I delivered: Constructed first-touch, last-touch, and Markov-chain multi-touch attribution models in Tableau and SQL, reallocating $1.5M in ad spend.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-05"
+    ],
+    "submitted_at": "2026-05-26",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-046",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 864,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Python, Scikit-Learn, Pandas. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-13: Healthcare Clinic Patient No-Show Predictive Analysis), I delivered: Trained logistic regression model identifying patients with high risk of missing appointments, enabling proactive SMS confirmation.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-13"
+    ],
+    "submitted_at": "2025-12-31",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-047",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1234,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in A/B Testing, Statistical Modeling, Python. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-03: Rigorous A/B Testing Framework & Sample Size Calculator), I delivered: Created statistical experimentation framework in Python and Streamlit implementing sequential testing and CUPED variance reduction.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-03"
+    ],
+    "submitted_at": "2026-01-18",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-048",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 861,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Python. I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-11: Price Elasticity Analysis & Margin Optimization Study), I delivered: Evaluated historical pricing tests across 45 product categories with log-log econometric regression, identifying underpriced flagship products.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-11"
+    ],
+    "submitted_at": "2025-11-22",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-049",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 791,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in SQL (PostgreSQL, Snowflake, BigQuery), PostgreSQL. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-17: High-Volume SQL Query Tuning on PostgreSQL), I delivered: Optimized 25 slow analytical queries running on 500M row tables using partial indexes, CTE refactoring, and execution plan analysis.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-17"
+    ],
+    "submitted_at": "2025-12-05",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-050",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1341,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in SQL (PostgreSQL, Snowflake, BigQuery), PostgreSQL. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-17: High-Volume SQL Query Tuning on PostgreSQL), I delivered: Optimized 25 slow analytical queries running on 500M row tables using partial indexes, CTE refactoring, and execution plan analysis.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-17"
+    ],
+    "submitted_at": "2026-10-22",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-051",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1038,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in SQL (PostgreSQL, Snowflake, BigQuery). I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-06: Clickstream Event Log Processing on Google BigQuery), I delivered: Wrote optimized BigQuery SQL parsing 500M daily raw GA4 event logs into sessionized user funnels with partitioned and clustered tables.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-06"
+    ],
+    "submitted_at": "2026-05-10",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-052",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 993,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Python, SQL (PostgreSQL, Snowflake, BigQuery), Tableau. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-16: E-Commerce Return Rate Diagnostic & Root Cause Analysis), I delivered: Uncovered sizing mismatch patterns across overseas apparel suppliers by cross-referencing customer return comments with product SKUs.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-16"
+    ],
+    "submitted_at": "2026-07-08",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-053",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 758,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Tableau, SQL (PostgreSQL, Snowflake, BigQuery), Marketing Analytics. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-05: Tableau Marketing Multi-Touch Attribution Model), I delivered: Constructed first-touch, last-touch, and Markov-chain multi-touch attribution models in Tableau and SQL, reallocating $1.5M in ad spend.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-05"
+    ],
+    "submitted_at": "2026-06-02",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-054",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1639,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Python, Pandas, Statistical Modeling. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-04: Customer Retention & Cohort Churn Survival Analysis), I delivered: Modeled customer lifetime curves using Kaplan-Meier and Cox Proportional Hazards in Python. Identified key drop-off point at day 45.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-04"
+    ],
+    "submitted_at": "2025-10-02",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-055",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 677,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in SQL (PostgreSQL, Snowflake, BigQuery). I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-17: High-Volume SQL Query Tuning on PostgreSQL), I delivered: Optimized 25 slow analytical queries running on 500M row tables using partial indexes, CTE refactoring, and execution plan analysis.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-17"
+    ],
+    "submitted_at": "2025-11-27",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-056",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 868,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Power BI. I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-20: Executive Compensation & Headcount Benchmark Model), I delivered: Synthesized Radford and Levels.fyi compensation datasets into interactive salary band visualization for HR and executive planning.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-20"
+    ],
+    "submitted_at": "2025-12-30",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-057",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 970,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in SQL (PostgreSQL, Snowflake, BigQuery). I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-06: Clickstream Event Log Processing on Google BigQuery), I delivered: Wrote optimized BigQuery SQL parsing 500M daily raw GA4 event logs into sessionized user funnels with partitioned and clustered tables.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-06"
+    ],
+    "submitted_at": "2025-09-01",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-058",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 939,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Power BI, Tableau, Statistical Modeling. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-20: Executive Compensation & Headcount Benchmark Model), I delivered: Synthesized Radford and Levels.fyi compensation datasets into interactive salary band visualization for HR and executive planning.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-20"
+    ],
+    "submitted_at": "2025-10-27",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-059",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1346,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Airflow. I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-14: Airflow Scheduled ELT Orchestration for Financial Data), I delivered: Authored DAGs in Apache Airflow fetching daily currency exchange rates and payment processor settlement reports into Postgres.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-14"
+    ],
+    "submitted_at": "2025-11-19",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-060",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1183,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Python, Statistical Modeling, Pandas. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-15: Customer Lifetime Value (LTV) Prediction with BG/NBD Model), I delivered: Implemented probabilistic Buy 'Til You Die (BG/NBD) model in Python predicting repeat transaction frequency and future 12-month value.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-15"
+    ],
+    "submitted_at": "2025-10-11",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-061",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1079,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Python, Statistical Modeling, Pandas. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-15: Customer Lifetime Value (LTV) Prediction with BG/NBD Model), I delivered: Implemented probabilistic Buy 'Til You Die (BG/NBD) model in Python predicting repeat transaction frequency and future 12-month value.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-15"
+    ],
+    "submitted_at": "2026-01-31",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-062",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 997,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Python, and I recently shipped an identical solution (E-Commerce Return Rate Diagnostic & Root Cause Analysis).\n\nIn a recent project (CS-DA-16: E-Commerce Return Rate Diagnostic & Root Cause Analysis), I delivered: Uncovered sizing mismatch patterns across overseas apparel suppliers by cross-referencing customer return comments with product SKUs.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-16"
+    ],
+    "submitted_at": "2026-04-26",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-063",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1502,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Google Analytics 4, Data Governance. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-19: Google Analytics 4 (GA4) Tracking Audit & Event Migration), I delivered: Audited broken Universal Analytics tags and rebuilt custom GA4 data layer tracking 35 custom conversion events via Google Tag Manager.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-19"
+    ],
+    "submitted_at": "2026-03-09",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-064",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1629,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Python, Scikit-Learn, Pandas. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-13: Healthcare Clinic Patient No-Show Predictive Analysis), I delivered: Trained logistic regression model identifying patients with high risk of missing appointments, enabling proactive SMS confirmation.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-13"
+    ],
+    "submitted_at": "2026-02-03",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-065",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1008,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in SQL (PostgreSQL, Snowflake, BigQuery). I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-06: Clickstream Event Log Processing on Google BigQuery), I delivered: Wrote optimized BigQuery SQL parsing 500M daily raw GA4 event logs into sessionized user funnels with partitioned and clustered tables.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-06"
+    ],
+    "submitted_at": "2025-09-16",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-066",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 706,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Python, Pandas, Statistical Modeling. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-09: Supply Chain Lead Time & Inventory Safety Stock Optimization), I delivered: Analyzed 3 years of supplier delivery variances to calculate dynamic safety stock levels, reducing warehouse carrying costs by 18%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-09"
+    ],
+    "submitted_at": "2025-12-07",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-067",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1735,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Mixpanel. I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-12: Product Onboarding Funnel Drop-off Diagnostic), I delivered: Analyzed Mixpanel telemetry data to isolate drop-off factors in B2B self-service signup, proposing UX revisions that increased activation by 19%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-12"
+    ],
+    "submitted_at": "2025-07-10",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-068",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 855,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding SQL (PostgreSQL, Snowflake, BigQuery), and I recently shipped an identical solution (High-Volume SQL Query Tuning on PostgreSQL).\n\nIn a recent project (CS-DA-17: High-Volume SQL Query Tuning on PostgreSQL), I delivered: Optimized 25 slow analytical queries running on 500M row tables using partial indexes, CTE refactoring, and execution plan analysis.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-17"
+    ],
+    "submitted_at": "2026-06-08",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-069",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1158,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding SQL (PostgreSQL, Snowflake, BigQuery), and I recently shipped an identical solution (Clickstream Event Log Processing on Google BigQuery).\n\nIn a recent project (CS-DA-06: Clickstream Event Log Processing on Google BigQuery), I delivered: Wrote optimized BigQuery SQL parsing 500M daily raw GA4 event logs into sessionized user funnels with partitioned and clustered tables.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-06"
+    ],
+    "submitted_at": "2026-03-15",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-070",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1495,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Tableau, SQL (PostgreSQL, Snowflake, BigQuery), Marketing Analytics. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-05: Tableau Marketing Multi-Touch Attribution Model), I delivered: Constructed first-touch, last-touch, and Markov-chain multi-touch attribution models in Tableau and SQL, reallocating $1.5M in ad spend.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-05"
+    ],
+    "submitted_at": "2026-09-15",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-071",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1523,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in SQL (PostgreSQL, Snowflake, BigQuery), Python, Pandas. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-08: RFM (Recency, Frequency, Monetary) Customer Segmentation), I delivered: Segmented 850k active customers into 5 strategic cohorts using K-Means and RFM scores in SQL, boosting email campaign revenue by 28%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-08"
+    ],
+    "submitted_at": "2025-08-05",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-072",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1449,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in dbt Core. I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-01: dbt Core Semantic Data Mart for E-Commerce Marketplace), I delivered: Designed star-schema dimensional models with dbt Core on Snowflake for an online marketplace with 4M orders. Reduced report query runtimes by 70%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-01"
+    ],
+    "submitted_at": "2026-10-04",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-073",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1082,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Mixpanel. I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-12: Product Onboarding Funnel Drop-off Diagnostic), I delivered: Analyzed Mixpanel telemetry data to isolate drop-off factors in B2B self-service signup, proposing UX revisions that increased activation by 19%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-12"
+    ],
+    "submitted_at": "2026-04-17",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-074",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1059,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Mixpanel, SQL (PostgreSQL, Snowflake, BigQuery), Cohort Analysis. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-12: Product Onboarding Funnel Drop-off Diagnostic), I delivered: Analyzed Mixpanel telemetry data to isolate drop-off factors in B2B self-service signup, proposing UX revisions that increased activation by 19%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-12"
+    ],
+    "submitted_at": "2026-10-17",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-075",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1286,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Python. I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-04: Customer Retention & Cohort Churn Survival Analysis), I delivered: Modeled customer lifetime curves using Kaplan-Meier and Cox Proportional Hazards in Python. Identified key drop-off point at day 45.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-04"
+    ],
+    "submitted_at": "2025-09-21",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-076",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1187,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Power BI, and I recently shipped an identical solution (Executive KPI Dashboard in Power BI with Automated Refresh).\n\nIn a recent project (CS-DA-02: Executive KPI Dashboard in Power BI with Automated Refresh), I delivered: Built executive dashboard tracking Net Revenue Retention, CAC payback, LTV, and churn for C-suite leadership with daily automated refresh.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-02"
+    ],
+    "submitted_at": "2025-07-19",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-077",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1560,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Tableau, SQL (PostgreSQL, Snowflake, BigQuery), Marketing Analytics. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-05: Tableau Marketing Multi-Touch Attribution Model), I delivered: Constructed first-touch, last-touch, and Markov-chain multi-touch attribution models in Tableau and SQL, reallocating $1.5M in ad spend.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-05"
+    ],
+    "submitted_at": "2026-03-16",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-078",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 638,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in A/B Testing, Statistical Modeling, Python. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-03: Rigorous A/B Testing Framework & Sample Size Calculator), I delivered: Created statistical experimentation framework in Python and Streamlit implementing sequential testing and CUPED variance reduction.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-03"
+    ],
+    "submitted_at": "2026-06-22",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-079",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1723,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Tableau, and I recently shipped an identical solution (Tableau Marketing Multi-Touch Attribution Model).\n\nIn a recent project (CS-DA-05: Tableau Marketing Multi-Touch Attribution Model), I delivered: Constructed first-touch, last-touch, and Markov-chain multi-touch attribution models in Tableau and SQL, reallocating $1.5M in ad spend.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-05"
+    ],
+    "submitted_at": "2025-07-07",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-080",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1466,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in SQL (PostgreSQL, Snowflake, BigQuery), PostgreSQL. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-17: High-Volume SQL Query Tuning on PostgreSQL), I delivered: Optimized 25 slow analytical queries running on 500M row tables using partial indexes, CTE refactoring, and execution plan analysis.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-17"
+    ],
+    "submitted_at": "2026-09-05",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-081",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1216,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in SQL (PostgreSQL, Snowflake, BigQuery), Python, Pandas. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-08: RFM (Recency, Frequency, Monetary) Customer Segmentation), I delivered: Segmented 850k active customers into 5 strategic cohorts using K-Means and RFM scores in SQL, boosting email campaign revenue by 28%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-08"
+    ],
+    "submitted_at": "2026-08-30",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-082",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1536,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Airflow, and I recently shipped an identical solution (Airflow Scheduled ELT Orchestration for Financial Data).\n\nIn a recent project (CS-DA-14: Airflow Scheduled ELT Orchestration for Financial Data), I delivered: Authored DAGs in Apache Airflow fetching daily currency exchange rates and payment processor settlement reports into Postgres.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-14"
+    ],
+    "submitted_at": "2026-09-29",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-083",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1697,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Python, and I recently shipped an identical solution (E-Commerce Return Rate Diagnostic & Root Cause Analysis).\n\nIn a recent project (CS-DA-16: E-Commerce Return Rate Diagnostic & Root Cause Analysis), I delivered: Uncovered sizing mismatch patterns across overseas apparel suppliers by cross-referencing customer return comments with product SKUs.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-16"
+    ],
+    "submitted_at": "2026-10-23",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-084",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1095,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Google Analytics 4, Data Governance. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-19: Google Analytics 4 (GA4) Tracking Audit & Event Migration), I delivered: Audited broken Universal Analytics tags and rebuilt custom GA4 data layer tracking 35 custom conversion events via Google Tag Manager.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-19"
+    ],
+    "submitted_at": "2025-10-29",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-085",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 603,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Airflow, and I recently shipped an identical solution (Airflow Scheduled ELT Orchestration for Financial Data).\n\nIn a recent project (CS-DA-14: Airflow Scheduled ELT Orchestration for Financial Data), I delivered: Authored DAGs in Apache Airflow fetching daily currency exchange rates and payment processor settlement reports into Postgres.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-14"
+    ],
+    "submitted_at": "2025-12-21",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-086",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1453,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Google Analytics 4. I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-19: Google Analytics 4 (GA4) Tracking Audit & Event Migration), I delivered: Audited broken Universal Analytics tags and rebuilt custom GA4 data layer tracking 35 custom conversion events via Google Tag Manager.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-19"
+    ],
+    "submitted_at": "2026-07-28",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-087",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1672,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in A/B Testing, Statistical Modeling, Python. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-03: Rigorous A/B Testing Framework & Sample Size Calculator), I delivered: Created statistical experimentation framework in Python and Streamlit implementing sequential testing and CUPED variance reduction.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-03"
+    ],
+    "submitted_at": "2026-04-30",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-088",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1714,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding SQL (PostgreSQL, Snowflake, BigQuery), and I recently shipped an identical solution (High-Volume SQL Query Tuning on PostgreSQL).\n\nIn a recent project (CS-DA-17: High-Volume SQL Query Tuning on PostgreSQL), I delivered: Optimized 25 slow analytical queries running on 500M row tables using partial indexes, CTE refactoring, and execution plan analysis.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-17"
+    ],
+    "submitted_at": "2026-02-14",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-089",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1734,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in SQL (PostgreSQL, Snowflake, BigQuery), PostgreSQL. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-17: High-Volume SQL Query Tuning on PostgreSQL), I delivered: Optimized 25 slow analytical queries running on 500M row tables using partial indexes, CTE refactoring, and execution plan analysis.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-17"
+    ],
+    "submitted_at": "2026-10-21",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-090",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 689,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Python. I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-16: E-Commerce Return Rate Diagnostic & Root Cause Analysis), I delivered: Uncovered sizing mismatch patterns across overseas apparel suppliers by cross-referencing customer return comments with product SKUs.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-16"
+    ],
+    "submitted_at": "2025-12-10",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-091",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1119,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Mixpanel. I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-12: Product Onboarding Funnel Drop-off Diagnostic), I delivered: Analyzed Mixpanel telemetry data to isolate drop-off factors in B2B self-service signup, proposing UX revisions that increased activation by 19%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-12"
+    ],
+    "submitted_at": "2025-10-14",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-092",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1306,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding A/B Testing, and I recently shipped an identical solution (Rigorous A/B Testing Framework & Sample Size Calculator).\n\nIn a recent project (CS-DA-03: Rigorous A/B Testing Framework & Sample Size Calculator), I delivered: Created statistical experimentation framework in Python and Streamlit implementing sequential testing and CUPED variance reduction.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-03"
+    ],
+    "submitted_at": "2026-06-30",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-093",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1791,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Python, Pandas, Statistical Modeling. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-04: Customer Retention & Cohort Churn Survival Analysis), I delivered: Modeled customer lifetime curves using Kaplan-Meier and Cox Proportional Hazards in Python. Identified key drop-off point at day 45.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-04"
+    ],
+    "submitted_at": "2025-10-20",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-094",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 690,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Tableau, SQL (PostgreSQL, Snowflake, BigQuery), Marketing Analytics. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-05: Tableau Marketing Multi-Touch Attribution Model), I delivered: Constructed first-touch, last-touch, and Markov-chain multi-touch attribution models in Tableau and SQL, reallocating $1.5M in ad spend.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-05"
+    ],
+    "submitted_at": "2026-05-04",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-095",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1551,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in SQL (PostgreSQL, Snowflake, BigQuery). I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-06: Clickstream Event Log Processing on Google BigQuery), I delivered: Wrote optimized BigQuery SQL parsing 500M daily raw GA4 event logs into sessionized user funnels with partitioned and clustered tables.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-06"
+    ],
+    "submitted_at": "2025-11-09",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-096",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 876,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in SQL (PostgreSQL, Snowflake, BigQuery). I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-06: Clickstream Event Log Processing on Google BigQuery), I delivered: Wrote optimized BigQuery SQL parsing 500M daily raw GA4 event logs into sessionized user funnels with partitioned and clustered tables.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-06"
+    ],
+    "submitted_at": "2026-09-29",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-097",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 675,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Python, Statistical Modeling, Pandas. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-15: Customer Lifetime Value (LTV) Prediction with BG/NBD Model), I delivered: Implemented probabilistic Buy 'Til You Die (BG/NBD) model in Python predicting repeat transaction frequency and future 12-month value.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-15"
+    ],
+    "submitted_at": "2026-06-03",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-098",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 685,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Great Expectations, and I recently shipped an identical solution (Automated Data Quality & Anomaly Testing with Great Expectations).\n\nIn a recent project (CS-DA-07: Automated Data Quality & Anomaly Testing with Great Expectations), I delivered: Integrated 85 data quality assertions into daily ELT pipeline using Great Expectations, preventing corrupt revenue metrics from reaching dashboards.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-07"
+    ],
+    "submitted_at": "2026-05-23",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-099",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1415,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in SQL (PostgreSQL, Snowflake, BigQuery), PostgreSQL. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-17: High-Volume SQL Query Tuning on PostgreSQL), I delivered: Optimized 25 slow analytical queries running on 500M row tables using partial indexes, CTE refactoring, and execution plan analysis.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-17"
+    ],
+    "submitted_at": "2025-09-09",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-100",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 674,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Python. I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-09: Supply Chain Lead Time & Inventory Safety Stock Optimization), I delivered: Analyzed 3 years of supplier delivery variances to calculate dynamic safety stock levels, reducing warehouse carrying costs by 18%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-09"
+    ],
+    "submitted_at": "2025-10-11",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-101",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1331,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in SQL (PostgreSQL, Snowflake, BigQuery), Tableau, Financial Modeling. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-10: SaaS Net Revenue Retention (NRR) Waterfall Modeling), I delivered: Built monthly ARR/NRR cohort waterfall model decomposing new logo ARR, expansion, contraction, and churn across 1,200 enterprise accounts.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-10"
+    ],
+    "submitted_at": "2025-08-16",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-102",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1159,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Python, Statistical Modeling, NumPy. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-11: Price Elasticity Analysis & Margin Optimization Study), I delivered: Evaluated historical pricing tests across 45 product categories with log-log econometric regression, identifying underpriced flagship products.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-11"
+    ],
+    "submitted_at": "2026-08-29",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-103",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1419,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Airflow, Python, PostgreSQL. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-14: Airflow Scheduled ELT Orchestration for Financial Data), I delivered: Authored DAGs in Apache Airflow fetching daily currency exchange rates and payment processor settlement reports into Postgres.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-14"
+    ],
+    "submitted_at": "2025-10-16",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-104",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1294,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Python. I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-13: Healthcare Clinic Patient No-Show Predictive Analysis), I delivered: Trained logistic regression model identifying patients with high risk of missing appointments, enabling proactive SMS confirmation.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-13"
+    ],
+    "submitted_at": "2026-07-28",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-105",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1352,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Python. I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-16: E-Commerce Return Rate Diagnostic & Root Cause Analysis), I delivered: Uncovered sizing mismatch patterns across overseas apparel suppliers by cross-referencing customer return comments with product SKUs.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-16"
+    ],
+    "submitted_at": "2025-07-15",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-106",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 769,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Python, Pandas, Statistical Modeling. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-09: Supply Chain Lead Time & Inventory Safety Stock Optimization), I delivered: Analyzed 3 years of supplier delivery variances to calculate dynamic safety stock levels, reducing warehouse carrying costs by 18%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-09"
+    ],
+    "submitted_at": "2025-10-24",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-107",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 969,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Airflow. I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-14: Airflow Scheduled ELT Orchestration for Financial Data), I delivered: Authored DAGs in Apache Airflow fetching daily currency exchange rates and payment processor settlement reports into Postgres.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-14"
+    ],
+    "submitted_at": "2026-01-25",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-108",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 763,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Python. I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-04: Customer Retention & Cohort Churn Survival Analysis), I delivered: Modeled customer lifetime curves using Kaplan-Meier and Cox Proportional Hazards in Python. Identified key drop-off point at day 45.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-04"
+    ],
+    "submitted_at": "2026-05-17",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-109",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1513,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in SQL (PostgreSQL, Snowflake, BigQuery), Tableau, Financial Modeling. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-10: SaaS Net Revenue Retention (NRR) Waterfall Modeling), I delivered: Built monthly ARR/NRR cohort waterfall model decomposing new logo ARR, expansion, contraction, and churn across 1,200 enterprise accounts.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-10"
+    ],
+    "submitted_at": "2025-12-27",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-110",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1509,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in SQL (PostgreSQL, Snowflake, BigQuery), Google Analytics 4, BigQuery. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-06: Clickstream Event Log Processing on Google BigQuery), I delivered: Wrote optimized BigQuery SQL parsing 500M daily raw GA4 event logs into sessionized user funnels with partitioned and clustered tables.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-06"
+    ],
+    "submitted_at": "2026-05-05",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-111",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1490,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Mixpanel. I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-12: Product Onboarding Funnel Drop-off Diagnostic), I delivered: Analyzed Mixpanel telemetry data to isolate drop-off factors in B2B self-service signup, proposing UX revisions that increased activation by 19%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-12"
+    ],
+    "submitted_at": "2026-06-13",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-112",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 753,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Power BI, SQL (PostgreSQL, Snowflake, BigQuery), Financial Modeling. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-02: Executive KPI Dashboard in Power BI with Automated Refresh), I delivered: Built executive dashboard tracking Net Revenue Retention, CAC payback, LTV, and churn for C-suite leadership with daily automated refresh.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-02"
+    ],
+    "submitted_at": "2025-11-22",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-113",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1650,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Mixpanel, SQL (PostgreSQL, Snowflake, BigQuery), Cohort Analysis. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-12: Product Onboarding Funnel Drop-off Diagnostic), I delivered: Analyzed Mixpanel telemetry data to isolate drop-off factors in B2B self-service signup, proposing UX revisions that increased activation by 19%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-12"
+    ],
+    "submitted_at": "2025-09-16",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-114",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 663,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in SQL (PostgreSQL, Snowflake, BigQuery), Google Analytics 4, BigQuery. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-06: Clickstream Event Log Processing on Google BigQuery), I delivered: Wrote optimized BigQuery SQL parsing 500M daily raw GA4 event logs into sessionized user funnels with partitioned and clustered tables.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-06"
+    ],
+    "submitted_at": "2026-08-19",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-115",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 671,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Python, Statistical Modeling, Pandas. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-15: Customer Lifetime Value (LTV) Prediction with BG/NBD Model), I delivered: Implemented probabilistic Buy 'Til You Die (BG/NBD) model in Python predicting repeat transaction frequency and future 12-month value.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-15"
+    ],
+    "submitted_at": "2026-08-28",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-116",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1341,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Mixpanel, and I recently shipped an identical solution (Product Onboarding Funnel Drop-off Diagnostic).\n\nIn a recent project (CS-DA-12: Product Onboarding Funnel Drop-off Diagnostic), I delivered: Analyzed Mixpanel telemetry data to isolate drop-off factors in B2B self-service signup, proposing UX revisions that increased activation by 19%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-12"
+    ],
+    "submitted_at": "2026-04-18",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-117",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 914,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Power BI, SQL (PostgreSQL, Snowflake, BigQuery), Financial Modeling. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-02: Executive KPI Dashboard in Power BI with Automated Refresh), I delivered: Built executive dashboard tracking Net Revenue Retention, CAC payback, LTV, and churn for C-suite leadership with daily automated refresh.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-02"
+    ],
+    "submitted_at": "2025-11-18",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-118",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1361,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Mixpanel. I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-12: Product Onboarding Funnel Drop-off Diagnostic), I delivered: Analyzed Mixpanel telemetry data to isolate drop-off factors in B2B self-service signup, proposing UX revisions that increased activation by 19%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-12"
+    ],
+    "submitted_at": "2026-03-18",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-119",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 881,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Google Analytics 4, Data Governance. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-19: Google Analytics 4 (GA4) Tracking Audit & Event Migration), I delivered: Audited broken Universal Analytics tags and rebuilt custom GA4 data layer tracking 35 custom conversion events via Google Tag Manager.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-19"
+    ],
+    "submitted_at": "2026-02-02",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-120",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1170,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Python. I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-11: Price Elasticity Analysis & Margin Optimization Study), I delivered: Evaluated historical pricing tests across 45 product categories with log-log econometric regression, identifying underpriced flagship products.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-11"
+    ],
+    "submitted_at": "2026-06-26",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-121",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 981,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in dbt Core, SQL (PostgreSQL, Snowflake, BigQuery), Snowflake. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-01: dbt Core Semantic Data Mart for E-Commerce Marketplace), I delivered: Designed star-schema dimensional models with dbt Core on Snowflake for an online marketplace with 4M orders. Reduced report query runtimes by 70%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-01"
+    ],
+    "submitted_at": "2026-02-18",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-122",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 841,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Python. I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-18: Subscription Churn Driver Identification using Logistic Regression), I delivered: Evaluated customer feature usage metrics to predict cancellation triggers, discovering that users with <3 active teammates churned at 5x rate.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-18"
+    ],
+    "submitted_at": "2026-06-19",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-123",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1039,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Python, Statistical Modeling, Pandas. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-15: Customer Lifetime Value (LTV) Prediction with BG/NBD Model), I delivered: Implemented probabilistic Buy 'Til You Die (BG/NBD) model in Python predicting repeat transaction frequency and future 12-month value.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-15"
+    ],
+    "submitted_at": "2025-12-22",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-124",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1009,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Python. I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-16: E-Commerce Return Rate Diagnostic & Root Cause Analysis), I delivered: Uncovered sizing mismatch patterns across overseas apparel suppliers by cross-referencing customer return comments with product SKUs.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-16"
+    ],
+    "submitted_at": "2026-08-30",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-125",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1525,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding A/B Testing, and I recently shipped an identical solution (Rigorous A/B Testing Framework & Sample Size Calculator).\n\nIn a recent project (CS-DA-03: Rigorous A/B Testing Framework & Sample Size Calculator), I delivered: Created statistical experimentation framework in Python and Streamlit implementing sequential testing and CUPED variance reduction.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-03"
+    ],
+    "submitted_at": "2026-08-04",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-126",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 779,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Python, Statistical Modeling, Pandas. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-15: Customer Lifetime Value (LTV) Prediction with BG/NBD Model), I delivered: Implemented probabilistic Buy 'Til You Die (BG/NBD) model in Python predicting repeat transaction frequency and future 12-month value.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-15"
+    ],
+    "submitted_at": "2025-09-12",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-127",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1311,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Python, Statistical Modeling, NumPy. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-11: Price Elasticity Analysis & Margin Optimization Study), I delivered: Evaluated historical pricing tests across 45 product categories with log-log econometric regression, identifying underpriced flagship products.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-11"
+    ],
+    "submitted_at": "2025-11-02",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-128",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1194,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Python, and I recently shipped an identical solution (Subscription Churn Driver Identification using Logistic Regression).\n\nIn a recent project (CS-DA-18: Subscription Churn Driver Identification using Logistic Regression), I delivered: Evaluated customer feature usage metrics to predict cancellation triggers, discovering that users with <3 active teammates churned at 5x rate.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-18"
+    ],
+    "submitted_at": "2025-08-01",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-129",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 956,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in SQL (PostgreSQL, Snowflake, BigQuery). I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-06: Clickstream Event Log Processing on Google BigQuery), I delivered: Wrote optimized BigQuery SQL parsing 500M daily raw GA4 event logs into sessionized user funnels with partitioned and clustered tables.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-06"
+    ],
+    "submitted_at": "2025-09-20",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-130",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 848,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in SQL (PostgreSQL, Snowflake, BigQuery). I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-08: RFM (Recency, Frequency, Monetary) Customer Segmentation), I delivered: Segmented 850k active customers into 5 strategic cohorts using K-Means and RFM scores in SQL, boosting email campaign revenue by 28%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-08"
+    ],
+    "submitted_at": "2026-07-21",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-131",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1611,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in SQL (PostgreSQL, Snowflake, BigQuery), Python, Pandas. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-08: RFM (Recency, Frequency, Monetary) Customer Segmentation), I delivered: Segmented 850k active customers into 5 strategic cohorts using K-Means and RFM scores in SQL, boosting email campaign revenue by 28%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-08"
+    ],
+    "submitted_at": "2026-10-18",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-132",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1355,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Google Analytics 4. I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-19: Google Analytics 4 (GA4) Tracking Audit & Event Migration), I delivered: Audited broken Universal Analytics tags and rebuilt custom GA4 data layer tracking 35 custom conversion events via Google Tag Manager.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-19"
+    ],
+    "submitted_at": "2026-03-06",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-133",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 865,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Python, Pandas, Scikit-Learn. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-18: Subscription Churn Driver Identification using Logistic Regression), I delivered: Evaluated customer feature usage metrics to predict cancellation triggers, discovering that users with <3 active teammates churned at 5x rate.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-18"
+    ],
+    "submitted_at": "2025-12-22",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-134",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1233,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in A/B Testing, Statistical Modeling, Python. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-03: Rigorous A/B Testing Framework & Sample Size Calculator), I delivered: Created statistical experimentation framework in Python and Streamlit implementing sequential testing and CUPED variance reduction.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-03"
+    ],
+    "submitted_at": "2026-04-11",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-135",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1676,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Python, SQL (PostgreSQL, Snowflake, BigQuery), Tableau. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-16: E-Commerce Return Rate Diagnostic & Root Cause Analysis), I delivered: Uncovered sizing mismatch patterns across overseas apparel suppliers by cross-referencing customer return comments with product SKUs.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-16"
+    ],
+    "submitted_at": "2026-04-04",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-136",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 751,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Google Analytics 4, Data Governance. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-19: Google Analytics 4 (GA4) Tracking Audit & Event Migration), I delivered: Audited broken Universal Analytics tags and rebuilt custom GA4 data layer tracking 35 custom conversion events via Google Tag Manager.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-19"
+    ],
+    "submitted_at": "2026-08-28",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-137",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1521,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in A/B Testing, Statistical Modeling, Python. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-03: Rigorous A/B Testing Framework & Sample Size Calculator), I delivered: Created statistical experimentation framework in Python and Streamlit implementing sequential testing and CUPED variance reduction.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-03"
+    ],
+    "submitted_at": "2026-03-07",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-138",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 862,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Mixpanel, SQL (PostgreSQL, Snowflake, BigQuery), Cohort Analysis. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-12: Product Onboarding Funnel Drop-off Diagnostic), I delivered: Analyzed Mixpanel telemetry data to isolate drop-off factors in B2B self-service signup, proposing UX revisions that increased activation by 19%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-12"
+    ],
+    "submitted_at": "2025-08-08",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-139",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 972,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Python, Pandas, Scikit-Learn. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-18: Subscription Churn Driver Identification using Logistic Regression), I delivered: Evaluated customer feature usage metrics to predict cancellation triggers, discovering that users with <3 active teammates churned at 5x rate.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-18"
+    ],
+    "submitted_at": "2025-10-03",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-140",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1629,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Airflow, Python, PostgreSQL. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-14: Airflow Scheduled ELT Orchestration for Financial Data), I delivered: Authored DAGs in Apache Airflow fetching daily currency exchange rates and payment processor settlement reports into Postgres.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-14"
+    ],
+    "submitted_at": "2025-07-22",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-141",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1661,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Python, Pandas, Statistical Modeling. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-04: Customer Retention & Cohort Churn Survival Analysis), I delivered: Modeled customer lifetime curves using Kaplan-Meier and Cox Proportional Hazards in Python. Identified key drop-off point at day 45.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-04"
+    ],
+    "submitted_at": "2026-08-14",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-142",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1260,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in SQL (PostgreSQL, Snowflake, BigQuery). I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-06: Clickstream Event Log Processing on Google BigQuery), I delivered: Wrote optimized BigQuery SQL parsing 500M daily raw GA4 event logs into sessionized user funnels with partitioned and clustered tables.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-06"
+    ],
+    "submitted_at": "2025-07-10",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-143",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1662,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Mixpanel, SQL (PostgreSQL, Snowflake, BigQuery), Cohort Analysis. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-12: Product Onboarding Funnel Drop-off Diagnostic), I delivered: Analyzed Mixpanel telemetry data to isolate drop-off factors in B2B self-service signup, proposing UX revisions that increased activation by 19%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-12"
+    ],
+    "submitted_at": "2025-07-30",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-144",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1113,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in A/B Testing. I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-03: Rigorous A/B Testing Framework & Sample Size Calculator), I delivered: Created statistical experimentation framework in Python and Streamlit implementing sequential testing and CUPED variance reduction.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-03"
+    ],
+    "submitted_at": "2026-07-23",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-145",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1162,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Python, Pandas, Scikit-Learn. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-18: Subscription Churn Driver Identification using Logistic Regression), I delivered: Evaluated customer feature usage metrics to predict cancellation triggers, discovering that users with <3 active teammates churned at 5x rate.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-18"
+    ],
+    "submitted_at": "2026-08-28",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-146",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1692,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Power BI, Tableau, Statistical Modeling. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-20: Executive Compensation & Headcount Benchmark Model), I delivered: Synthesized Radford and Levels.fyi compensation datasets into interactive salary band visualization for HR and executive planning.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-20"
+    ],
+    "submitted_at": "2026-09-14",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-147",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1789,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in SQL (PostgreSQL, Snowflake, BigQuery). I have substantial experience building similar architectures.\n\nIn a recent project (CS-DA-06: Clickstream Event Log Processing on Google BigQuery), I delivered: Wrote optimized BigQuery SQL parsing 500M daily raw GA4 event logs into sessionized user funnels with partitioned and clustered tables.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-06"
+    ],
+    "submitted_at": "2026-08-14",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-148",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1291,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Power BI, and I recently shipped an identical solution (Executive Compensation & Headcount Benchmark Model).\n\nIn a recent project (CS-DA-20: Executive Compensation & Headcount Benchmark Model), I delivered: Synthesized Radford and Levels.fyi compensation datasets into interactive salary band visualization for HR and executive planning.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-20"
+    ],
+    "submitted_at": "2025-08-26",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-149",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 658,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Principal Data Analyst & Analytics Engineer with extensive experience in Power BI, SQL (PostgreSQL, Snowflake, BigQuery), Financial Modeling. I guarantee 100% satisfaction.\n\nIn a recent project (CS-DA-02: Executive KPI Dashboard in Power BI with Automated Refresh), I delivered: Built executive dashboard tracking Net Revenue Retention, CAC payback, LTV, and churn for C-suite leadership with daily automated refresh.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-02"
+    ],
+    "submitted_at": "2026-09-20",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-DATA-150",
+    "persona_id": "persona-data-analyst",
+    "job_category": "Data Analytics & BI",
+    "bid_amount_usd": 1142,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Google Analytics 4, and I recently shipped an identical solution (Google Analytics 4 (GA4) Tracking Audit & Event Migration).\n\nIn a recent project (CS-DA-19: Google Analytics 4 (GA4) Tracking Audit & Event Migration), I delivered: Audited broken Universal Analytics tags and rebuilt custom GA4 data layer tracking 35 custom conversion events via Google Tag Manager.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nSarah Jenkins",
+    "cited_evidence_ids": [
+      "CS-DA-19"
+    ],
+    "submitted_at": "2025-12-02",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  }
+]

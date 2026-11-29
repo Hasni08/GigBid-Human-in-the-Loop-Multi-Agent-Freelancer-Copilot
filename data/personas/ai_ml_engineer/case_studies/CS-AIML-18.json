@@ -1,0 +1,19 @@
+{
+  "evidence_id": "CS-AIML-18",
+  "persona_id": "persona-ai-ml",
+  "type": "case_study",
+  "title": "Vector Database Benchmarking Suite across 10M Vectors",
+  "summary": "Evaluated Qdrant, Milvus, and PGVector on latency, index build time, and filtering throughput across 10M 1536-dim embeddings.",
+  "skills": [
+    "Qdrant",
+    "PostgreSQL",
+    "Python",
+    "Docker"
+  ],
+  "outcome": "Published Engineering Benchmark",
+  "date": "2025-08-10",
+  "client_industry": "E-Commerce",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

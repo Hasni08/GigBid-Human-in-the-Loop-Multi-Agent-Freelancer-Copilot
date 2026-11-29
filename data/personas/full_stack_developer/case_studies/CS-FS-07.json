@@ -1,0 +1,19 @@
+{
+  "evidence_id": "CS-FS-07",
+  "persona_id": "persona-fullstack",
+  "type": "case_study",
+  "title": "Auth0 & SSO Enterprise Authentication Gateway",
+  "summary": "Integrated SAML 2.0 / OIDC enterprise Single Sign-On with Auth0, supporting role-based access control (RBAC) and MFA enforcement.",
+  "skills": [
+    "Auth0",
+    "FastAPI",
+    "Next.js 14",
+    "TypeScript"
+  ],
+  "outcome": "Onboarded 12 Fortune 500 customers",
+  "date": "2024-12-18",
+  "client_industry": "FinTech",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

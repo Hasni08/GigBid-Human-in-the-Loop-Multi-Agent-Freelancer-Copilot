@@ -1,0 +1,19 @@
+{
+  "evidence_id": "CS-AIML-09",
+  "persona_id": "persona-ai-ml",
+  "type": "case_study",
+  "title": "Time Series Sales Forecasting with DeepAR and Prophet",
+  "summary": "Developed hierarchical SKU-level demand forecasting model for 15k inventory items, decreasing stockout frequency by 31%.",
+  "skills": [
+    "Python",
+    "Scikit-Learn",
+    "PyTorch",
+    "FastAPI"
+  ],
+  "outcome": "Implemented - 31% stockout drop",
+  "date": "2026-07-13",
+  "client_industry": "HealthTech",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

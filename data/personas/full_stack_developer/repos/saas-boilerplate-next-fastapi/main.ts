@@ -1,0 +1,1 @@
+// Next.js + FastAPI + Prisma setup with JWT and RBAC

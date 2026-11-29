@@ -1,0 +1,18 @@
+{
+  "evidence_id": "CS-DA-02",
+  "persona_id": "persona-data-analyst",
+  "type": "case_study",
+  "title": "Executive KPI Dashboard in Power BI with Automated Refresh",
+  "summary": "Built executive dashboard tracking Net Revenue Retention, CAC payback, LTV, and churn for C-suite leadership with daily automated refresh.",
+  "skills": [
+    "Power BI",
+    "SQL (PostgreSQL, Snowflake, BigQuery)",
+    "Financial Modeling"
+  ],
+  "outcome": "Adopted by Board & Executive team",
+  "date": "2026-08-15",
+  "client_industry": "SaaS",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

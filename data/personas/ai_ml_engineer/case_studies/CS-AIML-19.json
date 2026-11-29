@@ -1,0 +1,19 @@
+{
+  "evidence_id": "CS-AIML-19",
+  "persona_id": "persona-ai-ml",
+  "type": "case_study",
+  "title": "Voice Agent with Streaming Audio & Low-Latency LLM",
+  "summary": "Built WebRTC bidirectional voice conversational agent with Cartesia TTS and Groq LLM, sustaining sub-400ms end-to-end response latency.",
+  "skills": [
+    "Python",
+    "FastAPI",
+    "Docker",
+    "Redis"
+  ],
+  "outcome": "Demoed & Shipped - Sub-400ms latency",
+  "date": "2026-01-05",
+  "client_industry": "HealthTech",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

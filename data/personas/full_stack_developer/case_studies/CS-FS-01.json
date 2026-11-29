@@ -1,0 +1,20 @@
+{
+  "evidence_id": "CS-FS-01",
+  "persona_id": "persona-fullstack",
+  "type": "case_study",
+  "title": "Next.js 14 Enterprise SaaS Analytics Dashboard",
+  "summary": "Developed modular multi-tenant SaaS dashboard using Next.js 14 App Router, Server Components, and Tailwind CSS. Handled 50k DAU with 99.98% uptime.",
+  "skills": [
+    "Next.js 14",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "PostgreSQL"
+  ],
+  "outcome": "Production Live - 50k Daily Active Users",
+  "date": "2025-08-11",
+  "client_industry": "E-Commerce",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

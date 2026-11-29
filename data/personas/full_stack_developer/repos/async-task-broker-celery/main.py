@@ -1,0 +1,1 @@
+# Celery app configuration with failure alerting

@@ -1,0 +1,18 @@
+{
+  "evidence_id": "CS-DA-20",
+  "persona_id": "persona-data-analyst",
+  "type": "case_study",
+  "title": "Executive Compensation & Headcount Benchmark Model",
+  "summary": "Synthesized Radford and Levels.fyi compensation datasets into interactive salary band visualization for HR and executive planning.",
+  "skills": [
+    "Power BI",
+    "Tableau",
+    "Statistical Modeling"
+  ],
+  "outcome": "Standardized company-wide compensation bands",
+  "date": "2025-07-11",
+  "client_industry": "HealthTech",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

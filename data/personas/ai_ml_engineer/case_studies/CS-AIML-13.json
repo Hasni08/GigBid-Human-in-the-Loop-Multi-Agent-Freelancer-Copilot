@@ -1,0 +1,19 @@
+{
+  "evidence_id": "CS-AIML-13",
+  "persona_id": "persona-ai-ml",
+  "type": "case_study",
+  "title": "Recommendation System Matrix Factorization & Two-Tower DNN",
+  "summary": "Trained two-tower neural collaborative filtering model on 50M implicit interaction signals, improving CTR by 14.5% over collaborative filtering baseline.",
+  "skills": [
+    "PyTorch",
+    "Python",
+    "Redis",
+    "Docker"
+  ],
+  "outcome": "A/B Tested - statistically significant 14.5% CTR",
+  "date": "2024-12-20",
+  "client_industry": "Logistics",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

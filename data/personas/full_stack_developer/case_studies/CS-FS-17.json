@@ -1,0 +1,18 @@
+{
+  "evidence_id": "CS-FS-17",
+  "persona_id": "persona-fullstack",
+  "type": "case_study",
+  "title": "Public Developer REST API with OpenAPI Specification Contract",
+  "summary": "Authored public developer platform API with automated SDK generation (TypeScript, Python) and interactive Swagger documentation.",
+  "skills": [
+    "FastAPI",
+    "Python",
+    "TypeScript"
+  ],
+  "outcome": "Used by 3,000+ third-party developers",
+  "date": "2025-02-02",
+  "client_industry": "Logistics",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

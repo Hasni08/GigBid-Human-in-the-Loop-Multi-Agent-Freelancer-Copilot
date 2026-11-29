@@ -1,0 +1,18 @@
+{
+  "evidence_id": "CS-DA-13",
+  "persona_id": "persona-data-analyst",
+  "type": "case_study",
+  "title": "Healthcare Clinic Patient No-Show Predictive Analysis",
+  "summary": "Trained logistic regression model identifying patients with high risk of missing appointments, enabling proactive SMS confirmation.",
+  "skills": [
+    "Python",
+    "Scikit-Learn",
+    "Pandas"
+  ],
+  "outcome": "Decreased clinic no-show rate by 24%",
+  "date": "2025-02-12",
+  "client_industry": "EdTech",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

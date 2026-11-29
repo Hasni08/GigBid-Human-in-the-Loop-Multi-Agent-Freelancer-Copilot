@@ -1,0 +1,18 @@
+{
+  "evidence_id": "CS-DA-09",
+  "persona_id": "persona-data-analyst",
+  "type": "case_study",
+  "title": "Supply Chain Lead Time & Inventory Safety Stock Optimization",
+  "summary": "Analyzed 3 years of supplier delivery variances to calculate dynamic safety stock levels, reducing warehouse carrying costs by 18%.",
+  "skills": [
+    "Python",
+    "Pandas",
+    "Statistical Modeling"
+  ],
+  "outcome": "Saved $340k in warehouse holding costs",
+  "date": "2026-01-08",
+  "client_industry": "EdTech",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

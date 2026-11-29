@@ -1,0 +1,19 @@
+{
+  "evidence_id": "CS-DA-14",
+  "persona_id": "persona-data-analyst",
+  "type": "case_study",
+  "title": "Airflow Scheduled ELT Orchestration for Financial Data",
+  "summary": "Authored DAGs in Apache Airflow fetching daily currency exchange rates and payment processor settlement reports into Postgres.",
+  "skills": [
+    "Airflow",
+    "Python",
+    "PostgreSQL",
+    "SQL (PostgreSQL, Snowflake, BigQuery)"
+  ],
+  "outcome": "Reliably automated 35 accounting reports",
+  "date": "2025-12-19",
+  "client_industry": "SaaS",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

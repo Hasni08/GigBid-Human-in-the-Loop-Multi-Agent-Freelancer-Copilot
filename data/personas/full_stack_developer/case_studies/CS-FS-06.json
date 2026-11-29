@@ -1,0 +1,18 @@
+{
+  "evidence_id": "CS-FS-06",
+  "persona_id": "persona-fullstack",
+  "type": "case_study",
+  "title": "End-to-End Automated Testing Suite with Playwright",
+  "summary": "Created comprehensive Playwright testing suite covering 120 critical user workflows, reducing regression bugs in production by 85%.",
+  "skills": [
+    "Playwright",
+    "TypeScript",
+    "Jest"
+  ],
+  "outcome": "Adopted across 4 core engineering teams",
+  "date": "2024-12-20",
+  "client_industry": "FinTech",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

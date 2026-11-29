@@ -1,0 +1,19 @@
+{
+  "evidence_id": "CS-FS-03",
+  "persona_id": "persona-fullstack",
+  "type": "case_study",
+  "title": "Stripe Billing & Subscriptions Engine with Webhooks",
+  "summary": "Built resilient recurring billing system with multi-tier seat licensing, proration calculations, and idempotent webhook event handling.",
+  "skills": [
+    "Stripe API",
+    "Node.js",
+    "PostgreSQL",
+    "TypeScript"
+  ],
+  "outcome": "Processed $3.8M in annual recurring revenue",
+  "date": "2026-09-27",
+  "client_industry": "Logistics",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

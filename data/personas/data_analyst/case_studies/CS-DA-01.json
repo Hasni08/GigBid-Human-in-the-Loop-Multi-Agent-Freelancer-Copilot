@@ -1,0 +1,19 @@
+{
+  "evidence_id": "CS-DA-01",
+  "persona_id": "persona-data-analyst",
+  "type": "case_study",
+  "title": "dbt Core Semantic Data Mart for E-Commerce Marketplace",
+  "summary": "Designed star-schema dimensional models with dbt Core on Snowflake for an online marketplace with 4M orders. Reduced report query runtimes by 70%.",
+  "skills": [
+    "dbt Core",
+    "SQL (PostgreSQL, Snowflake, BigQuery)",
+    "Snowflake",
+    "Git"
+  ],
+  "outcome": "Shipped - 70% query runtime reduction",
+  "date": "2024-12-27",
+  "client_industry": "FinTech",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

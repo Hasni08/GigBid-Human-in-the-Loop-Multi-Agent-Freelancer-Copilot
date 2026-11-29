@@ -1,0 +1,18 @@
+{
+  "evidence_id": "CS-DA-05",
+  "persona_id": "persona-data-analyst",
+  "type": "case_study",
+  "title": "Tableau Marketing Multi-Touch Attribution Model",
+  "summary": "Constructed first-touch, last-touch, and Markov-chain multi-touch attribution models in Tableau and SQL, reallocating $1.5M in ad spend.",
+  "skills": [
+    "Tableau",
+    "SQL (PostgreSQL, Snowflake, BigQuery)",
+    "Marketing Analytics"
+  ],
+  "outcome": "Saved $220k in wasted ad spend",
+  "date": "2025-07-19",
+  "client_industry": "FinTech",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

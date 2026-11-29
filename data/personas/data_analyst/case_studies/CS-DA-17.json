@@ -1,0 +1,17 @@
+{
+  "evidence_id": "CS-DA-17",
+  "persona_id": "persona-data-analyst",
+  "type": "case_study",
+  "title": "High-Volume SQL Query Tuning on PostgreSQL",
+  "summary": "Optimized 25 slow analytical queries running on 500M row tables using partial indexes, CTE refactoring, and execution plan analysis.",
+  "skills": [
+    "SQL (PostgreSQL, Snowflake, BigQuery)",
+    "PostgreSQL"
+  ],
+  "outcome": "Average query time dropped from 45s to 0.4s",
+  "date": "2026-06-21",
+  "client_industry": "Logistics",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

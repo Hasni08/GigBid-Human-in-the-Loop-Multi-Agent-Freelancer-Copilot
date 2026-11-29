@@ -1,0 +1,18 @@
+{
+  "evidence_id": "CS-FS-05",
+  "persona_id": "persona-fullstack",
+  "type": "case_study",
+  "title": "PostgreSQL Multi-Tenant Schema with Row Level Security (RLS)",
+  "summary": "Implemented hardened multi-tenant Postgres database with RLS policies, automated tenant onboarding, and automated migration pipelines.",
+  "skills": [
+    "PostgreSQL",
+    "Prisma",
+    "Docker"
+  ],
+  "outcome": "Certified SOC2 Type II compliant",
+  "date": "2025-10-23",
+  "client_industry": "HealthTech",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

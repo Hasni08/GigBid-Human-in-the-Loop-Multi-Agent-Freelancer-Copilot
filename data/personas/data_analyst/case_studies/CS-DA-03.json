@@ -1,0 +1,19 @@
+{
+  "evidence_id": "CS-DA-03",
+  "persona_id": "persona-data-analyst",
+  "type": "case_study",
+  "title": "Rigorous A/B Testing Framework & Sample Size Calculator",
+  "summary": "Created statistical experimentation framework in Python and Streamlit implementing sequential testing and CUPED variance reduction.",
+  "skills": [
+    "A/B Testing",
+    "Statistical Modeling",
+    "Python",
+    "Pandas"
+  ],
+  "outcome": "Cut experimentation duration by 35%",
+  "date": "2025-08-31",
+  "client_industry": "SaaS",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

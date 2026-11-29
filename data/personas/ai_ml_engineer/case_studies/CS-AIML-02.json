@@ -1,0 +1,20 @@
+{
+  "evidence_id": "CS-AIML-02",
+  "persona_id": "persona-ai-ml",
+  "type": "case_study",
+  "title": "Fine-Tuning QLoRA Llama-3 8B for Legal Contract Analysis",
+  "summary": "Fine-tuned open-weights Llama-3 8B using QLoRA and Unsloth for contract clause extraction. Reduced token costs by 82% compared to GPT-4 while matching extraction F1 of 0.91.",
+  "skills": [
+    "Fine-Tuning (LoRA/QLoRA)",
+    "Hugging Face",
+    "PyTorch",
+    "vLLM",
+    "Python"
+  ],
+  "outcome": "Production Deployed - 82% Cost Reduction",
+  "date": "2026-09-21",
+  "client_industry": "Logistics",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

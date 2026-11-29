@@ -1,0 +1,19 @@
+{
+  "evidence_id": "CS-FS-12",
+  "persona_id": "persona-fullstack",
+  "type": "case_study",
+  "title": "Real-Time Push Notification Engine with WebSockets & SSE",
+  "summary": "Constructed Server-Sent Events (SSE) notification hub delivering in-app alerts to 200k active browser clients.",
+  "skills": [
+    "FastAPI",
+    "WebSockets",
+    "Redis",
+    "Python"
+  ],
+  "outcome": "Live - Zero dropped notifications",
+  "date": "2025-06-19",
+  "client_industry": "Logistics",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

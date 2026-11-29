@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "gigbid-portfolio": {
+      "command": "python",
+      "args": ["-m", "mcp_servers.portfolio.server"]
+    },
+    "gigbid-marketplace": {
+      "command": "python",
+      "args": ["-m", "mcp_servers.marketplace.server"]
+    },
+    "gigbid-workspace": {
+      "command": "python",
+      "args": ["-m", "mcp_servers.workspace.server"]
+    }
+  }
+}

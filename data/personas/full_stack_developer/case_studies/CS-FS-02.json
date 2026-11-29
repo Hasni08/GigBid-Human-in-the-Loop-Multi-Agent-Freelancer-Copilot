@@ -1,0 +1,20 @@
+{
+  "evidence_id": "CS-FS-02",
+  "persona_id": "persona-fullstack",
+  "type": "case_study",
+  "title": "High-Concurrency FastAPI Microservices Architecture",
+  "summary": "Architected async FastAPI backend with Redis caching layer, sustaining 8,000 req/sec with sub-25ms response time on AWS ECS.",
+  "skills": [
+    "FastAPI",
+    "Python",
+    "Redis",
+    "Docker",
+    "AWS"
+  ],
+  "outcome": "Production Deployed - 8k req/sec peak",
+  "date": "2026-07-25",
+  "client_industry": "SaaS",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

@@ -1,0 +1,18 @@
+{
+  "evidence_id": "CS-AIML-16",
+  "persona_id": "persona-ai-ml",
+  "type": "case_study",
+  "title": "Clinical NLP Entity Masking & De-identification",
+  "summary": "Trained custom Named Entity Recognition (NER) pipeline detecting PHI/PII with 99.8% recall across patient medical records.",
+  "skills": [
+    "Hugging Face",
+    "PyTorch",
+    "Python"
+  ],
+  "outcome": "Compliant - Passed SOC2/HIPAA audit",
+  "date": "2025-02-20",
+  "client_industry": "E-Commerce",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

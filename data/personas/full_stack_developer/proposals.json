@@ -1,0 +1,2252 @@
+[
+  {
+    "proposal_id": "PROP-FULL-001",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 2159,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in Celery, Redis, Python. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-10: Asynchronous Task Broker with Celery and Redis), I delivered: Designed distributed background queue processing heavy PDF exports and email notifications with dead-letter queue and automatic retries.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-10"
+    ],
+    "submitted_at": "2026-01-07",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-002",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1887,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Python. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-18: Event-Driven Webhook Dispatch System), I delivered: Built reliable outbound webhook delivery system with exponential backoff, HMAC signature verification, and delivery failure webhooks.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-18"
+    ],
+    "submitted_at": "2026-05-08",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-003",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1477,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Python. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-18: Event-Driven Webhook Dispatch System), I delivered: Built reliable outbound webhook delivery system with exponential backoff, HMAC signature verification, and delivery failure webhooks.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-18"
+    ],
+    "submitted_at": "2026-05-04",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-004",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1427,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in AWS, FastAPI, React. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-09: Direct-to-S3 Multipart File Upload Service), I delivered: Engineered secure pre-signed URL upload service handling 10GB+ video files with resumable chunking and automatic antivirus scanning.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-09"
+    ],
+    "submitted_at": "2026-06-25",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-005",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1446,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Auth0, and I recently shipped an identical solution (Auth0 & SSO Enterprise Authentication Gateway).\n\nIn a recent project (CS-FS-07: Auth0 & SSO Enterprise Authentication Gateway), I delivered: Integrated SAML 2.0 / OIDC enterprise Single Sign-On with Auth0, supporting role-based access control (RBAC) and MFA enforcement.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-07"
+    ],
+    "submitted_at": "2026-08-31",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-006",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1192,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in Playwright, TypeScript, Jest. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-06: End-to-End Automated Testing Suite with Playwright), I delivered: Created comprehensive Playwright testing suite covering 120 critical user workflows, reducing regression bugs in production by 85%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-06"
+    ],
+    "submitted_at": "2026-07-13",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-007",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 2283,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in AWS, FastAPI, React. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-09: Direct-to-S3 Multipart File Upload Service), I delivered: Engineered secure pre-signed URL upload service handling 10GB+ video files with resumable chunking and automatic antivirus scanning.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-09"
+    ],
+    "submitted_at": "2026-01-03",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-008",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 2022,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in FastAPI, Python, TypeScript. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-17: Public Developer REST API with OpenAPI Specification Contract), I delivered: Authored public developer platform API with automated SDK generation (TypeScript, Python) and interactive Swagger documentation.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-17"
+    ],
+    "submitted_at": "2026-06-09",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-009",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1406,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in Auth0, FastAPI, Next.js 14. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-07: Auth0 & SSO Enterprise Authentication Gateway), I delivered: Integrated SAML 2.0 / OIDC enterprise Single Sign-On with Auth0, supporting role-based access control (RBAC) and MFA enforcement.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-07"
+    ],
+    "submitted_at": "2026-07-07",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-010",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 828,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Celery. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-10: Asynchronous Task Broker with Celery and Redis), I delivered: Designed distributed background queue processing heavy PDF exports and email notifications with dead-letter queue and automatic retries.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-10"
+    ],
+    "submitted_at": "2025-11-03",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-011",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 893,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in AWS. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-09: Direct-to-S3 Multipart File Upload Service), I delivered: Engineered secure pre-signed URL upload service handling 10GB+ video files with resumable chunking and automatic antivirus scanning.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-09"
+    ],
+    "submitted_at": "2026-10-04",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-012",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 2106,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in PostgreSQL. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-05: PostgreSQL Multi-Tenant Schema with Row Level Security (RLS)), I delivered: Implemented hardened multi-tenant Postgres database with RLS policies, automated tenant onboarding, and automated migration pipelines.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-05"
+    ],
+    "submitted_at": "2025-08-13",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-013",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 825,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in WebSockets, React, TypeScript. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-04: Real-Time Collaborative Whiteboard with WebSockets), I delivered: Built collaborative canvas allowing 100 simultaneous editors with CRDT conflict resolution, binary WebSocket transport, and Redis state sync.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-04"
+    ],
+    "submitted_at": "2026-01-11",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-014",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1702,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Next.js 14. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-16: Headless CMS Integration with Next.js 14 App Router), I delivered: Integrated Sanity.io CMS with Next.js on-demand ISR (Incremental Static Regeneration), boosting SEO score to 100 on Google Lighthouse.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-16"
+    ],
+    "submitted_at": "2026-05-10",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-015",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1317,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding FastAPI, and I recently shipped an identical solution (High-Concurrency FastAPI Microservices Architecture).\n\nIn a recent project (CS-FS-02: High-Concurrency FastAPI Microservices Architecture), I delivered: Architected async FastAPI backend with Redis caching layer, sustaining 8,000 req/sec with sub-25ms response time on AWS ECS.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-02"
+    ],
+    "submitted_at": "2025-07-07",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-016",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 933,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in WebSockets, React, TypeScript. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-04: Real-Time Collaborative Whiteboard with WebSockets), I delivered: Built collaborative canvas allowing 100 simultaneous editors with CRDT conflict resolution, binary WebSocket transport, and Redis state sync.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-04"
+    ],
+    "submitted_at": "2026-04-09",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-017",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 2089,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in React. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-19: E-Commerce Checkout Funnel Optimization), I delivered: Redesigned multi-step checkout flow into a single-step frictionless checkout with Apple Pay and Google Pay integration, lifting conversion by 22%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-19"
+    ],
+    "submitted_at": "2025-11-14",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-018",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1952,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding PostgreSQL, and I recently shipped an identical solution (PostgreSQL Multi-Tenant Schema with Row Level Security (RLS)).\n\nIn a recent project (CS-FS-05: PostgreSQL Multi-Tenant Schema with Row Level Security (RLS)), I delivered: Implemented hardened multi-tenant Postgres database with RLS policies, automated tenant onboarding, and automated migration pipelines.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-05"
+    ],
+    "submitted_at": "2025-07-03",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-019",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1042,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in GraphQL. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-08: GraphQL Federation Gateway for Distributed Services), I delivered: Consolidated 6 legacy backend services into a unified Apollo Federation GraphQL schema with automated query complexity analysis.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-08"
+    ],
+    "submitted_at": "2026-01-19",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-020",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 2020,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in Docker, AWS, Playwright. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-20: Automated GitHub Actions CI/CD Pipeline), I delivered: Implemented automated CI/CD pipeline running linter, typecheck, unit tests, E2E tests, and zero-downtime deployment to AWS ECS.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-20"
+    ],
+    "submitted_at": "2025-09-22",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-021",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1579,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in FastAPI, Python, TypeScript. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-17: Public Developer REST API with OpenAPI Specification Contract), I delivered: Authored public developer platform API with automated SDK generation (TypeScript, Python) and interactive Swagger documentation.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-17"
+    ],
+    "submitted_at": "2026-03-15",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-022",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 2005,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in Celery, Redis, Python. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-10: Asynchronous Task Broker with Celery and Redis), I delivered: Designed distributed background queue processing heavy PDF exports and email notifications with dead-letter queue and automatic retries.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-10"
+    ],
+    "submitted_at": "2026-03-26",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-023",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 923,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Docker. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-20: Automated GitHub Actions CI/CD Pipeline), I delivered: Implemented automated CI/CD pipeline running linter, typecheck, unit tests, E2E tests, and zero-downtime deployment to AWS ECS.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-20"
+    ],
+    "submitted_at": "2025-12-23",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-024",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 2362,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in WebSockets, React, TypeScript. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-04: Real-Time Collaborative Whiteboard with WebSockets), I delivered: Built collaborative canvas allowing 100 simultaneous editors with CRDT conflict resolution, binary WebSocket transport, and Redis state sync.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-04"
+    ],
+    "submitted_at": "2026-07-17",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-025",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 2152,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in AWS, FastAPI, React. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-09: Direct-to-S3 Multipart File Upload Service), I delivered: Engineered secure pre-signed URL upload service handling 10GB+ video files with resumable chunking and automatic antivirus scanning.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-09"
+    ],
+    "submitted_at": "2026-09-20",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-026",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1930,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Playwright, and I recently shipped an identical solution (End-to-End Automated Testing Suite with Playwright).\n\nIn a recent project (CS-FS-06: End-to-End Automated Testing Suite with Playwright), I delivered: Created comprehensive Playwright testing suite covering 120 critical user workflows, reducing regression bugs in production by 85%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-06"
+    ],
+    "submitted_at": "2026-09-23",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-027",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1722,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding PostgreSQL, and I recently shipped an identical solution (Search Autocomplete with PostgreSQL pg_trgm & Redis).\n\nIn a recent project (CS-FS-14: Search Autocomplete with PostgreSQL pg_trgm & Redis), I delivered: Built sub-10ms fuzzy search autocomplete over 500k product titles utilizing trigram indexing and Redis caching.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-14"
+    ],
+    "submitted_at": "2025-11-13",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-028",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 866,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in Celery, Redis, Python. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-10: Asynchronous Task Broker with Celery and Redis), I delivered: Designed distributed background queue processing heavy PDF exports and email notifications with dead-letter queue and automatic retries.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-10"
+    ],
+    "submitted_at": "2026-07-05",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-029",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 2239,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Celery. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-10: Asynchronous Task Broker with Celery and Redis), I delivered: Designed distributed background queue processing heavy PDF exports and email notifications with dead-letter queue and automatic retries.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-10"
+    ],
+    "submitted_at": "2025-08-17",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-030",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1341,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in GraphQL. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-08: GraphQL Federation Gateway for Distributed Services), I delivered: Consolidated 6 legacy backend services into a unified Apollo Federation GraphQL schema with automated query complexity analysis.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-08"
+    ],
+    "submitted_at": "2025-09-23",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-031",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 2154,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in React, TypeScript, Stripe API. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-19: E-Commerce Checkout Funnel Optimization), I delivered: Redesigned multi-step checkout flow into a single-step frictionless checkout with Apple Pay and Google Pay integration, lifting conversion by 22%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-19"
+    ],
+    "submitted_at": "2025-09-15",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-032",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1035,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in PostgreSQL, Redis, FastAPI. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-14: Search Autocomplete with PostgreSQL pg_trgm & Redis), I delivered: Built sub-10ms fuzzy search autocomplete over 500k product titles utilizing trigram indexing and Redis caching.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-14"
+    ],
+    "submitted_at": "2026-01-26",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-033",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1344,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding PostgreSQL, and I recently shipped an identical solution (PostgreSQL Multi-Tenant Schema with Row Level Security (RLS)).\n\nIn a recent project (CS-FS-05: PostgreSQL Multi-Tenant Schema with Row Level Security (RLS)), I delivered: Implemented hardened multi-tenant Postgres database with RLS policies, automated tenant onboarding, and automated migration pipelines.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-05"
+    ],
+    "submitted_at": "2025-09-03",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-034",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1139,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding FastAPI, and I recently shipped an identical solution (High-Concurrency FastAPI Microservices Architecture).\n\nIn a recent project (CS-FS-02: High-Concurrency FastAPI Microservices Architecture), I delivered: Architected async FastAPI backend with Redis caching layer, sustaining 8,000 req/sec with sub-25ms response time on AWS ECS.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-02"
+    ],
+    "submitted_at": "2025-09-21",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-035",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1391,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in React. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-19: E-Commerce Checkout Funnel Optimization), I delivered: Redesigned multi-step checkout flow into a single-step frictionless checkout with Apple Pay and Google Pay integration, lifting conversion by 22%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-19"
+    ],
+    "submitted_at": "2026-03-21",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-036",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 2233,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Celery, and I recently shipped an identical solution (Asynchronous Task Broker with Celery and Redis).\n\nIn a recent project (CS-FS-10: Asynchronous Task Broker with Celery and Redis), I delivered: Designed distributed background queue processing heavy PDF exports and email notifications with dead-letter queue and automatic retries.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-10"
+    ],
+    "submitted_at": "2026-04-08",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-037",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1905,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in FastAPI, Python, TypeScript. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-17: Public Developer REST API with OpenAPI Specification Contract), I delivered: Authored public developer platform API with automated SDK generation (TypeScript, Python) and interactive Swagger documentation.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-17"
+    ],
+    "submitted_at": "2026-02-21",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-038",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 881,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Docker. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-20: Automated GitHub Actions CI/CD Pipeline), I delivered: Implemented automated CI/CD pipeline running linter, typecheck, unit tests, E2E tests, and zero-downtime deployment to AWS ECS.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-20"
+    ],
+    "submitted_at": "2025-08-02",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-039",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 2036,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Tailwind CSS. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-11: Design System & Component Library with Tailwind & Radix), I delivered: Created fully accessible (WCAG 2.1 AA) design system documented in Storybook with 60+ headless React components.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-11"
+    ],
+    "submitted_at": "2026-06-25",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-040",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 2180,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding GraphQL, and I recently shipped an identical solution (GraphQL Federation Gateway for Distributed Services).\n\nIn a recent project (CS-FS-08: GraphQL Federation Gateway for Distributed Services), I delivered: Consolidated 6 legacy backend services into a unified Apollo Federation GraphQL schema with automated query complexity analysis.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-08"
+    ],
+    "submitted_at": "2025-08-29",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-041",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 842,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in React, TypeScript, Stripe API. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-19: E-Commerce Checkout Funnel Optimization), I delivered: Redesigned multi-step checkout flow into a single-step frictionless checkout with Apple Pay and Google Pay integration, lifting conversion by 22%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-19"
+    ],
+    "submitted_at": "2025-10-05",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-042",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1980,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in AWS, FastAPI, React. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-09: Direct-to-S3 Multipart File Upload Service), I delivered: Engineered secure pre-signed URL upload service handling 10GB+ video files with resumable chunking and automatic antivirus scanning.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-09"
+    ],
+    "submitted_at": "2026-10-11",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-043",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1763,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in Playwright, TypeScript, Jest. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-06: End-to-End Automated Testing Suite with Playwright), I delivered: Created comprehensive Playwright testing suite covering 120 critical user workflows, reducing regression bugs in production by 85%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-06"
+    ],
+    "submitted_at": "2026-02-08",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-044",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1171,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in AWS, FastAPI, React. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-09: Direct-to-S3 Multipart File Upload Service), I delivered: Engineered secure pre-signed URL upload service handling 10GB+ video files with resumable chunking and automatic antivirus scanning.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-09"
+    ],
+    "submitted_at": "2026-01-05",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-045",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 986,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Next.js 14. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-16: Headless CMS Integration with Next.js 14 App Router), I delivered: Integrated Sanity.io CMS with Next.js on-demand ISR (Incremental Static Regeneration), boosting SEO score to 100 on Google Lighthouse.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-16"
+    ],
+    "submitted_at": "2026-03-05",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-046",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1457,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Tailwind CSS. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-11: Design System & Component Library with Tailwind & Radix), I delivered: Created fully accessible (WCAG 2.1 AA) design system documented in Storybook with 60+ headless React components.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-11"
+    ],
+    "submitted_at": "2025-11-22",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-047",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1475,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Playwright, and I recently shipped an identical solution (End-to-End Automated Testing Suite with Playwright).\n\nIn a recent project (CS-FS-06: End-to-End Automated Testing Suite with Playwright), I delivered: Created comprehensive Playwright testing suite covering 120 critical user workflows, reducing regression bugs in production by 85%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-06"
+    ],
+    "submitted_at": "2026-04-04",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-048",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 2156,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in Celery, Redis, Python. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-10: Asynchronous Task Broker with Celery and Redis), I delivered: Designed distributed background queue processing heavy PDF exports and email notifications with dead-letter queue and automatic retries.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-10"
+    ],
+    "submitted_at": "2025-07-05",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-049",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 875,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Python. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-18: Event-Driven Webhook Dispatch System), I delivered: Built reliable outbound webhook delivery system with exponential backoff, HMAC signature verification, and delivery failure webhooks.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-18"
+    ],
+    "submitted_at": "2026-03-13",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-050",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1462,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding AWS, and I recently shipped an identical solution (Direct-to-S3 Multipart File Upload Service).\n\nIn a recent project (CS-FS-09: Direct-to-S3 Multipart File Upload Service), I delivered: Engineered secure pre-signed URL upload service handling 10GB+ video files with resumable chunking and automatic antivirus scanning.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-09"
+    ],
+    "submitted_at": "2026-09-02",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-051",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1853,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in Node.js, Docker, TypeScript. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-13: Dynamic PDF Report Generation Service), I delivered: Developed high-throughput PDF rendering engine using Puppeteer and headless Chromium, outputting pixel-perfect financial invoices.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-13"
+    ],
+    "submitted_at": "2025-09-04",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-052",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1746,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in Python, FastAPI, PostgreSQL. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-18: Event-Driven Webhook Dispatch System), I delivered: Built reliable outbound webhook delivery system with exponential backoff, HMAC signature verification, and delivery failure webhooks.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-18"
+    ],
+    "submitted_at": "2026-04-03",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-053",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1540,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding FastAPI, and I recently shipped an identical solution (Public Developer REST API with OpenAPI Specification Contract).\n\nIn a recent project (CS-FS-17: Public Developer REST API with OpenAPI Specification Contract), I delivered: Authored public developer platform API with automated SDK generation (TypeScript, Python) and interactive Swagger documentation.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-17"
+    ],
+    "submitted_at": "2025-12-17",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-054",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 2356,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in Docker, Kubernetes, AWS. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-15: Dockerized Microservices Development & Production Setup), I delivered: Standardized Docker Compose and Kubernetes manifests for local dev and production staging, cutting developer onboarding from 3 days to 30 mins.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-15"
+    ],
+    "submitted_at": "2026-10-05",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-055",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1068,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Python, and I recently shipped an identical solution (Event-Driven Webhook Dispatch System).\n\nIn a recent project (CS-FS-18: Event-Driven Webhook Dispatch System), I delivered: Built reliable outbound webhook delivery system with exponential backoff, HMAC signature verification, and delivery failure webhooks.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-18"
+    ],
+    "submitted_at": "2025-07-14",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-056",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1048,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Next.js 14. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-16: Headless CMS Integration with Next.js 14 App Router), I delivered: Integrated Sanity.io CMS with Next.js on-demand ISR (Incremental Static Regeneration), boosting SEO score to 100 on Google Lighthouse.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-16"
+    ],
+    "submitted_at": "2026-10-17",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-057",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1290,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in Docker, AWS, Playwright. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-20: Automated GitHub Actions CI/CD Pipeline), I delivered: Implemented automated CI/CD pipeline running linter, typecheck, unit tests, E2E tests, and zero-downtime deployment to AWS ECS.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-20"
+    ],
+    "submitted_at": "2025-11-02",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-058",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 828,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Python, and I recently shipped an identical solution (Event-Driven Webhook Dispatch System).\n\nIn a recent project (CS-FS-18: Event-Driven Webhook Dispatch System), I delivered: Built reliable outbound webhook delivery system with exponential backoff, HMAC signature verification, and delivery failure webhooks.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-18"
+    ],
+    "submitted_at": "2026-01-22",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-059",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1032,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in GraphQL. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-08: GraphQL Federation Gateway for Distributed Services), I delivered: Consolidated 6 legacy backend services into a unified Apollo Federation GraphQL schema with automated query complexity analysis.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-08"
+    ],
+    "submitted_at": "2026-03-09",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-060",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1820,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in PostgreSQL, Prisma, Docker. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-05: PostgreSQL Multi-Tenant Schema with Row Level Security (RLS)), I delivered: Implemented hardened multi-tenant Postgres database with RLS policies, automated tenant onboarding, and automated migration pipelines.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-05"
+    ],
+    "submitted_at": "2025-07-11",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-061",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 2244,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in FastAPI, Python, TypeScript. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-17: Public Developer REST API with OpenAPI Specification Contract), I delivered: Authored public developer platform API with automated SDK generation (TypeScript, Python) and interactive Swagger documentation.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-17"
+    ],
+    "submitted_at": "2026-06-14",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-062",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1767,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Next.js 14. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-16: Headless CMS Integration with Next.js 14 App Router), I delivered: Integrated Sanity.io CMS with Next.js on-demand ISR (Incremental Static Regeneration), boosting SEO score to 100 on Google Lighthouse.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-16"
+    ],
+    "submitted_at": "2026-06-29",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-063",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1585,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in PostgreSQL. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-05: PostgreSQL Multi-Tenant Schema with Row Level Security (RLS)), I delivered: Implemented hardened multi-tenant Postgres database with RLS policies, automated tenant onboarding, and automated migration pipelines.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-05"
+    ],
+    "submitted_at": "2026-07-26",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-064",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 2328,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in FastAPI, Python, TypeScript. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-17: Public Developer REST API with OpenAPI Specification Contract), I delivered: Authored public developer platform API with automated SDK generation (TypeScript, Python) and interactive Swagger documentation.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-17"
+    ],
+    "submitted_at": "2025-08-07",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-065",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1365,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Stripe API, and I recently shipped an identical solution (Stripe Billing & Subscriptions Engine with Webhooks).\n\nIn a recent project (CS-FS-03: Stripe Billing & Subscriptions Engine with Webhooks), I delivered: Built resilient recurring billing system with multi-tier seat licensing, proration calculations, and idempotent webhook event handling.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-03"
+    ],
+    "submitted_at": "2025-10-01",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-066",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1496,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in PostgreSQL, Redis, FastAPI. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-14: Search Autocomplete with PostgreSQL pg_trgm & Redis), I delivered: Built sub-10ms fuzzy search autocomplete over 500k product titles utilizing trigram indexing and Redis caching.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-14"
+    ],
+    "submitted_at": "2025-07-10",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-067",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 805,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in AWS, FastAPI, React. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-09: Direct-to-S3 Multipart File Upload Service), I delivered: Engineered secure pre-signed URL upload service handling 10GB+ video files with resumable chunking and automatic antivirus scanning.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-09"
+    ],
+    "submitted_at": "2026-06-09",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-068",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1987,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in React, TypeScript, Stripe API. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-19: E-Commerce Checkout Funnel Optimization), I delivered: Redesigned multi-step checkout flow into a single-step frictionless checkout with Apple Pay and Google Pay integration, lifting conversion by 22%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-19"
+    ],
+    "submitted_at": "2025-11-28",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-069",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1714,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in PostgreSQL. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-05: PostgreSQL Multi-Tenant Schema with Row Level Security (RLS)), I delivered: Implemented hardened multi-tenant Postgres database with RLS policies, automated tenant onboarding, and automated migration pipelines.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-05"
+    ],
+    "submitted_at": "2026-01-29",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-070",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1930,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Tailwind CSS. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-11: Design System & Component Library with Tailwind & Radix), I delivered: Created fully accessible (WCAG 2.1 AA) design system documented in Storybook with 60+ headless React components.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-11"
+    ],
+    "submitted_at": "2025-10-06",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-071",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1459,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Docker. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-15: Dockerized Microservices Development & Production Setup), I delivered: Standardized Docker Compose and Kubernetes manifests for local dev and production staging, cutting developer onboarding from 3 days to 30 mins.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-15"
+    ],
+    "submitted_at": "2025-08-12",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-072",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1971,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding GraphQL, and I recently shipped an identical solution (GraphQL Federation Gateway for Distributed Services).\n\nIn a recent project (CS-FS-08: GraphQL Federation Gateway for Distributed Services), I delivered: Consolidated 6 legacy backend services into a unified Apollo Federation GraphQL schema with automated query complexity analysis.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-08"
+    ],
+    "submitted_at": "2026-04-18",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-073",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 889,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding PostgreSQL, and I recently shipped an identical solution (Search Autocomplete with PostgreSQL pg_trgm & Redis).\n\nIn a recent project (CS-FS-14: Search Autocomplete with PostgreSQL pg_trgm & Redis), I delivered: Built sub-10ms fuzzy search autocomplete over 500k product titles utilizing trigram indexing and Redis caching.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-14"
+    ],
+    "submitted_at": "2026-05-22",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-074",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1590,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in Node.js, Docker, TypeScript. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-13: Dynamic PDF Report Generation Service), I delivered: Developed high-throughput PDF rendering engine using Puppeteer and headless Chromium, outputting pixel-perfect financial invoices.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-13"
+    ],
+    "submitted_at": "2025-11-26",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-075",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1814,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in PostgreSQL, Prisma, Docker. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-05: PostgreSQL Multi-Tenant Schema with Row Level Security (RLS)), I delivered: Implemented hardened multi-tenant Postgres database with RLS policies, automated tenant onboarding, and automated migration pipelines.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-05"
+    ],
+    "submitted_at": "2026-10-13",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-076",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1479,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding React, and I recently shipped an identical solution (E-Commerce Checkout Funnel Optimization).\n\nIn a recent project (CS-FS-19: E-Commerce Checkout Funnel Optimization), I delivered: Redesigned multi-step checkout flow into a single-step frictionless checkout with Apple Pay and Google Pay integration, lifting conversion by 22%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-19"
+    ],
+    "submitted_at": "2025-08-12",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-077",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1004,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Docker, and I recently shipped an identical solution (Dockerized Microservices Development & Production Setup).\n\nIn a recent project (CS-FS-15: Dockerized Microservices Development & Production Setup), I delivered: Standardized Docker Compose and Kubernetes manifests for local dev and production staging, cutting developer onboarding from 3 days to 30 mins.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-15"
+    ],
+    "submitted_at": "2026-02-04",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-078",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 2279,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in Next.js 14, React, TypeScript. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-01: Next.js 14 Enterprise SaaS Analytics Dashboard), I delivered: Developed modular multi-tenant SaaS dashboard using Next.js 14 App Router, Server Components, and Tailwind CSS. Handled 50k DAU with 99.98% uptime.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-01"
+    ],
+    "submitted_at": "2026-08-19",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-079",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 953,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in PostgreSQL. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-05: PostgreSQL Multi-Tenant Schema with Row Level Security (RLS)), I delivered: Implemented hardened multi-tenant Postgres database with RLS policies, automated tenant onboarding, and automated migration pipelines.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-05"
+    ],
+    "submitted_at": "2026-03-05",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-080",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1493,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in AWS, FastAPI, React. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-09: Direct-to-S3 Multipart File Upload Service), I delivered: Engineered secure pre-signed URL upload service handling 10GB+ video files with resumable chunking and automatic antivirus scanning.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-09"
+    ],
+    "submitted_at": "2025-12-16",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-081",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1472,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in Stripe API, Node.js, PostgreSQL. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-03: Stripe Billing & Subscriptions Engine with Webhooks), I delivered: Built resilient recurring billing system with multi-tier seat licensing, proration calculations, and idempotent webhook event handling.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-03"
+    ],
+    "submitted_at": "2025-08-21",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-082",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1578,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in Python, FastAPI, PostgreSQL. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-18: Event-Driven Webhook Dispatch System), I delivered: Built reliable outbound webhook delivery system with exponential backoff, HMAC signature verification, and delivery failure webhooks.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-18"
+    ],
+    "submitted_at": "2026-05-22",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-083",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1908,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in Next.js 14, React, TypeScript. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-16: Headless CMS Integration with Next.js 14 App Router), I delivered: Integrated Sanity.io CMS with Next.js on-demand ISR (Incremental Static Regeneration), boosting SEO score to 100 on Google Lighthouse.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-16"
+    ],
+    "submitted_at": "2026-10-13",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-084",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 2092,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in GraphQL, Node.js, Docker. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-08: GraphQL Federation Gateway for Distributed Services), I delivered: Consolidated 6 legacy backend services into a unified Apollo Federation GraphQL schema with automated query complexity analysis.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-08"
+    ],
+    "submitted_at": "2025-11-15",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-085",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 2329,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in GraphQL, Node.js, Docker. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-08: GraphQL Federation Gateway for Distributed Services), I delivered: Consolidated 6 legacy backend services into a unified Apollo Federation GraphQL schema with automated query complexity analysis.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-08"
+    ],
+    "submitted_at": "2026-09-15",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-086",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 2357,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in WebSockets. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-04: Real-Time Collaborative Whiteboard with WebSockets), I delivered: Built collaborative canvas allowing 100 simultaneous editors with CRDT conflict resolution, binary WebSocket transport, and Redis state sync.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-04"
+    ],
+    "submitted_at": "2025-12-11",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-087",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1708,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in WebSockets, React, TypeScript. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-04: Real-Time Collaborative Whiteboard with WebSockets), I delivered: Built collaborative canvas allowing 100 simultaneous editors with CRDT conflict resolution, binary WebSocket transport, and Redis state sync.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-04"
+    ],
+    "submitted_at": "2026-08-07",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-088",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 894,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in Next.js 14, React, TypeScript. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-01: Next.js 14 Enterprise SaaS Analytics Dashboard), I delivered: Developed modular multi-tenant SaaS dashboard using Next.js 14 App Router, Server Components, and Tailwind CSS. Handled 50k DAU with 99.98% uptime.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-01"
+    ],
+    "submitted_at": "2026-05-18",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-089",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1534,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in Celery, Redis, Python. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-10: Asynchronous Task Broker with Celery and Redis), I delivered: Designed distributed background queue processing heavy PDF exports and email notifications with dead-letter queue and automatic retries.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-10"
+    ],
+    "submitted_at": "2026-04-23",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-090",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1887,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in GraphQL. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-08: GraphQL Federation Gateway for Distributed Services), I delivered: Consolidated 6 legacy backend services into a unified Apollo Federation GraphQL schema with automated query complexity analysis.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-08"
+    ],
+    "submitted_at": "2026-04-04",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-091",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1148,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Playwright. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-06: End-to-End Automated Testing Suite with Playwright), I delivered: Created comprehensive Playwright testing suite covering 120 critical user workflows, reducing regression bugs in production by 85%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-06"
+    ],
+    "submitted_at": "2026-08-03",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-092",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 2069,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Node.js, and I recently shipped an identical solution (Dynamic PDF Report Generation Service).\n\nIn a recent project (CS-FS-13: Dynamic PDF Report Generation Service), I delivered: Developed high-throughput PDF rendering engine using Puppeteer and headless Chromium, outputting pixel-perfect financial invoices.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-13"
+    ],
+    "submitted_at": "2025-11-16",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-093",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1093,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding React, and I recently shipped an identical solution (E-Commerce Checkout Funnel Optimization).\n\nIn a recent project (CS-FS-19: E-Commerce Checkout Funnel Optimization), I delivered: Redesigned multi-step checkout flow into a single-step frictionless checkout with Apple Pay and Google Pay integration, lifting conversion by 22%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-19"
+    ],
+    "submitted_at": "2026-07-05",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-094",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1741,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in AWS. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-09: Direct-to-S3 Multipart File Upload Service), I delivered: Engineered secure pre-signed URL upload service handling 10GB+ video files with resumable chunking and automatic antivirus scanning.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-09"
+    ],
+    "submitted_at": "2026-06-23",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-095",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1389,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in Docker, Kubernetes, AWS. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-15: Dockerized Microservices Development & Production Setup), I delivered: Standardized Docker Compose and Kubernetes manifests for local dev and production staging, cutting developer onboarding from 3 days to 30 mins.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-15"
+    ],
+    "submitted_at": "2025-11-19",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-096",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1704,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Stripe API. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-03: Stripe Billing & Subscriptions Engine with Webhooks), I delivered: Built resilient recurring billing system with multi-tier seat licensing, proration calculations, and idempotent webhook event handling.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-03"
+    ],
+    "submitted_at": "2025-07-05",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-097",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1412,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in React. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-19: E-Commerce Checkout Funnel Optimization), I delivered: Redesigned multi-step checkout flow into a single-step frictionless checkout with Apple Pay and Google Pay integration, lifting conversion by 22%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-19"
+    ],
+    "submitted_at": "2025-12-08",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-098",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1735,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in AWS, FastAPI, React. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-09: Direct-to-S3 Multipart File Upload Service), I delivered: Engineered secure pre-signed URL upload service handling 10GB+ video files with resumable chunking and automatic antivirus scanning.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-09"
+    ],
+    "submitted_at": "2025-08-25",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-099",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1789,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Node.js. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-13: Dynamic PDF Report Generation Service), I delivered: Developed high-throughput PDF rendering engine using Puppeteer and headless Chromium, outputting pixel-perfect financial invoices.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-13"
+    ],
+    "submitted_at": "2026-09-07",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-100",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1535,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding React, and I recently shipped an identical solution (E-Commerce Checkout Funnel Optimization).\n\nIn a recent project (CS-FS-19: E-Commerce Checkout Funnel Optimization), I delivered: Redesigned multi-step checkout flow into a single-step frictionless checkout with Apple Pay and Google Pay integration, lifting conversion by 22%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-19"
+    ],
+    "submitted_at": "2026-01-10",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-101",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 844,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Celery. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-10: Asynchronous Task Broker with Celery and Redis), I delivered: Designed distributed background queue processing heavy PDF exports and email notifications with dead-letter queue and automatic retries.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-10"
+    ],
+    "submitted_at": "2025-09-02",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-102",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 816,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in AWS, FastAPI, React. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-09: Direct-to-S3 Multipart File Upload Service), I delivered: Engineered secure pre-signed URL upload service handling 10GB+ video files with resumable chunking and automatic antivirus scanning.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-09"
+    ],
+    "submitted_at": "2026-01-15",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-103",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 2041,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in FastAPI, Python, Redis. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-02: High-Concurrency FastAPI Microservices Architecture), I delivered: Architected async FastAPI backend with Redis caching layer, sustaining 8,000 req/sec with sub-25ms response time on AWS ECS.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-02"
+    ],
+    "submitted_at": "2025-10-15",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-104",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 2388,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Celery. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-10: Asynchronous Task Broker with Celery and Redis), I delivered: Designed distributed background queue processing heavy PDF exports and email notifications with dead-letter queue and automatic retries.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-10"
+    ],
+    "submitted_at": "2025-09-17",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-105",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1248,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding FastAPI, and I recently shipped an identical solution (Real-Time Push Notification Engine with WebSockets & SSE).\n\nIn a recent project (CS-FS-12: Real-Time Push Notification Engine with WebSockets & SSE), I delivered: Constructed Server-Sent Events (SSE) notification hub delivering in-app alerts to 200k active browser clients.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-12"
+    ],
+    "submitted_at": "2025-12-10",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-106",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 2188,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding AWS, and I recently shipped an identical solution (Direct-to-S3 Multipart File Upload Service).\n\nIn a recent project (CS-FS-09: Direct-to-S3 Multipart File Upload Service), I delivered: Engineered secure pre-signed URL upload service handling 10GB+ video files with resumable chunking and automatic antivirus scanning.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-09"
+    ],
+    "submitted_at": "2025-10-10",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-107",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 2086,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in PostgreSQL, Prisma, Docker. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-05: PostgreSQL Multi-Tenant Schema with Row Level Security (RLS)), I delivered: Implemented hardened multi-tenant Postgres database with RLS policies, automated tenant onboarding, and automated migration pipelines.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-05"
+    ],
+    "submitted_at": "2026-09-12",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-108",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1432,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in FastAPI, Python, Redis. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-02: High-Concurrency FastAPI Microservices Architecture), I delivered: Architected async FastAPI backend with Redis caching layer, sustaining 8,000 req/sec with sub-25ms response time on AWS ECS.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-02"
+    ],
+    "submitted_at": "2025-09-23",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-109",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1547,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in React. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-19: E-Commerce Checkout Funnel Optimization), I delivered: Redesigned multi-step checkout flow into a single-step frictionless checkout with Apple Pay and Google Pay integration, lifting conversion by 22%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-19"
+    ],
+    "submitted_at": "2025-10-22",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-110",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1469,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Celery, and I recently shipped an identical solution (Asynchronous Task Broker with Celery and Redis).\n\nIn a recent project (CS-FS-10: Asynchronous Task Broker with Celery and Redis), I delivered: Designed distributed background queue processing heavy PDF exports and email notifications with dead-letter queue and automatic retries.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-10"
+    ],
+    "submitted_at": "2025-10-14",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-111",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1070,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Auth0. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-07: Auth0 & SSO Enterprise Authentication Gateway), I delivered: Integrated SAML 2.0 / OIDC enterprise Single Sign-On with Auth0, supporting role-based access control (RBAC) and MFA enforcement.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-07"
+    ],
+    "submitted_at": "2025-09-24",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-112",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1887,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in FastAPI. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-12: Real-Time Push Notification Engine with WebSockets & SSE), I delivered: Constructed Server-Sent Events (SSE) notification hub delivering in-app alerts to 200k active browser clients.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-12"
+    ],
+    "submitted_at": "2026-02-17",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-113",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1326,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in Playwright, TypeScript, Jest. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-06: End-to-End Automated Testing Suite with Playwright), I delivered: Created comprehensive Playwright testing suite covering 120 critical user workflows, reducing regression bugs in production by 85%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-06"
+    ],
+    "submitted_at": "2025-07-21",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-114",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1404,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in Next.js 14, React, TypeScript. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-16: Headless CMS Integration with Next.js 14 App Router), I delivered: Integrated Sanity.io CMS with Next.js on-demand ISR (Incremental Static Regeneration), boosting SEO score to 100 on Google Lighthouse.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-16"
+    ],
+    "submitted_at": "2025-10-14",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-115",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1759,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in WebSockets, React, TypeScript. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-04: Real-Time Collaborative Whiteboard with WebSockets), I delivered: Built collaborative canvas allowing 100 simultaneous editors with CRDT conflict resolution, binary WebSocket transport, and Redis state sync.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-04"
+    ],
+    "submitted_at": "2026-09-23",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-116",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 2185,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding GraphQL, and I recently shipped an identical solution (GraphQL Federation Gateway for Distributed Services).\n\nIn a recent project (CS-FS-08: GraphQL Federation Gateway for Distributed Services), I delivered: Consolidated 6 legacy backend services into a unified Apollo Federation GraphQL schema with automated query complexity analysis.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-08"
+    ],
+    "submitted_at": "2025-10-26",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-117",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1941,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in Node.js, Docker, TypeScript. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-13: Dynamic PDF Report Generation Service), I delivered: Developed high-throughput PDF rendering engine using Puppeteer and headless Chromium, outputting pixel-perfect financial invoices.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-13"
+    ],
+    "submitted_at": "2026-04-27",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-118",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 828,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Node.js, and I recently shipped an identical solution (Dynamic PDF Report Generation Service).\n\nIn a recent project (CS-FS-13: Dynamic PDF Report Generation Service), I delivered: Developed high-throughput PDF rendering engine using Puppeteer and headless Chromium, outputting pixel-perfect financial invoices.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-13"
+    ],
+    "submitted_at": "2026-06-18",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-119",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1554,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Docker. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-15: Dockerized Microservices Development & Production Setup), I delivered: Standardized Docker Compose and Kubernetes manifests for local dev and production staging, cutting developer onboarding from 3 days to 30 mins.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-15"
+    ],
+    "submitted_at": "2025-11-21",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-120",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1997,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in AWS, FastAPI, React. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-09: Direct-to-S3 Multipart File Upload Service), I delivered: Engineered secure pre-signed URL upload service handling 10GB+ video files with resumable chunking and automatic antivirus scanning.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-09"
+    ],
+    "submitted_at": "2026-04-19",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-121",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1021,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in FastAPI, WebSockets, Redis. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-12: Real-Time Push Notification Engine with WebSockets & SSE), I delivered: Constructed Server-Sent Events (SSE) notification hub delivering in-app alerts to 200k active browser clients.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-12"
+    ],
+    "submitted_at": "2025-11-20",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-122",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 2068,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Next.js 14, and I recently shipped an identical solution (Next.js 14 Enterprise SaaS Analytics Dashboard).\n\nIn a recent project (CS-FS-01: Next.js 14 Enterprise SaaS Analytics Dashboard), I delivered: Developed modular multi-tenant SaaS dashboard using Next.js 14 App Router, Server Components, and Tailwind CSS. Handled 50k DAU with 99.98% uptime.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-01"
+    ],
+    "submitted_at": "2025-08-05",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-123",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 2049,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in Tailwind CSS, React, TypeScript. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-11: Design System & Component Library with Tailwind & Radix), I delivered: Created fully accessible (WCAG 2.1 AA) design system documented in Storybook with 60+ headless React components.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-11"
+    ],
+    "submitted_at": "2026-07-10",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-124",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 2235,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in Docker, Kubernetes, AWS. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-15: Dockerized Microservices Development & Production Setup), I delivered: Standardized Docker Compose and Kubernetes manifests for local dev and production staging, cutting developer onboarding from 3 days to 30 mins.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-15"
+    ],
+    "submitted_at": "2026-05-30",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-125",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1086,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in WebSockets, React, TypeScript. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-04: Real-Time Collaborative Whiteboard with WebSockets), I delivered: Built collaborative canvas allowing 100 simultaneous editors with CRDT conflict resolution, binary WebSocket transport, and Redis state sync.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-04"
+    ],
+    "submitted_at": "2026-10-08",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-126",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1808,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in Celery, Redis, Python. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-10: Asynchronous Task Broker with Celery and Redis), I delivered: Designed distributed background queue processing heavy PDF exports and email notifications with dead-letter queue and automatic retries.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-10"
+    ],
+    "submitted_at": "2026-09-02",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-127",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1077,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Python, and I recently shipped an identical solution (Event-Driven Webhook Dispatch System).\n\nIn a recent project (CS-FS-18: Event-Driven Webhook Dispatch System), I delivered: Built reliable outbound webhook delivery system with exponential backoff, HMAC signature verification, and delivery failure webhooks.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-18"
+    ],
+    "submitted_at": "2026-04-16",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-128",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1658,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Python. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-18: Event-Driven Webhook Dispatch System), I delivered: Built reliable outbound webhook delivery system with exponential backoff, HMAC signature verification, and delivery failure webhooks.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-18"
+    ],
+    "submitted_at": "2026-01-04",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-129",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1649,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in PostgreSQL, Prisma, Docker. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-05: PostgreSQL Multi-Tenant Schema with Row Level Security (RLS)), I delivered: Implemented hardened multi-tenant Postgres database with RLS policies, automated tenant onboarding, and automated migration pipelines.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-05"
+    ],
+    "submitted_at": "2025-11-30",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-130",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 2060,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Next.js 14, and I recently shipped an identical solution (Headless CMS Integration with Next.js 14 App Router).\n\nIn a recent project (CS-FS-16: Headless CMS Integration with Next.js 14 App Router), I delivered: Integrated Sanity.io CMS with Next.js on-demand ISR (Incremental Static Regeneration), boosting SEO score to 100 on Google Lighthouse.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-16"
+    ],
+    "submitted_at": "2026-04-06",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-131",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 867,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in AWS, FastAPI, React. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-09: Direct-to-S3 Multipart File Upload Service), I delivered: Engineered secure pre-signed URL upload service handling 10GB+ video files with resumable chunking and automatic antivirus scanning.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-09"
+    ],
+    "submitted_at": "2025-11-12",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-132",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1710,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Docker. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-15: Dockerized Microservices Development & Production Setup), I delivered: Standardized Docker Compose and Kubernetes manifests for local dev and production staging, cutting developer onboarding from 3 days to 30 mins.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-15"
+    ],
+    "submitted_at": "2026-07-03",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-133",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 2204,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in WebSockets, React, TypeScript. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-04: Real-Time Collaborative Whiteboard with WebSockets), I delivered: Built collaborative canvas allowing 100 simultaneous editors with CRDT conflict resolution, binary WebSocket transport, and Redis state sync.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-04"
+    ],
+    "submitted_at": "2026-04-26",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-134",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 924,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in FastAPI. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-12: Real-Time Push Notification Engine with WebSockets & SSE), I delivered: Constructed Server-Sent Events (SSE) notification hub delivering in-app alerts to 200k active browser clients.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-12"
+    ],
+    "submitted_at": "2026-04-11",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-135",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1731,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in WebSockets. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-04: Real-Time Collaborative Whiteboard with WebSockets), I delivered: Built collaborative canvas allowing 100 simultaneous editors with CRDT conflict resolution, binary WebSocket transport, and Redis state sync.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-04"
+    ],
+    "submitted_at": "2026-09-15",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-136",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 843,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in Docker, AWS, Playwright. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-20: Automated GitHub Actions CI/CD Pipeline), I delivered: Implemented automated CI/CD pipeline running linter, typecheck, unit tests, E2E tests, and zero-downtime deployment to AWS ECS.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-20"
+    ],
+    "submitted_at": "2026-10-06",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-137",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1057,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in GraphQL, Node.js, Docker. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-08: GraphQL Federation Gateway for Distributed Services), I delivered: Consolidated 6 legacy backend services into a unified Apollo Federation GraphQL schema with automated query complexity analysis.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-08"
+    ],
+    "submitted_at": "2025-09-24",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-138",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 2367,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in Stripe API. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-03: Stripe Billing & Subscriptions Engine with Webhooks), I delivered: Built resilient recurring billing system with multi-tier seat licensing, proration calculations, and idempotent webhook event handling.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-03"
+    ],
+    "submitted_at": "2026-01-21",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-139",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1277,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Auth0, and I recently shipped an identical solution (Auth0 & SSO Enterprise Authentication Gateway).\n\nIn a recent project (CS-FS-07: Auth0 & SSO Enterprise Authentication Gateway), I delivered: Integrated SAML 2.0 / OIDC enterprise Single Sign-On with Auth0, supporting role-based access control (RBAC) and MFA enforcement.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-07"
+    ],
+    "submitted_at": "2026-05-16",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-140",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 805,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in Docker, AWS, Playwright. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-20: Automated GitHub Actions CI/CD Pipeline), I delivered: Implemented automated CI/CD pipeline running linter, typecheck, unit tests, E2E tests, and zero-downtime deployment to AWS ECS.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-20"
+    ],
+    "submitted_at": "2026-06-12",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-141",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1066,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in PostgreSQL, Prisma, Docker. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-05: PostgreSQL Multi-Tenant Schema with Row Level Security (RLS)), I delivered: Implemented hardened multi-tenant Postgres database with RLS policies, automated tenant onboarding, and automated migration pipelines.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-05"
+    ],
+    "submitted_at": "2026-01-28",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-142",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1025,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Playwright, and I recently shipped an identical solution (End-to-End Automated Testing Suite with Playwright).\n\nIn a recent project (CS-FS-06: End-to-End Automated Testing Suite with Playwright), I delivered: Created comprehensive Playwright testing suite covering 120 critical user workflows, reducing regression bugs in production by 85%.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-06"
+    ],
+    "submitted_at": "2025-11-27",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-143",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 830,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in PostgreSQL, Prisma, Docker. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-05: PostgreSQL Multi-Tenant Schema with Row Level Security (RLS)), I delivered: Implemented hardened multi-tenant Postgres database with RLS policies, automated tenant onboarding, and automated migration pipelines.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-05"
+    ],
+    "submitted_at": "2026-05-01",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-144",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 2005,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in GraphQL, Node.js, Docker. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-08: GraphQL Federation Gateway for Distributed Services), I delivered: Consolidated 6 legacy backend services into a unified Apollo Federation GraphQL schema with automated query complexity analysis.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-08"
+    ],
+    "submitted_at": "2026-05-19",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-145",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 907,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding AWS, and I recently shipped an identical solution (Direct-to-S3 Multipart File Upload Service).\n\nIn a recent project (CS-FS-09: Direct-to-S3 Multipart File Upload Service), I delivered: Engineered secure pre-signed URL upload service handling 10GB+ video files with resumable chunking and automatic antivirus scanning.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-09"
+    ],
+    "submitted_at": "2026-08-28",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-146",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1032,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in FastAPI, Python, TypeScript. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-17: Public Developer REST API with OpenAPI Specification Contract), I delivered: Authored public developer platform API with automated SDK generation (TypeScript, Python) and interactive Swagger documentation.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-17"
+    ],
+    "submitted_at": "2025-10-15",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-147",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 2393,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Docker, and I recently shipped an identical solution (Dockerized Microservices Development & Production Setup).\n\nIn a recent project (CS-FS-15: Dockerized Microservices Development & Production Setup), I delivered: Standardized Docker Compose and Kubernetes manifests for local dev and production staging, cutting developer onboarding from 3 days to 30 mins.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-15"
+    ],
+    "submitted_at": "2026-04-29",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-148",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1725,
+    "outcome": "replied",
+    "cover_letter": "Hello! I saw your post looking for expertise in WebSockets. I have substantial experience building similar architectures.\n\nIn a recent project (CS-FS-04: Real-Time Collaborative Whiteboard with WebSockets), I delivered: Built collaborative canvas allowing 100 simultaneous editors with CRDT conflict resolution, binary WebSocket transport, and Redis state sync.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-04"
+    ],
+    "submitted_at": "2026-02-16",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-149",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 888,
+    "outcome": "won",
+    "cover_letter": "Hi there - I reviewed your requirements regarding Docker, and I recently shipped an identical solution (Automated GitHub Actions CI/CD Pipeline).\n\nIn a recent project (CS-FS-20: Automated GitHub Actions CI/CD Pipeline), I delivered: Implemented automated CI/CD pipeline running linter, typecheck, unit tests, E2E tests, and zero-downtime deployment to AWS ECS.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-20"
+    ],
+    "submitted_at": "2025-10-24",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  },
+  {
+    "proposal_id": "PROP-FULL-150",
+    "persona_id": "persona-fullstack",
+    "job_category": "Full-Stack Web Development",
+    "bid_amount_usd": 1417,
+    "outcome": "ignored",
+    "cover_letter": "Dear Client, I am a passionate Lead Full-Stack Web & Distributed Systems Engineer with extensive experience in FastAPI, Python, TypeScript. I guarantee 100% satisfaction.\n\nIn a recent project (CS-FS-17: Public Developer REST API with OpenAPI Specification Contract), I delivered: Authored public developer platform API with automated SDK generation (TypeScript, Python) and interactive Swagger documentation.\n\nFor your project, I propose a 3-phase delivery focusing on validation, implementation, and rigorous testing.\n\nBest regards,\nElena Rostova",
+    "cited_evidence_ids": [
+      "CS-FS-17"
+    ],
+    "submitted_at": "2026-03-11",
+    "data_provenance": "synthetic_calibrated",
+    "synthetic": true,
+    "license": "CC-BY-4.0"
+  }
+]

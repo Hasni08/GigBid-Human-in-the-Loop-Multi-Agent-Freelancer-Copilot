@@ -1,0 +1,19 @@
+{
+  "evidence_id": "CS-FS-14",
+  "persona_id": "persona-fullstack",
+  "type": "case_study",
+  "title": "Search Autocomplete with PostgreSQL pg_trgm & Redis",
+  "summary": "Built sub-10ms fuzzy search autocomplete over 500k product titles utilizing trigram indexing and Redis caching.",
+  "skills": [
+    "PostgreSQL",
+    "Redis",
+    "FastAPI",
+    "Python"
+  ],
+  "outcome": "Production - 9ms average response",
+  "date": "2026-03-07",
+  "client_industry": "SaaS",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

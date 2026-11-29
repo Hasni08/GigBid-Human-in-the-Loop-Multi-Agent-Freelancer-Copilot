@@ -1,0 +1,18 @@
+{
+  "evidence_id": "CS-DA-16",
+  "persona_id": "persona-data-analyst",
+  "type": "case_study",
+  "title": "E-Commerce Return Rate Diagnostic & Root Cause Analysis",
+  "summary": "Uncovered sizing mismatch patterns across overseas apparel suppliers by cross-referencing customer return comments with product SKUs.",
+  "skills": [
+    "Python",
+    "SQL (PostgreSQL, Snowflake, BigQuery)",
+    "Tableau"
+  ],
+  "outcome": "Lowered return rate from 19% to 14%",
+  "date": "2025-08-02",
+  "client_industry": "FinTech",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

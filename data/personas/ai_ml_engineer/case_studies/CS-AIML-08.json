@@ -1,0 +1,19 @@
+{
+  "evidence_id": "CS-AIML-08",
+  "persona_id": "persona-ai-ml",
+  "type": "case_study",
+  "title": "Automated Knowledge Graph Extraction from Unstructured PDFs",
+  "summary": "Created an agentic entity-relation extraction pipeline using spaCy and Neo4j, converting 40k research papers into a queryable GraphRAG structure.",
+  "skills": [
+    "Python",
+    "LangChain",
+    "Transformers",
+    "Docker"
+  ],
+  "outcome": "Completed Research Deliverable",
+  "date": "2026-09-14",
+  "client_industry": "FinTech",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

@@ -1,0 +1,18 @@
+{
+  "evidence_id": "CS-AIML-12",
+  "persona_id": "persona-ai-ml",
+  "type": "case_study",
+  "title": "Synthetic Data Generation with Differential Privacy",
+  "summary": "Constructed CTGAN and LLM synthetic data generators to produce HIPAA-compliant synthetic electronic health records for testing third-party models.",
+  "skills": [
+    "Python",
+    "PyTorch",
+    "Scikit-Learn"
+  ],
+  "outcome": "Validated - zero PII leakage",
+  "date": "2025-03-21",
+  "client_industry": "HealthTech",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

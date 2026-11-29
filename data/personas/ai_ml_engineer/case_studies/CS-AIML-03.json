@@ -1,0 +1,20 @@
+{
+  "evidence_id": "CS-AIML-03",
+  "persona_id": "persona-ai-ml",
+  "type": "case_study",
+  "title": "Multi-Agent Support Routing System with LangGraph",
+  "summary": "Built an autonomous multi-agent customer ticket routing graph in LangGraph. Integrated state persistence, tool calling, and human-in-the-loop review for high-value claims.",
+  "skills": [
+    "LangGraph",
+    "LangChain",
+    "Python",
+    "FastAPI",
+    "Redis"
+  ],
+  "outcome": "Deployed - 40% reduction in resolution time",
+  "date": "2026-01-08",
+  "client_industry": "HealthTech",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

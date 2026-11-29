@@ -1,0 +1,19 @@
+{
+  "evidence_id": "CS-FS-19",
+  "persona_id": "persona-fullstack",
+  "type": "case_study",
+  "title": "E-Commerce Checkout Funnel Optimization",
+  "summary": "Redesigned multi-step checkout flow into a single-step frictionless checkout with Apple Pay and Google Pay integration, lifting conversion by 22%.",
+  "skills": [
+    "React",
+    "TypeScript",
+    "Stripe API",
+    "Tailwind CSS"
+  ],
+  "outcome": "Measured 22% conversion increase",
+  "date": "2025-12-02",
+  "client_industry": "FinTech",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

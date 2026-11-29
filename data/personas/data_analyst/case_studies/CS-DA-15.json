@@ -1,0 +1,18 @@
+{
+  "evidence_id": "CS-DA-15",
+  "persona_id": "persona-data-analyst",
+  "type": "case_study",
+  "title": "Customer Lifetime Value (LTV) Prediction with BG/NBD Model",
+  "summary": "Implemented probabilistic Buy 'Til You Die (BG/NBD) model in Python predicting repeat transaction frequency and future 12-month value.",
+  "skills": [
+    "Python",
+    "Statistical Modeling",
+    "Pandas"
+  ],
+  "outcome": "Calibrated LTV within 4% of actuals",
+  "date": "2025-05-17",
+  "client_industry": "EdTech",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

@@ -1,0 +1,29 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+.next/
+dist/
+build/
+data/processed/
+evals/results/*
+!evals/results/.gitkeep
+!evals/results/*.json
+
+# Local tooling, Playwright output, Office lock files
+.vscode/
+.idea/
+apps/web/test-results/
+apps/web/playwright-report/
+docs/.qoder-office-docx-locks/
+~$*
+
+# Assignment brief and local scratch files
+_assign.txt

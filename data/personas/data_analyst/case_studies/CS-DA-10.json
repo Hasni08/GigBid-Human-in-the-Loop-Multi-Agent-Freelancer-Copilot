@@ -1,0 +1,18 @@
+{
+  "evidence_id": "CS-DA-10",
+  "persona_id": "persona-data-analyst",
+  "type": "case_study",
+  "title": "SaaS Net Revenue Retention (NRR) Waterfall Modeling",
+  "summary": "Built monthly ARR/NRR cohort waterfall model decomposing new logo ARR, expansion, contraction, and churn across 1,200 enterprise accounts.",
+  "skills": [
+    "SQL (PostgreSQL, Snowflake, BigQuery)",
+    "Tableau",
+    "Financial Modeling"
+  ],
+  "outcome": "Used in Series C fundraising due diligence",
+  "date": "2025-01-06",
+  "client_industry": "EdTech",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

@@ -1,0 +1,20 @@
+{
+  "evidence_id": "CS-AIML-07",
+  "persona_id": "persona-ai-ml",
+  "type": "case_study",
+  "title": "Multimodal Semantic Image & Catalog Search Engine",
+  "summary": "Built CLIP-based embedding search over 1.2M retail inventory items with Pinecone and FastAPI. Improved conversion rate from search by 18%.",
+  "skills": [
+    "Pinecone",
+    "PyTorch",
+    "FastAPI",
+    "Python",
+    "Docker"
+  ],
+  "outcome": "Live in Production - 18% CR uplift",
+  "date": "2025-02-19",
+  "client_industry": "SaaS",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

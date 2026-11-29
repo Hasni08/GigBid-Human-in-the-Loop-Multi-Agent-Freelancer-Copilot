@@ -1,0 +1,19 @@
+{
+  "evidence_id": "CS-FS-04",
+  "persona_id": "persona-fullstack",
+  "type": "case_study",
+  "title": "Real-Time Collaborative Whiteboard with WebSockets",
+  "summary": "Built collaborative canvas allowing 100 simultaneous editors with CRDT conflict resolution, binary WebSocket transport, and Redis state sync.",
+  "skills": [
+    "WebSockets",
+    "React",
+    "TypeScript",
+    "Redis"
+  ],
+  "outcome": "Deployed - Sub-20ms cursor sync",
+  "date": "2025-04-12",
+  "client_industry": "FinTech",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

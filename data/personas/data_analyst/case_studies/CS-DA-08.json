@@ -1,0 +1,18 @@
+{
+  "evidence_id": "CS-DA-08",
+  "persona_id": "persona-data-analyst",
+  "type": "case_study",
+  "title": "RFM (Recency, Frequency, Monetary) Customer Segmentation",
+  "summary": "Segmented 850k active customers into 5 strategic cohorts using K-Means and RFM scores in SQL, boosting email campaign revenue by 28%.",
+  "skills": [
+    "SQL (PostgreSQL, Snowflake, BigQuery)",
+    "Python",
+    "Pandas"
+  ],
+  "outcome": "Measured 28% campaign revenue lift",
+  "date": "2026-08-10",
+  "client_industry": "HealthTech",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

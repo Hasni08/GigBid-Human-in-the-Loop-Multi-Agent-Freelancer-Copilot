@@ -1,0 +1,20 @@
+{
+  "evidence_id": "CS-AIML-06",
+  "persona_id": "persona-ai-ml",
+  "type": "case_study",
+  "title": "High-Throughput vLLM Model Serving Cluster",
+  "summary": "Architected distributed vLLM serving on AWS with Ray, handling 450 requests/sec with p99 latency < 80ms using continuous batching and FP8 quantization.",
+  "skills": [
+    "vLLM",
+    "Docker",
+    "Kubernetes",
+    "AWS SageMaker",
+    "Python"
+  ],
+  "outcome": "Production Live - 3x throughput gain",
+  "date": "2025-04-06",
+  "client_industry": "FinTech",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

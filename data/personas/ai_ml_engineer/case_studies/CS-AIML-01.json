@@ -1,0 +1,21 @@
+{
+  "evidence_id": "CS-AIML-01",
+  "persona_id": "persona-ai-ml",
+  "type": "case_study",
+  "title": "Production Enterprise RAG with Hybrid Search & Reranking",
+  "summary": "Designed and deployed a HIPAA-compliant hybrid RAG pipeline indexing 500k clinical records using Qdrant and BGE-M3. Achieved 94% Recall@5 with cross-encoder reranking.",
+  "skills": [
+    "RAG Systems",
+    "Qdrant",
+    "Python",
+    "FastAPI",
+    "Docker",
+    "PyTorch"
+  ],
+  "outcome": "Production Deployed - 94% Recall@5",
+  "date": "2024-12-31",
+  "client_industry": "FinTech",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

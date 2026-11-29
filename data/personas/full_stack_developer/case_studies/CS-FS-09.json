@@ -1,0 +1,19 @@
+{
+  "evidence_id": "CS-FS-09",
+  "persona_id": "persona-fullstack",
+  "type": "case_study",
+  "title": "Direct-to-S3 Multipart File Upload Service",
+  "summary": "Engineered secure pre-signed URL upload service handling 10GB+ video files with resumable chunking and automatic antivirus scanning.",
+  "skills": [
+    "AWS",
+    "FastAPI",
+    "React",
+    "Python"
+  ],
+  "outcome": "Uploaded 500k+ assets reliably",
+  "date": "2026-03-26",
+  "client_industry": "FinTech",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

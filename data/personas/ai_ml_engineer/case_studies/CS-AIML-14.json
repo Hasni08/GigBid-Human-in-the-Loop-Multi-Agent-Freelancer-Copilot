@@ -1,0 +1,19 @@
+{
+  "evidence_id": "CS-AIML-14",
+  "persona_id": "persona-ai-ml",
+  "type": "case_study",
+  "title": "Model Quantization & ONNX Runtime Optimization",
+  "summary": "Quantized RoBERTa and Mistral-7B models to INT8 and FP8 with TensorRT-LLM and ONNX Runtime, reducing VRAM usage by 60% with <0.5% degradation.",
+  "skills": [
+    "Transformers",
+    "PyTorch",
+    "Docker",
+    "Python"
+  ],
+  "outcome": "Shipped - 60% VRAM saving",
+  "date": "2025-04-06",
+  "client_industry": "SaaS",
+  "data_provenance": "synthetic_calibrated",
+  "synthetic": true,
+  "license": "CC-BY-4.0"
+}

@@ -1,0 +1,109 @@
+{
+  "timestamp": "2026-11-28T22:13:15Z",
+  "evaluated_sample_size": 51,
+  "variants": {
+    "V0_naive_dense": {
+      "evidence_recall_at_5": 0.608,
+      "ndcg_at_10": 0.728,
+      "mean_latency_ms": 2.57
+    },
+    "V1_requirement_decomposition": {
+      "evidence_recall_at_5": 0.5,
+      "ndcg_at_10": 0.602,
+      "mean_latency_ms": 2.6
+    },
+    "V2_hybrid_bm25_rrf": {
+      "evidence_recall_at_5": 0.716,
+      "ndcg_at_10": 0.819,
+      "mean_latency_ms": 3.65
+    },
+    "V3_cross_encoder_rerank": {
+      "evidence_recall_at_5": 0.797,
+      "ndcg_at_10": 0.845,
+      "mean_latency_ms": 3.67
+    },
+    "V8_corrective_self_rag": {
+      "evidence_recall_at_5": 0.797,
+      "ndcg_at_10": 0.845,
+      "mean_latency_ms": 4.13
+    }
+  },
+  "by_persona": {
+    "persona-ai-ml": {
+      "V0_naive_dense": {
+        "evidence_recall_at_5": 0.569,
+        "ndcg_at_10": 0.701
+      },
+      "V1_requirement_decomposition": {
+        "evidence_recall_at_5": 0.461,
+        "ndcg_at_10": 0.569
+      },
+      "V2_hybrid_bm25_rrf": {
+        "evidence_recall_at_5": 0.686,
+        "ndcg_at_10": 0.806
+      },
+      "V3_cross_encoder_rerank": {
+        "evidence_recall_at_5": 0.784,
+        "ndcg_at_10": 0.832
+      },
+      "V8_corrective_self_rag": {
+        "evidence_recall_at_5": 0.784,
+        "ndcg_at_10": 0.832
+      }
+    },
+    "persona-data-analyst": {
+      "V0_naive_dense": {
+        "evidence_recall_at_5": 0.657,
+        "ndcg_at_10": 0.769
+      },
+      "V1_requirement_decomposition": {
+        "evidence_recall_at_5": 0.588,
+        "ndcg_at_10": 0.673
+      },
+      "V2_hybrid_bm25_rrf": {
+        "evidence_recall_at_5": 0.794,
+        "ndcg_at_10": 0.849
+      },
+      "V3_cross_encoder_rerank": {
+        "evidence_recall_at_5": 0.853,
+        "ndcg_at_10": 0.882
+      },
+      "V8_corrective_self_rag": {
+        "evidence_recall_at_5": 0.853,
+        "ndcg_at_10": 0.882
+      }
+    },
+    "persona-fullstack": {
+      "V0_naive_dense": {
+        "evidence_recall_at_5": 0.598,
+        "ndcg_at_10": 0.714
+      },
+      "V1_requirement_decomposition": {
+        "evidence_recall_at_5": 0.451,
+        "ndcg_at_10": 0.565
+      },
+      "V2_hybrid_bm25_rrf": {
+        "evidence_recall_at_5": 0.667,
+        "ndcg_at_10": 0.801
+      },
+      "V3_cross_encoder_rerank": {
+        "evidence_recall_at_5": 0.755,
+        "ndcg_at_10": 0.821
+      },
+      "V8_corrective_self_rag": {
+        "evidence_recall_at_5": 0.755,
+        "ndcg_at_10": 0.821
+      }
+    }
+  },
+  "v0_naive_dense": {
+    "evidence_recall_at_5": 0.608,
+    "ndcg_at_10": 0.728,
+    "mean_latency_ms": 2.57
+  },
+  "v2_hybrid_rrf": {
+    "evidence_recall_at_5": 0.716,
+    "ndcg_at_10": 0.819,
+    "mean_latency_ms": 3.65
+  }
+}
